@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 22, 2026 | The Full Stack</title>
+    <meta name="description" content="Google's AI embrace backfires as search ad revenue falls below 50% of total. Prophet finds 'ROI Risk Gap' separates high-growth companies. Adobe: 74% of marketers to boost AI spending despite consumer trust gap. Thinking Machines releases Inkling 2 Mini open-weight model that runs on MacBooks.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-22.html">
+    
+    <meta property="og:title" content="Daily Digest — November 22, 2026 | The Full Stack">
+    <meta property="og:description" content="Google AI Backfires. ROI Risk Gap. 74% AI Spending Up. Inkling 2 Mini. Gemini Semantic Governance.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-22.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Sunday, November 22, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Google's AI Embrace Backfires as Search Ad Revenue Falls Below 50%, Prophet Finds "ROI Risk Gap" Separates High-Growth Companies from Competitors</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Google's AI Embrace Backfires Spectacularly — Search Ad Revenue Falls Below 50% of Total Revenue for First Time as AI Overviews Cannibalize Clicks</h2>
+            <p>Google's aggressive AI pivot is damaging its core advertising business. For the first time ever, the company's Q3 earnings reported that search advertising revenue fell below 50% of its $128 billion quarterly revenue. When AI Overviews deliver answers at the top of search results, users have no reason to scroll down to the ad-laden links below. The pattern is straightforward: fewer users see ads, fewer click on them, and fewer businesses are willing to pay for visibility on a platform where AI intercepts their customers. Marshall Evans, a marketer who helps small businesses advertise on Google Search, told the New York Times he's now spending $500 per month on search ads for one client — down from $2,000 a year ago. He's redirecting budgets to streaming platforms like Tubi and social platforms like Reddit instead. Year-over-year search revenue growth slipped from 14.5% to 12%, despite Google processing more queries than ever. Google's chief business officer Philipp Schindler admitted the slowdown stems from "lower monetization we're seeing in AI mode." Thomas Monteiro, a senior analyst at Investing.com, summarized the predicament: "Google is trying to take a business that was the best business in the world for 10 years and transform it into a different business that doesn't have the same advantages."</p>
+            <a href="https://futurism.com/artificial-intelligence/google-ai-havoc-core-business" class="source-link" target="_blank">Read on Futurism →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Prophet Report: "ROI Risk Gap" Separates High-Growth Companies from Slower Competitors — 72% of High-Growth Orgs Report Significant AI Impact vs. 20% of Others</h2>
+            <p>A Prophet survey of 240 global executives reveals a stark divide between companies succeeding with AI and those stuck in pilots. The key differentiator isn't AI adoption itself — it's organizational tolerance for uncertain ROI. Among high-growth companies (10%+ revenue gains in the past 12 months), only 39% cited "unclear ROI" as a major barrier to scaling AI pilots. Among no-growth companies, that figure was 100%. The gap extends to outcomes: 72% of high-growth organizations report significant positive business impact from AI, compared with just 20% of moderate- or no-growth organizations. Perhaps most telling, 94% of high-growth companies have scaled at least one AI pilot into their operating model, versus 43% of no-growth companies that remain stuck using AI solely for narrow efficiency plays. The CEO has emerged as the decisive AI leader — 67% of respondents in high-growth organizations identify the CEO as the most influential AI decision-maker, while only 17% across all respondents point to the CIO or CTO. Leadership accountability is also sharply differentiated: 83% of high-growth organizations use AI-linked leadership KPIs, compared with 0% of no-growth organizations. "AI is no longer just a technology agenda. It is becoming a leadership and operating-model agenda," said Paul Teuton, Prophet partner and the report's lead researcher.</p>
+            <a href="https://markets.businessinsider.com/news/currencies/prophet-report-finds-ai-s-roi-risk-gap-separates-high-growth-companies-from-slower-competitors-1036787767" class="source-link" target="_blank">Read on Business Insider →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Adobe Survey: 74% of Marketers to Increase AI Spending in 2027 — But Consumer Trust Gap Threatens ROI as 45% Would Abandon Brands Over Inaccurate Claims</h2>
+            <p>Adobe surveyed 502 marketing professionals and 1,011 U.S. consumers about 2027 marketing expectations and found a troubling disconnect. Marketers are bullish on AI: 74% expect to increase spending on AI tools and workflow automation, 76% expect content output to increase, and they expect automated tasks to rise from 20% today to 35% by end of 2027. But consumers care about different things. Accuracy and credibility rank as consumers' top content requirements at 66%, while competitive pricing and value leads loyalty drivers at 79%. The danger zone: 45% of consumers say they would lose trust in a brand when products fail to match marketing claims — yet only 18% of marketers identified inaccurate product claims as a top trust concern, a 27-point perception gap. The survey also surfaces growing skepticism toward influencer marketing: 47% of consumers expect to trust influencer and creator recommendations less in 2027, while 42% expect to trust recommendations from friends and family more. For small businesses, the message is counterintuitive: AI can produce more content faster, but speed alone won't win customers. The survey suggests AI's value lies in augmenting human writers who can verify claims, not in replacing human judgment about what promises to make.</p>
+            <a href="https://smallbiztrends.com/marketers-embrace-ai-as-consumer-trust-gap-widens-for-2027/" class="source-link" target="_blank">Read on Small Business Trends →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>Thinking Machines Releases Inkling 2 Mini — Open-Weight Model Leads Sub-100B Coding Benchmarks While Running Offline on a MacBook Pro</h2>
+            <p>Thinking Machines released Inkling 2 Mini on November 20, an open-weights model built on a "looped-transformer" architecture that runs middle layers three times per token. The result is benchmark performance that outpaces much larger rivals at a fraction of the size: 48.2% on DeepSWE v1.1, 79.2% on SWE-bench Verified, and 77.9% on SWE-bench Pro v2 Hard — leading every open-weights model under 100B total parameters. The model uses a Mixture-of-Experts design with 26.4B total parameters and 3.4B active, carrying a ~20 GB memory footprint that allows it to run on consumer laptops. Thinking Machines researchers demonstrated this by running the model offline on a MacBook Pro during a flight, where it built a playable flight simulator in minutes. Beyond coding, Inkling 2 Mini also leads similar-sized models on agentic search and tool-use tasks: 79.0% on BrowseComp, 85.3% on DeepSearchQA, and 82.7% on MCP Atlas. A companion research model showed that the looping architecture improved reasoning time horizons while keeping chain-of-thought output legible and showing no increase on tests of agentic sabotage. The model is available on Hugging Face and through Thinking Machines' managed Tinker platform. For the 42% of enterprises now running open-weight models in production, this release offers frontier-class coding performance without cloud dependency.</p>
+            <a href="https://futurumgroup.com/insights/thinking-machines-inkling-2-mini-redraws-the-open-weight-efficiency-frontier/" class="source-link" target="_blank">Read on Futurum Group →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Google Gemini Gets Semantic Governance Policies for AI Agents — Plain-Language Rules Check Agent Actions Before Execution to Prevent Unintended Requests</h2>
+            <p>A new preview feature on Google's Gemini platform addresses one of enterprise AI's core anxieties: agents that complete technically-permitted but unintended requests. The semantic governance capability checks each action an AI agent proposes against plain-language rules an organization writes — and against what the user actually asked for — before the action runs. The example use case is preventing an agent from emailing confidential earnings data to the wrong recipient: the action might be technically permitted by the agent's access controls, but it violates what the user actually intended. This represents a shift from permission-based security (can the agent do this?) to intent-based governance (should the agent do this given what was requested?). The timing is notable: 55.4% of enterprise AI decision makers cite agent reliability and hallucination management as a top adoption challenge, according to recent Futurum research. As agents gain more autonomous capability to chain actions together, the gap between "permitted" and "intended" creates mounting risk. Semantic governance is an attempt to close that gap before agents are deployed in high-stakes environments. The feature is in preview, with general availability timing not yet announced.</p>
+            <a href="https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-21" class="source-link" target="_blank">Read on AI Frontier Daily →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>Google's AI Overviews are a $64 billion case study in platform cannibalization.</strong> The company built the most profitable advertising business in history by being the last stop before a click. Now it's deliberately inserting itself as the last stop before an answer — and advertisers are walking away. When a marketer like Marshall Evans cuts Google spend from $2,000 to $500 and redirects to Tubi and Reddit, that's not a temporary budget shift; it's a structural reassessment of where customer attention lives. Google's bet seems to be that AI will create new monetization opportunities eventually, but "eventually" is an expensive word when you're watching search ad revenue slip below half of total revenue for the first time in company history.<br><br>The Prophet study deserves more attention than it's getting. The finding that 100% of no-growth companies cite "unclear ROI" as a barrier while only 39% of high-growth companies do isn't about those companies having better ROI data — it's about organizational risk tolerance. The high-growth companies aren't measuring AI better; they're simply willing to invest without perfect measurement. That's a cultural trait, not a capability gap, and it suggests that the real AI transformation barrier is in the C-suite's comfort with uncertainty, not in the technology itself.<br><br>The Adobe trust data should concern every marketer planning to scale AI content production. The 27-point gap between consumer concern about inaccurate claims (45%) and marketer concern (18%) is a collision waiting to happen. AI tools make it easy to produce confident-sounding copy about products you don't fully understand. When that copy doesn't match reality, nearly half your customers are ready to walk. The lesson: AI is a production accelerator, not a quality guarantee.<br><br>Inkling 2 Mini is quietly significant. An open-weight model that leads coding benchmarks while fitting on a MacBook changes the deployment math for enterprises worried about cloud dependency, data sovereignty, or simply wanting faster iteration without API round-trips. The looped-transformer architecture — running middle layers three times instead of scaling parameters — suggests there's still architectural innovation left in the model efficiency space.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-21.html">← November 21, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
