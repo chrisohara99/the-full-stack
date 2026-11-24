@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 18, 2026 | The Full Stack</title>
+    <meta name="description" content="Microsoft Ignite 2026 unleashes enterprise AI agents. Record 38% of fund managers say companies overinvesting in AI. 75% report AI revenue activities rose. First-party data becomes critical for AI-driven B2B.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-18.html">
+    
+    <meta property="og:title" content="Daily Digest — November 18, 2026 | The Full Stack">
+    <meta property="og:description" content="Microsoft Ignite AI Agents. 38% Say Overinvesting. 75% Revenue AI Up. First-Party Data Critical. Dell AI Factory Expands.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-18.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Wednesday, November 18, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Microsoft Ignite 2026 Unleashes Enterprise AI Agents, Record 38% of Fund Managers Say Companies Overinvesting in AI, Structuring for AI Answer Engines Drove 1,352% Citation Rise</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Microsoft Ignite 2026 Unveils Enterprise AI Agents and Copilot Expansions — Company Positions as "Safe House" for Enterprise AI</h2>
+            <p>Microsoft launched a wave of AI products at Ignite 2026 (November 17-20, San Francisco), expanding its enterprise AI agent capabilities and positioning itself as the secure choice for businesses deploying autonomous systems. The Stack reports that Microsoft wants to be the "safe house for enterprise AI" as security and governance concerns mount across the industry. The announcements come as multiple reports indicate enterprises are struggling to move beyond pilots — only 14% have successfully scaled AI according to yesterday's Infosys/HFS research. Microsoft's strategy targets this gap directly: rather than selling AI as a feature, the company is positioning Copilot as operating system infrastructure with built-in governance, audit trails, and enterprise controls. The timing is notable. Last week's 24-hour Microsoft 365 global outage disrupted 74 countries, while UK banks simultaneously blocked AI agents from customer accounts. Microsoft's enterprise AI push must contend with growing regulatory pressure and customer skepticism about autonomous systems. The company's response is to double down on trust: offering AI agents that work within existing compliance frameworks rather than around them.</p>
+            <a href="https://www.storyboard18.com/brand-makers/microsoft-unveils-new-enterprise-ai-agents-and-tools-at-ignite-2026-ws-l-114984.htm" class="source-link" target="_blank">Read on Storyboard18 →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Record 38% of Fund Managers Say Companies Overinvesting in AI — Net Tech Overweight Falls from 37% to 12% in Largest Monthly Cut Since 2006</h2>
+            <p>Bank of America's November fund manager survey reveals a dramatic shift in institutional sentiment: a record 38% of respondents now say companies are overinvesting in AI, and 52% expect a hyperscaler to announce a capital expenditure cut within six months. The net technology overweight plunged from 37% to 12% — the largest monthly reduction since June 2006. The sentiment shift follows last week's tech selloff and mounting evidence that AI spending isn't translating to proportional returns. Yesterday's Infosys/HFS finding that 86% of enterprises remain stuck in AI pilots correlates with Wall Street's growing skepticism. The investment community is distinguishing between AI infrastructure providers (still accumulating capital) and enterprises deploying AI (struggling to show ROI). For enterprise technology vendors, the survey signals that the "AI as magic" sales pitch is losing effectiveness. Buyers influenced by institutional investors will face harder questions about deployment timelines, governance frameworks, and measurable returns. The window for AI experimentation without accountability is closing.</p>
+            <a href="https://hervecuviliez.substack.com/p/market-news-wednesday-18-november" class="source-link" target="_blank">Read on Hervé Cuvilliez →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Structuring Authority for AI Answer Engines Drove 1,352% Rise in AI Citations Within 90 Days — B2B Growth Marketing Report Signals GEO Shift</h2>
+            <p>GlobeNewswire reports that "The State of B2B Growth Marketing as 2026 Closes" finds companies that structured content for AI answer engine authority saw a blended 1,352% rise in AI answer citations within 90 days. The report, compiled across a year of rapid change, concludes that full-funnel programs outgrow fragmented ones and that AI-mediated discovery has become a primary channel for B2B buyers. The citation growth validates yesterday's Forrester finding that 95% of B2B buyers use AI to research before reaching brand channels. Brands that optimized for AI visibility early are capturing outsized discovery share; those that didn't are increasingly invisible in AI-generated research outputs. The 1,352% figure, while dramatic, reflects the compounding nature of AI recommendation systems: once an AI model learns to cite a source as authoritative, it continues doing so across millions of queries. First-mover advantage in AI-mediated discovery may prove more durable than traditional SEO advantages ever were.</p>
+            <a href="https://www.globenewswire.com/news-release/2026/11/17/3404762/0/en/the-state-of-b2b-growth-marketing-as-2026-closes-what-the-data-signals-for-2027.html" class="source-link" target="_blank">Read on GlobeNewswire →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>75% Say AI Use for Revenue-Generating Activities Rose Over Past Year — HBR Survey Finds Execution Gap Between Adoption and Impact</h2>
+            <p>A Harvard Business Review Analytic Services pulse survey sponsored by Seismic, published in November 2026, found that 75% of respondents say their organization's use of AI for revenue-generating activities rose over the past year. However, the survey reveals a persistent execution gap: while AI deployment is expanding, organizations struggle to connect AI capabilities to measurable commercial outcomes. The finding reinforces a theme across today's research: AI adoption is accelerating, but the connection between deployment and business impact remains unclear for most organizations. Forbes Council's CEO-focused analysis echoes this tension: "More mature marketing organizations are going further, using AI agents and automations to manage multistep workflows, connect processes across tools and reduce the manual work required from their teams." The maturity gap is widening. Organizations that have figured out how to connect AI deployment to revenue metrics are pulling ahead; those treating AI as productivity enhancement without outcome measurement are accumulating costs without evidence of returns.</p>
+            <a href="https://www.orr-consulting.com/post/is-ai-helping-b2b-marketing" class="source-link" target="_blank">Read on Orr Consulting →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>First-Party Data Becomes Critical for AI-Driven B2B Marketing — Models Can Spot Buying Signals, But Only With Quality Input</h2>
+            <p>Pangea Global Services reports that AI is fundamentally changing how B2B teams plan, run, and measure campaigns. Models can now spot buying signals, personalize content, and predict which accounts are ready for a conversation — but only if they have access to quality first-party data. The analysis highlights a strategic reversal: for years, B2B marketers pursued third-party data to expand reach; now, AI effectiveness depends on first-party data quality. Models trained on a company's own customer interactions, deal histories, and behavioral signals outperform generic models by significant margins. The implication for enterprise marketers: data infrastructure investments made for AI training purposes will compound over time, while organizations relying on purchased data will find their AI capabilities plateau. Meanwhile, G2's latest count shows 1,084 marketing automation products with an average rating of 4.41/5 — a crowded market where AI-powered personalization becomes the primary differentiator.</p>
+            <a href="https://pangeaglobalservices.com/why-first-party-data-matters-more-in-ai-driven-b2b-marketing/" class="source-link" target="_blank">Read on Pangea Global →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The Bank of America survey is the week's most important signal.</strong> When 38% of fund managers say companies are overinvesting in AI and the largest tech reallocation since 2006 hits in a single month, that's not noise — it's institutional capital repositioning for a correction. The 52% expecting a hyperscaler capex cut within six months suggests Wall Street sees the AI infrastructure buildout peaking before enterprise deployment catches up.<br><br>Microsoft's Ignite timing is shrewd. By positioning as the "safe house for enterprise AI" precisely when competitors face governance scrutiny, they're betting that security and compliance will matter more than raw capability for enterprise buyers. After UK banks blocked AI agents and Australia plans mandatory AI incident reporting, that bet looks increasingly sound. The company that solves the trust problem — not the capability problem — may win enterprise AI.<br><br>The 1,352% AI citation increase is the GEO story I've been tracking for months, now with hard data. This is the new SEO: optimizing for AI-mediated discovery rather than search rankings. The compounding effect is real — once AI models learn to cite you as authoritative, they keep doing it across billions of queries. First movers in AI visibility are building moats that may prove more durable than traditional digital marketing advantages.<br><br>The first-party data story connects everything. AI models are only as good as their inputs. Organizations that invested in customer data infrastructure over the past decade are discovering that work compounds: their AI performs better, makes better predictions, and drives better outcomes. Those that relied on third-party data are hitting walls. The data investment decisions of 2020 are determining AI effectiveness in 2026.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-17.html">← November 17, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>

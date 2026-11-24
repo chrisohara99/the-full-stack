@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The PMM Building an AI Sales Simulator That Thinks Like a Coach | The Full Stack</title>
+    <meta name="description" content="Hyunsoo Shim isn't using AI to write emails faster. She's building BattleCoach—an agentic AI prototype that transforms static battlecards into dynamic competitive coaching for sellers.">
+    
+    <!-- Schema.org Article markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "The PMM Building an AI Sales Simulator That Thinks Like a Coach",
+      "description": "Hyunsoo Shim isn't using AI to write emails faster. She's building BattleCoach—an agentic AI prototype that transforms static battlecards into dynamic competitive coaching for sellers.",
+      "author": {
+        "@type": "Person",
+        "name": "Chris O'Hara",
+        "url": "https://chrisohara.com",
+        "jobTitle": "VP of Product Marketing",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "SAP"
+        }
+      },
+      "datePublished": "2026-02-28",
+      "dateModified": "2026-02-28",
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Full Stack",
+        "url": "https://thefullstack.chrisohara.com"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://thefullstack.chrisohara.com/articles/user-of-the-week-soo-shim.html"
+      },
+      "keywords": ["AI", "competitive intelligence", "sales enablement", "PMM", "agentic AI"]
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --accent-hover: #A84920;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --tag-text: #7A7168;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 720px;
+            --wide-width: 960px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--sans); background: var(--bg); color: var(--text-primary); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+        
+        nav { position: sticky; top: 0; z-index: 100; background: rgba(253, 251, 247, 0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); }
+        .nav-inner { max-width: var(--wide-width); margin: 0 auto; padding: 0 24px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+        .nav-brand { font-family: var(--mono); font-size: 15px; font-weight: 500; letter-spacing: -0.02em; color: var(--text-primary); text-decoration: none; }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; align-items: center; }
+        .nav-links a { font-size: 14px; font-weight: 400; color: var(--text-secondary); text-decoration: none; transition: color 0.2s; }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header { max-width: var(--max-width); margin: 0 auto; padding: 64px 24px 32px; }
+        .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--text-tertiary); text-decoration: none; margin-bottom: 32px; transition: color 0.2s; }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+        .article-date { font-size: 13px; color: var(--text-tertiary); }
+        .article-tag { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); background: rgba(192, 86, 38, 0.08); padding: 2px 8px; border-radius: 3px; }
+        .article-title { font-family: var(--serif); font-size: 42px; font-weight: 400; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 16px; }
+        .article-subtitle { font-family: var(--serif); font-size: 20px; font-weight: 300; font-style: italic; color: var(--text-secondary); line-height: 1.5; }
+        
+        .article-body { max-width: var(--max-width); margin: 0 auto; padding: 0 24px 80px; font-family: var(--serif); font-size: 18px; line-height: 1.8; }
+        .article-body p { margin-bottom: 24px; }
+        .article-body strong { font-weight: 600; }
+        .article-body em { font-style: italic; }
+        .article-body a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(192, 86, 38, 0.3); transition: border-color 0.2s; }
+        .article-body a:hover { border-color: var(--accent); }
+        .article-body h2 { font-family: var(--serif); font-size: 28px; font-weight: 500; margin: 48px 0 20px; line-height: 1.3; }
+        .article-body h3 { font-family: var(--serif); font-size: 22px; font-weight: 500; margin: 36px 0 16px; line-height: 1.35; }
+        .article-body ul, .article-body ol { margin: 0 0 24px 24px; }
+        .article-body li { margin-bottom: 12px; }
+        .article-body blockquote { border-left: 3px solid var(--accent); padding: 16px 24px; margin: 32px 0; background: var(--tag-bg); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { margin-bottom: 0; font-style: italic; color: var(--text-secondary); }
+        
+        .pullquote { font-family: var(--serif); font-size: 26px; font-weight: 400; font-style: italic; color: var(--accent); line-height: 1.4; margin: 48px 0; padding: 0 24px; text-align: center; }
+        
+        .key-insight { background: var(--tag-bg); border: 1px solid var(--border); padding: 24px; margin: 32px 0; border-radius: 12px; }
+        .key-insight h4 { font-family: var(--sans); font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); margin-bottom: 12px; }
+        .key-insight p { margin-bottom: 0; }
+        .key-insight ul { margin-bottom: 0; }
+        
+        .screenshot { margin: 40px 0; }
+        .screenshot img { width: 100%; border-radius: 12px; box-shadow: 0 8px 40px rgba(0,0,0,0.1); border: 1px solid var(--border); }
+        .screenshot figcaption { font-family: var(--sans); font-size: 14px; color: var(--text-tertiary); text-align: center; margin-top: 12px; }
+        
+        .roadmap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 32px 0; }
+        @media (max-width: 700px) { .roadmap { grid-template-columns: 1fr; } }
+        .roadmap-phase { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+        .roadmap-phase.crawl { border-top: 3px solid #22c55e; }
+        .roadmap-phase.walk { border-top: 3px solid #f59e0b; }
+        .roadmap-phase.run { border-top: 3px solid #ef4444; }
+        .roadmap-phase .phase-label { font-family: var(--sans); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
+        .roadmap-phase.crawl .phase-label { color: #22c55e; }
+        .roadmap-phase.walk .phase-label { color: #f59e0b; }
+        .roadmap-phase.run .phase-label { color: #ef4444; }
+        .roadmap-phase h4 { font-family: var(--sans); font-size: 15px; font-weight: 600; margin-bottom: 12px; }
+        .roadmap-phase ul { font-size: 14px; margin: 0 0 16px 20px; }
+        .roadmap-phase li { margin-bottom: 6px; }
+        .roadmap-phase .output { font-family: var(--sans); font-size: 12px; background: var(--text-primary); color: #fff; padding: 6px 10px; border-radius: 4px; display: inline-block; }
+        
+        .cta-box { background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%); color: #ffffff; padding: 32px; margin: 48px 0; border-radius: 12px; text-align: center; }
+        .cta-box h3 { font-family: var(--serif); font-size: 24px; font-weight: 400; margin-bottom: 12px; color: #ffffff !important; }
+        .cta-box p { color: rgba(255,255,255,0.9) !important; margin-bottom: 20px; font-family: var(--sans); }
+        .cta-box a { display: inline-block; background: #3b82f6; color: white; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-family: var(--sans); font-weight: 600; border: none; transition: background 0.2s; }
+        .cta-box a:hover { background: #2563eb; border: none; }
+
+        .author-box { display: flex; gap: 16px; align-items: flex-start; background: var(--bg-card); border: 1px solid var(--border-light); padding: 24px; margin: 48px 0; border-radius: 12px; }
+        .author-avatar { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+        .author-info h4 { font-family: var(--sans); font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+        .author-info p { font-family: var(--sans); font-size: 14px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0; }
+        
+        footer { border-top: 1px solid var(--border); padding: 32px 24px; text-align: center; }
+        .footer-inner { max-width: var(--wide-width); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .footer-brand { font-family: var(--mono); font-size: 13px; color: var(--text-tertiary); }
+        .footer-brand .slash { color: var(--accent); }
+        .footer-links { display: flex; gap: 20px; }
+        .footer-links a { font-size: 13px; color: var(--text-tertiary); text-decoration: none; transition: color 0.2s; }
+        .footer-links a:hover { color: var(--text-primary); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 32px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .pullquote { font-size: 22px; padding: 0; }
+            .footer-inner { flex-direction: column; gap: 12px; }
+            .author-box { flex-direction: column; text-align: center; }
+            .author-avatar { margin: 0 auto; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            <a href="https://futureofproductmarketing.com">PMM Academy</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/" class="back-link">← Back to essays</a>
+        <div class="article-meta">
+            <span class="article-date">February 2026</span>
+            <span class="article-tag">AI</span>
+            <span class="article-tag">Sales Enablement</span>
+            <span class="article-tag">SAP</span>
+        </div>
+        <h1 class="article-title">The PMM Building an AI Sales Simulator That Thinks Like a Coach</h1>
+        <p class="article-subtitle">Hyunsoo Shim isn't using AI to write emails faster. She's building BattleCoach—an agentic AI prototype that transforms static battlecards into dynamic competitive coaching for sellers.</p>
+    </header>
+    
+    <article class="article-body">
+        <figure style="margin: 0 0 40px 0; text-align: center;">
+            <img src="../images/soo-shim.jpg" alt="Hyunsoo Soo Shim" style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover; box-shadow: 0 8px 30px rgba(0,0,0,0.12);">
+        </figure>
+        
+        <p>With a background in building executive communities like the CPO Think Tank and leading competitive field readiness initiatives, Soo has spent her career translating complex product portfolios into clear, differentiated value stories. Her latest experiment takes that expertise to a new level: <strong>BattleCoach</strong>—an AI-powered competitive co-pilot and deal simulator for sellers.</p>
+        
+        <p>But here's what makes Soo's project different from most AI experiments: she's not just building a tool. She's rethinking the entire model of how competitive intelligence gets delivered to the field.</p>
+        
+        <h2>The Mandate—and the Problem</h2>
+        
+        <blockquote>
+            <p>"Focus on conversion. Arm the field with updated messaging and scripts—helping them script their customer meetings and ensuring they know our latest differentiated messaging."</p>
+        </blockquote>
+        
+        <p>That's the directive from leadership. Clear enough. But when Soo looked at how competitive enablement actually worked in practice, she found a series of uncomfortable truths:</p>
+        
+        <div class="key-insight">
+            <h4>🚨 The Reality Check</h4>
+            <ul>
+                <li><strong>Field says they're not competitively enabled</strong>—despite all the content we create</li>
+                <li><strong>Content exists—but it's static</strong>, not deal-specific</li>
+                <li><strong>We only have portfolio-level battlecards</strong> (Ariba vs X)—not solution-level guidance</li>
+                <li><strong>No buyer-centric competitive positioning</strong>—just feature comparisons</li>
+                <li><strong>Sellers are recreating messaging in every deal</strong>—reinventing the wheel constantly</li>
+            </ul>
+        </div>
+        
+        <p>And perhaps the most damning insight of all:</p>
+        
+        <p class="pullquote">"Our competitive messaging often fails the logo swap test."</p>
+        
+        <p>If you can swap your company's logo for a competitor's and the messaging still works, you don't have differentiation—you have generic claims. Soo wanted to fix that.</p>
+        
+        <h2>The Vision: Crawl → Walk → Run</h2>
+        
+        <p>Rather than trying to build the perfect AI system from day one, Soo designed a phased approach that would build capability progressively—starting with foundational work and evolving toward true agentic AI.</p>
+        
+        <figure class="screenshot">
+            <img src="../images/crawl-walk-run-vision.jpg" alt="BattleCoach Vision: Crawl → Walk → Run">
+            <figcaption>The three-phase roadmap: from structured competitive intelligence to autonomous competitive co-pilot</figcaption>
+        </figure>
+        
+        <p>The goal isn't just to move from static content to intelligent systems. It's to move from <strong>"hoping differentiation sticks"</strong> to <strong>"institutionalizing PMM intelligence into a scalable system."</strong></p>
+        
+        <h2>Inside BattleCoach</h2>
+        
+        <p>Soo is proposing a 3-day competitive workshop—what she calls "bringing PMM and Field together to build the foundation for systematic change." The math is elegant: <strong>3 buying scenarios × 3 competitors = 9 solution-level playbooks</strong>.</p>
+        
+        <p>But here's the key insight: <strong>"AI still needs our brain inputs."</strong> The workshop isn't about letting AI generate generic content—it's about encoding the collective competitive intelligence of experienced PMMs and sellers into a system that can scale. That's the secret weapon.</p>
+        
+        <p>The goal is to move from <em>static content</em> → to <em>structured competitive intelligence</em> → to <em>intelligent competitive coaching</em>. The prototype treats AI as a structured reasoning engine, not just a content generator.</p>
+        
+        <figure class="screenshot">
+            <img src="../images/battlecoach-home.jpg" alt="BattleCoach home screen">
+            <figcaption>The starting point: sellers create a deal and BattleCoach generates everything from there.</figcaption>
+        </figure>
+        
+        <p>When a seller enters a deal, BattleCoach doesn't serve up a static PDF. It generates contextual guidance based on the deal stage, competitor, and vertical—complete with specific plays, talk tracks, and traps to avoid.</p>
+        
+        <figure class="screenshot">
+            <img src="../images/battlecoach-coach-mode.jpg" alt="BattleCoach Coach Mode with recommended plays">
+            <figcaption>Coach Mode: AI-generated competitive plays tailored to this specific deal (Finalist stage, vs. Coupa, Manufacturing vertical).</figcaption>
+        </figure>
+        
+        <p>Look at what Coach Mode generates for a deal against Coupa in Manufacturing:</p>
+        
+        <ul>
+            <li><strong>"Executive narrative + finalist meeting plan"</strong>—Build a 30-min exec flow with proof points, rollout plan, and risk controls</li>
+            <li><strong>"Pre-empt competitor 'last-mile' traps"</strong>—Counter Coupa's typical demo and pricing tactics</li>
+            <li><strong>"Stop the UI-only conversation"</strong>—Shift from "easy UX" to governance, adoption at scale, and rollout patterns</li>
+        </ul>
+        
+        <p>This isn't generic battlecard content. It's <em>deal-specific competitive coaching</em>—the kind of guidance that used to require a PMM to personally review every deal.</p>
+        
+        <figure class="screenshot">
+            <img src="../images/battlecoach-battlecard.jpg" alt="BattleCoach Battlecard tab">
+            <figcaption>Battlecard Mode: Deep competitive intel including "How They Sell" and "Landmines / FUD Responses."</figcaption>
+        </figure>
+        
+        <p>Switch to the Battlecard tab and you get the competitive intelligence layer: how the competitor sells, typical discovery questions they use, and pre-built responses to common FUD like "SAP is complex" or "Ariba UX is dated."</p>
+        
+        <h2>Why This Matters Beyond SAP</h2>
+        
+        <p>What Soo is building represents a fundamental shift in how competitive intelligence could work. Instead of sending decks to the field and hoping differentiation sticks, BattleCoach delivers:</p>
+        
+        <ul>
+            <li><strong>Rehearsal before executive conversations</strong>—sellers can practice against simulated scenarios</li>
+            <li><strong>Repeatable competitive thinking</strong>—not dependent on individual PMM availability</li>
+            <li><strong>Faster confidence in deal strategy</strong>—guidance in minutes, not days</li>
+            <li><strong>Institutionalized PMM intelligence</strong>—tribal knowledge becomes scalable systems</li>
+        </ul>
+        
+        <h2>The Bigger Lesson</h2>
+        
+        <p>What makes Soo's approach remarkable isn't just the technology—it's the reframe. She recognized that AI for PMM isn't about writing faster. It's about building new capabilities:</p>
+        
+        <blockquote>
+            <p>"AI is not just a writing assistant. It can be a simulation engine, a structured thinking partner, a system that captures institutional differentiation, and a way to prototype new enablement models before formal investment."</p>
+        </blockquote>
+        
+        <p>What started as a workshop proposal is now shaping how competitive excellence could become an embedded capability—not just an asset repository.</p>
+        
+        <div class="cta-box">
+            <h3>Building Something Similar?</h3>
+            <p>We want to hear from PMM teams using AI to transform their work. Share your story.</p>
+            <a href="mailto:chris@chrisohara.com">Get in Touch →</a>
+        </div>
+        
+        <div class="author-box">
+            <img src="../images/soo-shim.jpg" alt="Hyunsoo Soo Shim" class="author-avatar">
+            <div class="author-info">
+                <h4>Hyunsoo "Soo" Shim</h4>
+                <p>Soo leads competitive field readiness initiatives for Finance and Procurement LOB Product Marketing at SAP, building scalable systems that turn positioning into winning execution. Her work sits at the intersection of strategy, community building, and AI-enabled enablement.</p>
+            </div>
+        </div>
+    </article>
+    
+    <footer>
+        <div class="footer-inner">
+            <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+            <div class="footer-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            <a href="https://futureofproductmarketing.com">PMM Academy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

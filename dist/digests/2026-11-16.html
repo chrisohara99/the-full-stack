@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 16, 2026 | The Full Stack</title>
+    <meta name="description" content="Claude captures 12.3% of all software purchases — 2.1x ChatGPT. Google unveils Gemini 4 Hydrogen with multi-agent orchestration. Cloudflare open-sources Kitesurf browser engine for AI agents. Adobe: 71% of brands report revenue growth from generative AI marketing.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-16.html">
+    
+    <meta property="og:title" content="Daily Digest — November 16, 2026 | The Full Stack">
+    <meta property="og:description" content="Claude 12.3% of Purchases. Gemini 4 Hydrogen Ships. Cloudflare Kitesurf Open Source. CrowdStrike $495M Agent Security. Adobe 71% AI Revenue.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-16.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Monday, November 16, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Claude Captures 12.3% of All Software Purchases — 2.1x ChatGPT, Google Unveils Gemini 4 Hydrogen with Multi-Agent Orchestration, Cloudflare Open-Sources Kitesurf Browser Engine</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Claude Captures 12.3% of All Enterprise Software Purchases — More Than Double ChatGPT's 5.9% Share</h2>
+            <p>Cledara's real-time AI Market Map, updated November 16, reveals that Anthropic's Claude now accounts for 12.3% of all software purchases and renewals across its customer base — more than double OpenAI's ChatGPT at 5.9%. On its own, Claude outweighs the entire Collaboration & Productivity category (10.2%), which includes Google Workspace, Slack, Zoom, and Notion combined. The data comes from actual payment activity across 1,736 classified tools, not surveys or self-reported usage. AI Platforms & Model Ops now represent 20.1% of all software spending, making it the largest category tracked. Beyond the frontrunners, OpenRouter (0.46%), Perplexity (0.34%), and Langsmith (0.11%) fill out the long tail. The market concentration is striking: the top two AI platforms command 18.2% of all enterprise software spend, suggesting that despite hundreds of AI tools entering the market, enterprises are consolidating around a handful of foundation model providers. For product marketers, this signals a shift in competitive positioning — being "AI-powered" is table stakes; the question is which AI, and whether that matters to enterprise buyers.</p>
+            <a href="https://data.cledara.com/ai-market-map" class="source-link" target="_blank">Read on Cledara →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Google Unveils Gemini 4 Hydrogen — Faster Agentic AI, Larger Context Window, and Multi-Model Orchestration for Enterprise</h2>
+            <p>Google has announced Gemini 4 Hydrogen, the latest iteration of its foundation model family, featuring faster agentic capabilities, a significantly expanded context window, and new multi-model orchestration features designed for enterprise deployments. The release comes as the AI agent ecosystem accelerates: IBM and Microsoft launched Imagine Enterprise with 6,000+ prebuilt agents, LangChain raised $300 million at a $3 billion valuation for agent governance tools, and Anthropic is connecting Claude to manufacturing systems. Gemini 4 Hydrogen's multi-model orchestration allows enterprises to coordinate specialized models across complex workflows — a capability that addresses the emerging challenge of managing agent sprawl. For marketing technologists, the context window expansion matters: longer context means agents can process entire campaign briefs, historical performance data, and brand guidelines in a single pass without chunking. The faster agentic processing also closes the gap with Claude's speed advantage in extended reasoning tasks. Google hasn't released pricing, but the pattern across the industry is clear: agentic capabilities are becoming the primary competitive battleground for enterprise AI.</p>
+            <a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-2026-11-14" class="source-link" target="_blank">Read on AI Agents Directory →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Cloudflare Open-Sources Kitesurf — Its Workers-Based Browser Engine for AI Agents Now Available Under Apache 2.0</h2>
+            <p>Cloudflare has released Kitesurf, its stateless browser engine built for AI agents, as open-source software under the Apache 2.0 license. The engine runs on Cloudflare Workers and is now available on GitHub for developers to inspect, modify, and deploy. Kitesurf solves a critical infrastructure problem for agent builders: AI agents need to interact with the web, but traditional headless browsers are stateful, resource-intensive, and difficult to scale. Cloudflare's approach treats browser sessions as ephemeral compute that spins up, executes a task, and disappears — the same pattern that made serverless functions dominant in modern architecture. The open-source release signals Cloudflare's bet that the real money is in the infrastructure layer beneath agents, not in proprietary browser tooling. For enterprises building agentic workflows, Kitesurf offers a path to web interaction without maintaining browser farms or paying per-seat for commercial solutions. The timing aligns with the broader MCP (Model Context Protocol) movement: as agents need to connect to more systems, standardized tooling for those connections becomes essential infrastructure.</p>
+            <a href="https://mlq.ai/news/cloudflare-open-sources-kitesurf-its-workers-based-browser-engine-for-ai-agents" class="source-link" target="_blank">Read on MLQ.ai →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>CrowdStrike Acquires Two AI Agent Security Startups for $495 Million — Doubling Down After Record $333M ARR Quarter</h2>
+            <p>CrowdStrike has acquired two AI agent security startups for a combined $495 million, signaling a major expansion of its AI agent security offerings following a record quarter that added $333 million in ARR. The acquisitions come as enterprises race to deploy AI agents across workflows — and as security teams scramble to understand what "securing an agent" even means. The challenge is real: agents operate with delegated authority, make decisions autonomously, and access sensitive systems in ways traditional security models weren't designed to handle. CrowdStrike's bet is that the same firms deploying agents will need purpose-built security tooling to govern them. The $495 million price tag signals how seriously the market takes the AI security gap. For enterprise marketers, this creates a new evaluation criterion when selecting AI tools: not just "what can this agent do?" but "how do we secure what it does?" The CrowdStrike moves also suggest that the AI agent security market is consolidating before it fully forms — large security incumbents are buying their way into the category rather than building from scratch.</p>
+            <a href="https://www.tikr.com/blog/crowdstrike-doubles-down-on-ai-agents-with-495-million-in-deals-after-a-record-333-million-arr-quarter" class="source-link" target="_blank">Read on TIKR →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Adobe: 71% of Consumer Brands Report Revenue Growth from Generative AI Marketing — But the Money Is in Efficiency, Not Creativity</h2>
+            <p>Adobe's 2026 retail research finds that 71% of surveyed consumer brands report significant or moderate improvements in revenue growth from marketing initiatives using generative AI, while 74% report improvements in consumer engagement and support. But the Los Angeles Times' analysis of how Southern California consumer brands are actually deploying AI reveals a pragmatic story beneath the headline: the biggest wins come from unglamorous problems like demand forecasting, inventory optimization, and personalization without additional marketing spend. A beauty company forecasting by shade. An electronics firm anticipating regional demand. A food brand matching production to expected sales before perishable inventory becomes a liability. The AI conversation for the C-suite is shifting from "what should our AI strategy be?" to "where are we spending money today that AI could help us spend more intelligently?" For product marketers, this reframes the value proposition: AI's clearest enterprise ROI isn't in creative generation — it's in the operational decisions that determine whether that creative ever reaches the right customer at the right time with the right product available.</p>
+            <a href="https://www.latimes.com/b2b/consumer-goods-retail/story/2026-11-15/ai-consumer-brands-southern-california" class="source-link" target="_blank">Read on LA Times →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The Cledara data is the most important signal in today's digest — and possibly the most important market data we've seen all year.</strong> Claude capturing 12.3% of all software purchases, more than double ChatGPT, isn't a survey or estimate. It's actual payment activity. And it matters because it shows enterprise adoption has already consolidated around foundation model providers in a way that makes the "AI-powered" marketing claim meaningless. Everyone is AI-powered now. The question is which AI, and whether that creates lock-in or leverage.<br><br>Cloudflare open-sourcing Kitesurf is the kind of move that reshapes infrastructure without making headlines. Browser interaction is the bottleneck for agentic AI — agents can reason, plan, and coordinate, but actually doing things on the web requires browser tooling that barely exists at enterprise scale. Cloudflare's bet is that the money is in the network layer, not the browser layer, so giving away the browser tooling drives traffic to their edge compute business. It's the serverless playbook all over again: make the thing above you free, charge for the thing below.<br><br>The CrowdStrike acquisitions reveal where enterprise anxiety is concentrating. Companies are deploying agents faster than security teams can evaluate them. The $495 million price tag for two startups — in a category that barely existed 18 months ago — shows how urgently incumbents want a seat at the table. Expect every major security vendor to have an "agent security" story within six months.<br><br>Adobe's 71% revenue growth stat will get quoted in every AI vendor's sales deck. But the LA Times reporting tells the real story: the money isn't in AI-generated creative. It's in demand forecasting, inventory optimization, and personalization that doesn't require additional spend. The CFO case for AI isn't "we can make cooler ads" — it's "we can stop losing money on clearance racks and stockouts." Product marketers should take note: the ROI proof points that close deals are operational, not creative.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-15.html">← November 15, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>

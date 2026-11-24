@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'Hara Home Search — Daily Update</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ink: #1a1a2e;
+            --paper: #faf9f7;
+            --accent: #2d6a4f;
+            --accent-light: #d8f3dc;
+            --muted: #6b7280;
+            --border: #e5e2dd;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Source Sans 3', Georgia, serif;
+            background: linear-gradient(180deg, #e8e6e1 0%, #d5d2cc 100%);
+            color: var(--ink);
+            line-height: 1.7;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            background: var(--paper);
+            border-radius: 2px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 8px 30px rgba(0,0,0,0.12);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
+            color: #fff;
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+        .header-icon { font-size: 3rem; margin-bottom: 0.5rem; }
+        .header h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        .header .date {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        .criteria {
+            background: var(--accent-light);
+            padding: 1.25rem 2rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .criteria-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            .criteria-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        .criteria-item .label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--muted);
+            margin-bottom: 0.25rem;
+        }
+        .criteria-item .value {
+            font-weight: 700;
+            color: var(--ink);
+            font-size: 0.95rem;
+        }
+        .content { padding: 2rem; }
+        h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--ink);
+        }
+        .market-snapshot {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        @media (max-width: 600px) {
+            .market-snapshot { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 400px) {
+            .market-snapshot { grid-template-columns: 1fr; }
+        }
+        .town-card {
+            background: #f8f7f5;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+            text-decoration: none;
+            display: block;
+            transition: all 0.2s;
+        }
+        .town-card:hover {
+            border-color: var(--accent);
+            box-shadow: 0 4px 12px rgba(45,106,79,0.15);
+            transform: translateY(-2px);
+        }
+        .town-card h3 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+            color: var(--ink);
+        }
+        .town-card .count {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        .town-card .label {
+            font-size: 0.8rem;
+            color: var(--muted);
+        }
+        .search-links {
+            margin: 2rem 0;
+        }
+        .search-link {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 1.25rem;
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin-bottom: 0.75rem;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .search-link:hover {
+            border-color: var(--accent);
+            box-shadow: 0 4px 12px rgba(45,106,79,0.15);
+        }
+        .search-link .icon {
+            font-size: 1.5rem;
+        }
+        .search-link .info { flex: 1; }
+        .search-link .name {
+            font-weight: 600;
+            color: var(--ink);
+            font-size: 1rem;
+        }
+        .search-link .desc {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+        .search-link .arrow {
+            color: var(--accent);
+            font-size: 1.25rem;
+        }
+        .tips {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            border-radius: 8px;
+            padding: 1.25rem;
+            margin-top: 2rem;
+        }
+        .tips h3 {
+            color: #92400e;
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+        .tips ul {
+            margin: 0;
+            padding-left: 1.25rem;
+            font-size: 0.9rem;
+            color: #78350f;
+        }
+        .tips li { margin-bottom: 0.35rem; }
+        .footer {
+            background: var(--ink);
+            color: rgba(255,255,255,0.7);
+            padding: 1.5rem 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+        .footer a {
+            color: #86efac;
+            text-decoration: none;
+        }
+        .new-badge {
+            display: inline-block;
+            background: #dc2626;
+            color: #fff;
+            font-size: 0.6rem;
+            font-weight: 700;
+            padding: 0.15rem 0.5rem;
+            border-radius: 100px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-left: 0.5rem;
+            vertical-align: middle;
+        }
+        .home-of-day {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border: 2px solid #f59e0b;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            text-decoration: none;
+            display: block;
+            transition: all 0.2s;
+        }
+        .home-of-day:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(245,158,11,0.25);
+        }
+        .home-of-day-header {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        .home-of-day-header h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.1rem;
+            color: #92400e;
+            margin: 0;
+        }
+        .home-of-day-badge {
+            background: #f59e0b;
+            color: #fff;
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 0.2rem 0.6rem;
+            border-radius: 100px;
+            text-transform: uppercase;
+        }
+        .home-of-day-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            align-items: center;
+        }
+        @media (max-width: 500px) {
+            .home-of-day-content { grid-template-columns: 1fr; }
+        }
+        .home-of-day-details h4 {
+            font-size: 1.4rem;
+            color: var(--ink);
+            margin-bottom: 0.25rem;
+        }
+        .home-of-day-details .address {
+            font-size: 0.95rem;
+            color: var(--muted);
+            margin-bottom: 0.75rem;
+        }
+        .home-of-day-stats {
+            display: flex;
+            gap: 1.25rem;
+        }
+        .home-of-day-stats .stat {
+            text-align: center;
+        }
+        .home-of-day-stats .stat-value {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .home-of-day-stats .stat-label {
+            font-size: 0.75rem;
+            color: var(--muted);
+            text-transform: uppercase;
+        }
+        .home-of-day-cta {
+            text-align: right;
+            color: #92400e;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .price-reduced {
+            display: inline-block;
+            background: #dc2626;
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            margin-left: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">🏡</div>
+            <h1>O'Hara Home Search</h1>
+            <p class="date">Daily Update — June 4, 2026</p>
+        </div>
+        
+        <div class="criteria">
+            <div class="criteria-grid">
+                <div class="criteria-item">
+                    <div class="label">Location</div>
+                    <div class="value">North Shore LI</div>
+                </div>
+                <div class="criteria-item">
+                    <div class="label">Boundary</div>
+                    <div class="value">North of 25A</div>
+                </div>
+                <div class="criteria-item">
+                    <div class="label">Bedrooms</div>
+                    <div class="value">3+</div>
+                </div>
+                <div class="criteria-item">
+                    <div class="label">Price Range</div>
+                    <div class="value">$650K–$1.5M</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <a href="https://www.coldwellbankerhomes.com/ny/centerport/200-van-buren-st/pid_71634915/" class="home-of-day" target="_blank">
+                <div class="home-of-day-header">
+                    <h3>🏠 Home of the Day — Just Listed!</h3>
+                    <span class="home-of-day-badge">June 4</span>
+                </div>
+                <div class="home-of-day-content">
+                    <div class="home-of-day-details">
+                        <h4>$849,900</h4>
+                        <p class="address">200 Van Buren St, Centerport, NY 11721</p>
+                        <div class="home-of-day-stats">
+                            <div class="stat">
+                                <div class="stat-value">4</div>
+                                <div class="stat-label">Beds</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value">2</div>
+                                <div class="stat-label">Baths</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value">1,662</div>
+                                <div class="stat-label">Sqft</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="home-of-day-cta">
+                        <p style="margin: 0; font-size: 0.85rem; color: #78350f;">🏠 Expanded Cape • Hardwood Floors • Central AC<br>🔥 Fireplace • 🏫 Harborfields Schools<br><strong style="color: #166534;">Listed 6 days ago • MLS# 1005176</strong></p>
+                        <p style="margin: 0.5rem 0 0;">View Listing →</p>
+                    </div>
+                </div>
+            </a>
+            
+            <div style="background: #f0fdf4; border: 1px solid #86efac; border-radius: 8px; padding: 1rem; margin-bottom: 2rem;">
+                <p style="font-size: 0.85rem; color: #166534; margin: 0;"><strong>📌 Previous Featured:</strong> <a href="https://www.zillow.com/homedetails/14-Brittany-Ct-Northport-NY-11768/59559124_zpid/" style="color: #15803d;" target="_blank">14 Brittany Ct, Northport — $1.075M</a> • <a href="https://www.zillow.com/homedetails/4-Meadowood-Ct-Huntington-NY-11743/59566263_zpid/" style="color: #15803d;" target="_blank">4 Meadowood Ct, Huntington — $750K</a> • <a href="https://www.zillow.com/homedetails/22-Prospect-Rd-Centerport-NY-11721/59558362_zpid/" style="color: #15803d;" target="_blank">22 Prospect Rd, Centerport — $649K</a></p>
+            </div>
+            
+            <h2>📊 North Shore Towns</h2>
+            <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 1rem;">Click a town to search:</p>
+            <div class="market-snapshot">
+                <a href="https://www.zillow.com/lloyd-harbor-ny/homes/for_sale/?searchQueryState=%7B%22filterState%22%3A%7B%22price%22%3A%7B%22min%22%3A650000%2C%22max%22%3A1500000%7D%2C%22beds%22%3A%7B%22min%22%3A3%7D%2C%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%7D" class="town-card" target="_blank">
+                    <h3>Lloyd Harbor</h3>
+                    <div class="count">🌲</div>
+                    <div class="label">Estates • Private beaches</div>
+                </a>
+                <a href="https://www.zillow.com/huntington-ny/homes/for_sale/?searchQueryState=%7B%22filterState%22%3A%7B%22price%22%3A%7B%22min%22%3A650000%2C%22max%22%3A1500000%7D%2C%22beds%22%3A%7B%22min%22%3A3%7D%2C%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%7D" class="town-card" target="_blank">
+                    <h3>Huntington</h3>
+                    <div class="count">🏘️</div>
+                    <div class="label">Walkable village • Dining</div>
+                </a>
+                <a href="https://www.zillow.com/cold-spring-harbor-ny/homes/for_sale/?searchQueryState=%7B%22filterState%22%3A%7B%22price%22%3A%7B%22min%22%3A650000%2C%22max%22%3A1500000%7D%2C%22beds%22%3A%7B%22min%22%3A3%7D%2C%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%7D" class="town-card" target="_blank">
+                    <h3>Cold Spring Harbor</h3>
+                    <div class="count">🌊</div>
+                    <div class="label">Harbor views • Top schools</div>
+                </a>
+                <a href="https://www.zillow.com/oyster-bay-ny/homes/for_sale/?searchQueryState=%7B%22filterState%22%3A%7B%22price%22%3A%7B%22min%22%3A650000%2C%22max%22%3A1500000%7D%2C%22beds%22%3A%7B%22min%22%3A3%7D%2C%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%7D" class="town-card" target="_blank">
+                    <h3>Oyster Bay</h3>
+                    <div class="count">🦪</div>
+                    <div class="label">Historic • Waterfront</div>
+                </a>
+                <a href="https://www.zillow.com/northport-ny/homes/for_sale/?searchQueryState=%7B%22filterState%22%3A%7B%22price%22%3A%7B%22min%22%3A650000%2C%22max%22%3A1500000%7D%2C%22beds%22%3A%7B%22min%22%3A3%7D%2C%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%7D" class="town-card" target="_blank">
+                    <h3>Northport</h3>
+                    <div class="count">⛵</div>
+                    <div class="label">Village charm • Marina</div>
+                </a>
+                <a href="https://www.zillow.com/locust-valley-ny/homes/for_sale/?searchQueryState=%7B%22filterState%22%3A%7B%22price%22%3A%7B%22min%22%3A650000%2C%22max%22%3A1500000%7D%2C%22beds%22%3A%7B%22min%22%3A3%7D%2C%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%7D" class="town-card" target="_blank">
+                    <h3>Locust Valley</h3>
+                    <div class="count">🍂</div>
+                    <div class="label">Gold Coast • Equestrian</div>
+                </a>
+                <a href="https://www.zillow.com/centerport-ny/homes/for_sale/?searchQueryState=%7B%22filterState%22%3A%7B%22price%22%3A%7B%22min%22%3A650000%2C%22max%22%3A1500000%7D%2C%22beds%22%3A%7B%22min%22%3A3%7D%2C%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%7D" class="town-card" target="_blank">
+                    <h3>Centerport</h3>
+                    <div class="count">🏡</div>
+                    <div class="label">Quiet coves • Vanderbilt</div>
+                </a>
+            </div>
+            
+            <h2>🔗 Search Links</h2>
+            <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 1rem;">Click to view listings with your filters pre-applied:</p>
+            
+            <div class="search-links">
+                <a href="https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22mapBounds%22%3A%7B%22north%22%3A40.97%2C%22south%22%3A40.85%2C%22east%22%3A-73.20%2C%22west%22%3A-73.68%7D%2C%22filterState%22%3A%7B%22price%22%3A%7B%22min%22%3A650000%2C%22max%22%3A1500000%7D%2C%22beds%22%3A%7B%22min%22%3A3%7D%2C%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%7D" class="search-link" target="_blank">
+                    <div class="icon">🏠</div>
+                    <div class="info">
+                        <div class="name">Zillow</div>
+                        <div class="desc">Map bounded to North Shore • Great photos</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                
+                <a href="https://www.redfin.com/zipcode/11724/filter/min-price=650k,max-price=1.5M,min-beds=3,viewport=40.97:40.85:-73.20:-73.68" class="search-link" target="_blank">
+                    <div class="icon">🔴</div>
+                    <div class="info">
+                        <div class="name">Redfin</div>
+                        <div class="desc">Accurate data • Tour scheduling</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                
+                <a href="https://www.realtor.com/realestateandhomes-search/Cold-Spring-Harbor_NY/beds-3/price-650000-1500000" class="search-link" target="_blank">
+                    <div class="icon">🏡</div>
+                    <div class="info">
+                        <div class="name">Realtor.com</div>
+                        <div class="desc">MLS direct • Open house info</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                
+                <a href="https://www.compass.com/homes-for-sale/huntington-ny/?minPrice=650000&maxPrice=1500000&minBeds=3" class="search-link" target="_blank">
+                    <div class="icon">🧭</div>
+                    <div class="info">
+                        <div class="name">Compass</div>
+                        <div class="desc">Luxury focus • Exclusive listings</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                
+                <a href="https://www.danielgale.com/search/for-sale/" class="search-link" target="_blank">
+                    <div class="icon">🏛️</div>
+                    <div class="info">
+                        <div class="name">Daniel Gale Sotheby's</div>
+                        <div class="desc">Long Island experts • Local knowledge</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                
+                <a href="https://search.luckytolivehererealty.com/" class="search-link" target="_blank">
+                    <div class="icon">🍀</div>
+                    <div class="info">
+                        <div class="name">Lucky to Live Here Realty</div>
+                        <div class="desc">North Shore specialists • 5 Harbors experts</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+            </div>
+            
+            <div class="tips">
+                <h3>💡 Pro Tips</h3>
+                <ul>
+                    <li><strong>North of 25A only</strong> — verify listings are north of Route 25A (the dividing line)</li>
+                    <li><strong>Set up alerts</strong> on Zillow & Redfin for instant new listing notifications</li>
+                    <li><strong>Sort by "Newest"</strong> to catch fresh listings first</li>
+                    <li><strong>Check Sunday nights</strong> — many listings go live Monday morning</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Updated daily at 8:00 AM ET</p>
+            <p style="margin-top: 0.5rem;">Questions? Reply to this email or text Chris</p>
+        </div>
+    </div>
+</body>
+</html>

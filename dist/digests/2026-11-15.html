@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 15, 2026 | The Full Stack</title>
+    <meta name="description" content="Microsoft global outage freezes 74 countries for 24 hours. Jensen Huang resigns from Nvidia amid spy allegations. Anthropic IPO roadshow opens at $70-78 targeting $64B. AI budgets beat ABM as top B2B marketing priority.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-15.html">
+    
+    <meta property="og:title" content="Daily Digest — November 15, 2026 | The Full Stack">
+    <meta property="og:description" content="Microsoft 74-Country Outage. Jensen Huang Resigns. Anthropic $64B IPO. AI Beats ABM in Budgets. China One-Person AI Companies.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-15.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Sunday, November 15, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Microsoft Global Outage Freezes 74 Countries for 24 Hours, Jensen Huang Resigns from Nvidia Amid Spy Allegations, Anthropic IPO Roadshow Opens at $70–78 Targeting $64B</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Microsoft Global Outage Hits 74 Countries — Outlook, Teams, and Copilot Went Dark for Nearly 24 Hours in Worst 2026 Disruption</h2>
+            <p>Microsoft's email and collaboration infrastructure collapsed on November 12, freezing Outlook, Teams, and Copilot across 74 countries for roughly 24 hours. Downdetector logged over 130,000 user reports as the outage cascaded from Exchange Online into Teams, Defender, and Intune admin tools. Finance was hit hard: Taiwanese foreign banks fell back to fax machines, Euronext instructed firms to phone in trades, and a European bond repurchase was halted. Norway's parliament lost email, 80–90 Danish municipalities reported disruptions, the UK's NHS pivoted to paper records, and a Manchester court hearing was suspended. Microsoft says this was not a cyberattack and that AI agents played no role — the company blames a network-capacity upgrade that created a vulnerability surfacing after a subsequent change. This marks Microsoft's second major outage this year, following a days-long authentication failure in September. House Homeland Security Chair Andrew Garbarino is seeking answers from Microsoft and CISA, calling attention to concentration risk when critical infrastructure depends on a handful of providers. Investors didn't panic — Microsoft stock was flat Friday — but the episode has renewed calls for digital sovereignty in Western Europe and questions about the Pentagon's exposure after its $9.7 billion Microsoft contract.</p>
+            <a href="https://www.theguardian.com/technology/live/2026/nov/13/microsoft-outage-down-today-live-update-outlook-teams-365-when-fixed-latest-status-cause-news" class="source-link" target="_blank">Read on The Guardian →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Jensen Huang Resigns as Nvidia CEO — Founder's 33-Year Tenure Ends Amid Affair and Alleged Chinese Spy Operation</h2>
+            <p>Nvidia's board accepted Jensen Huang's resignation on November 12, ending a 33-year run at the company he co-founded and built into a $5.7 trillion AI infrastructure giant. CFO Colette Kress stepped in as interim CEO while maintaining her finance role, and longtime director Harvey C. Jones became Nvidia's first board chair. The crisis unfolded over two weeks: on November 8, Huang disclosed an affair to employees, prompting an independent board investigation after U.S. officials reportedly suspected that a Megaspeed executive close to him worked for Chinese intelligence. Megaspeed, a significant Nvidia customer, reportedly purchased $4.8 billion of chips. These are allegations — no charges have been filed, and Huang says he was unaware of any intelligence links. China and the businesswoman's former company deny wrongdoing. The resignation rattles the entire AI ecosystem: Nvidia participated in 121 startup financings this year, and Wall Street is wondering whether its investment pace — and its unique position as kingmaker for AI infrastructure — can continue. Commerce Secretary Howard Lutnick and Huang have both been summoned to testify before a Senate committee next month. President Trump said he does not plan to raise the Nvidia matter in next week's China visit.</p>
+            <a href="https://fortune.com/2026/11/14/jensen-huang-nvidia-ai-5-7-trillion-downfall/" class="source-link" target="_blank">Read on Fortune →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Anthropic IPO Roadshow Opens at $70–78 Per Share — 825 Million Shares Targeting Up to $64.4 Billion as Claude Maker Goes Public</h2>
+            <p>Anthropic launched its IPO roadshow on November 10, setting a price range of $70 to $78 per share for 825 million shares that could raise up to $64.4 billion — potentially the largest public offering ever. Nasdaq trading is expected to begin November 19. According to reports, investor subscriptions have reached approximately six times the shares being offered. The Claude maker is going public alongside a $26 billion private placement, pursuing dual tracks of capital raising at a moment of intense AI competition. The roadshow opens under twin shadows: pending litigation over frontier AI safety and compute costs that continue to pressure margins. OpenAI, meanwhile, banked another $11 billion this week at a $1.25 trillion valuation and launched ChatGPT Wallet. The timing is charged — Anthropic is asking investors to buy into the AI buildout just as Nvidia's leadership crisis creates uncertainty about infrastructure supply and the Microsoft outage demonstrates cloud concentration risk. The IPO will serve as a referendum on whether the market believes AI's promise justifies its current valuation levels.</p>
+            <a href="https://www.nytimes.com/2026/11/13/business/anthropic-ipo-roadshow.html" class="source-link" target="_blank">Read on NYT →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>AI Budgets Beat ABM as Top B2B Marketing Priority — 60.4% Increasing Spend on AI Tools, Surpassing Last Year's Leader by 16 Points</h2>
+            <p>The B2BMX Insights 2026 Benchmark Report finds 60.4% of B2B marketers are increasing budgets for AI-powered marketing tools and platforms — a 16-point jump over last year's top priority, account-based marketing at 44.7%. Half of respondents are reallocating existing budget toward AI, cutting spend where AI now handles work more efficiently. Content is where the money lands: 70% use AI to draft and scale content, and 75% have generative AI content tools in their martech stack, making it the most widely adopted tool category in the survey. But adoption outpaces impact: while 87% of marketers using AI content tools report higher productivity, only 39% report better content performance. Gartner's 2026 CMO Spend Survey found CMOs allocating 15.3% of marketing budgets to AI initiatives, yet only 30% are ready to scale AI capabilities. Meanwhile, HubSpot found 73% of marketers saying their budget faces more scrutiny than before. The message for 2027 budget planning is clear: AI adoption is table stakes, but proving AI-assisted content actually performs better — not just gets produced faster — is where the real budget defense lives.</p>
+            <a href="https://www.marketscale.com/industries/marketing-tech/ai-pushes-abm-out-of-first-place-in-b2b-marketing-budgets-for-2026" class="source-link" target="_blank">Read on MarketScale →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>China Is Mass-Producing One-Person AI Companies — Government Urges Citizens to Become AI Entrepreneurs as Competition Intensifies</h2>
+            <p>Bloomberg Businessweek reports that China's government is actively urging citizens across the country to become AI entrepreneurs, spurring a wave of one-person AI companies. The model represents a different approach to the AI buildout than the U.S. pattern of massive capital concentration in a handful of frontier labs. While American AI development flows through OpenAI, Anthropic, Google, and Meta — each requiring billions in compute infrastructure — China is experimenting with distributed entrepreneurship that leverages open-source models (particularly DeepSeek's recent advances) and lower-cost inference. The policy push comes as U.S.-China AI competition intensifies: this week alone, U.S. officials questioned whether the Nvidia CEO was compromised by Chinese intelligence operations, while DeepSeek continues to narrow the capability gap with Western frontier models at dramatically lower price points. The competition is fierce, Bloomberg notes — these aren't lifestyle businesses but high-pressure ventures racing to find product-market fit before the window closes. For enterprise marketers, the China AI entrepreneurship surge signals an eventual flood of low-cost AI tools built on open-source foundations, further commoditizing capabilities that seemed proprietary just months ago.</p>
+            <a href="https://www.bloomberg.com/businessweek" class="source-link" target="_blank">Read on Bloomberg →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>This week exposed the fragility beneath the AI boom — and the market barely flinched.</strong> Microsoft freezing 74 countries for 24 hours demonstrates what concentration risk actually looks like: NHS staff pivoting to paper, bond trades halting, courts suspending hearings. The company blamed a capacity upgrade, not AI or cyberattacks, but the cause matters less than the lesson: critical infrastructure running through a single vendor creates a single point of failure that scales to the entire global economy. Congress is asking questions. Europe is talking sovereignty. Yet Microsoft stock stayed flat. The dependency is already too deep for customers to exit.<br><br>Jensen Huang's resignation is harder to process. The man who made "AI is eating software" feel real — who built Nvidia from a graphics card company to a $5.7 trillion infrastructure monopoly — is gone in two weeks over an affair and alleged spy links. The national security angle is explosive: U.S. intelligence reportedly suspects a Chinese operation targeted the CEO of America's most strategically important chip company. Whether the allegations prove true, the damage is done. The uncertainty around Nvidia's 121 startup investments this year alone creates ripple effects across the entire AI financing ecosystem. Senate hearings next month will probe what Commerce knew and when. For enterprise buyers, the immediate question is simpler: does Nvidia's infrastructure roadmap stay on track with Kress at the helm?<br><br>Anthropic's IPO timing is either audacious or desperate. Opening a $64 billion roadshow the same week Nvidia's leadership collapses, Microsoft's cloud fails globally, and market confidence in AI infrastructure wavers — that takes conviction. The 6x oversubscription suggests investors still want the AI exposure, but the valuation will test just how much they're willing to pay at peak uncertainty. If Anthropic prices at the top of the range and trades up, the AI boom has more runway. If it struggles, expect a repricing across the entire sector.<br><br>The B2B marketing budget story is the one that matters for the PMM audience: AI just displaced ABM as the top investment priority, and the 16-point margin isn't close. But the 87% productivity vs. 39% performance gap should worry every CMO heading into 2027 planning. AI is making content cheaper and faster. It's not yet making it better. The teams that can prove AI-assisted work outperforms the old way — not just costs less — will be the ones that defend their budgets when CFOs come asking.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-14.html">← November 14, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 19, 2026 | The Full Stack</title>
+    <meta name="description" content="54% of enterprises abandon agentic AI projects due to poor ROI. Microsoft and Salesforce announce Copilotforce. MoEngage launches Merlin Agent. BigCommerce ships Shopping Agent. Dell says enterprise AI competition shifts from GPU supply to token costs.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-19.html">
+    
+    <meta property="og:title" content="Daily Digest — November 19, 2026 | The Full Stack">
+    <meta property="og:description" content="54% Abandon Agentic AI. MS+Salesforce Copilotforce. MoEngage Merlin Agent. BigCommerce Shopping Agent. Dell: GPU to Token Shift.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-19.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Thursday, November 19, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">54% of Enterprises Abandon Agentic AI Projects Due to Poor ROI, Microsoft and Salesforce Announce Copilotforce Integration, Dell Says Enterprise AI Shifts from GPU Supply to Token Costs</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>54% of Enterprises Abandon Agentic AI Projects Due to Unclear Business Value — SnapLogic Report Blames Data Foundations, Not AI Capabilities</h2>
+            <p>TechRadar reports that more than half (54%) of enterprises have abandoned their agentic AI projects due to unclear business value, according to new research from SnapLogic. The report finds that one in two IT decision-makers feel pressured to continue investing in AI agents — often from top-down organizational pressure — but a similar number (48%) struggle or expect to struggle to see desired outcomes. Here's the twist: 93% of enterprises have already established AI agent policies and governance frameworks. Three in four (77%) admit their AI agents have full or extensive access to data and business systems. Nine in ten trust agentic AI outputs. The infrastructure is there. The governance is there. The trust is there. What's missing is the data foundation. One-third (36%) now admit AI investment is progressing faster than their ability to govern AI systems. Two-thirds (64%) have already seen moderate or significant overspending despite 88% having clearly defined agentic budgets. SnapLogic CTO Jeremiah Stone put it bluntly: "Enterprises need to connect AI to the right data, applications, and workflows while gaining greater visibility into performance and cost to turn AI investment into measurable value."</p>
+            <a href="https://www.techradar.com/pro/enterprises-need-to-connect-ai-to-the-right-data-report-finds-over-half-of-firms-have-abandoned-ai-projects-over-unclear-goals" class="source-link" target="_blank">Read on TechRadar →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Microsoft and Salesforce Announce Copilotforce — Bringing Trusted Customer Context and Action into Microsoft AI Experiences</h2>
+            <p>Microsoft and Salesforce announced Copilotforce on November 17, 2026, integrating Salesforce's customer data directly into Microsoft's AI experiences. The partnership represents a significant shift in enterprise AI strategy: rather than building isolated AI capabilities, the two giants are connecting their platforms to let AI agents access the data where it actually lives. The integration brings Salesforce's CRM context — customer histories, opportunity stages, account relationships — directly into Microsoft Copilot. This addresses a persistent enterprise AI problem: AI agents can't be useful if they can't access the systems that contain business knowledge. For product marketers and sales teams, the implication is immediate: AI-powered workflows that span both Microsoft productivity tools and Salesforce customer data become possible without manual data shuttling. The partnership also signals that the enterprise AI platform wars may be evolving toward interoperability rather than winner-take-all competition. When Microsoft and Salesforce — bitter rivals in the CRM space — announce joint AI infrastructure, the message is clear: the AI opportunity is too large and the data fragmentation problem too severe for any single vendor to solve alone.</p>
+            <a href="https://riorundown.substack.com/p/ai-news-nov-18-2026-ai-infrastructure" class="source-link" target="_blank">Read on Rio Rundown →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>MoEngage Launches Merlin Agent for Marketing Campaign Automation — AI Agent Monitors Data Warehouses, CRMs, and Analytics to Spot Metric Changes</h2>
+            <p>MoEngage, the cross-channel marketing automation platform, has launched new AI agent capabilities including Merlin Agent. Practical Ecommerce reports that Merlin Agent monitors MoEngage, data warehouses, CRMs, and analytics tools to spot metric changes and automatically surface insights to marketing teams. The launch reflects the broader shift from AI as a content generator to AI as a continuous monitoring system. Rather than waiting for marketers to ask questions, Merlin Agent proactively watches for signals — a sudden drop in email engagement, an unexpected spike in cart abandonment, a shift in customer segment behavior — and alerts teams before small problems become large ones. This "always-on analyst" model represents where marketing AI is heading: systems that don't just respond to queries but continuously observe, detect anomalies, and recommend actions. For enterprise marketing teams managing complex campaigns across multiple channels, the value proposition is less about generating more content and more about never missing a signal buried in data they don't have time to review manually.</p>
+            <a href="https://www.practicalecommerce.com/new-ecommerce-tools-november-18-2026" class="source-link" target="_blank">Read on Practical Ecommerce →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>BigCommerce Ships Shopping Agent with Conversational Storefront Search — Commerce Also Developing Agentic Experiences for B2B Buyers</h2>
+            <p>Commerce, the parent company of BigCommerce, has introduced Shopping Agent, letting BigCommerce merchants build and customize an AI storefront assistant that reflects their brand and guides visitors as they browse and buy. A new conversational storefront search combines keyword relevance with semantic understanding to match everyday language with relevant products. Perhaps more significant for enterprise buyers: Commerce is also developing agentic experiences specifically for B2B buyers, including support for complex catalogs, negotiated pricing, and account requirements. The B2B angle matters because B2B purchasing has historically resisted AI automation — too many edge cases, too much relationship nuance, too many approval workflows. BigCommerce's bet is that the technology has finally caught up to B2B complexity. If Shopping Agent can handle negotiated pricing and account-specific catalogs, it's addressing the exact problems that have kept B2B commerce human-mediated. The timing aligns with this week's research showing 94% of B2B buyers use AI during purchasing (Forrester) and that AI agents are increasingly involved in vendor research before human sales conversations begin.</p>
+            <a href="https://www.globenewswire.com/news-release/2026/11/16/3403466/0/en/commerce-introduces-shopping-agent-to-enable-conversational-shopping-for-bigcommerce-merchants.html" class="source-link" target="_blank">Read on GlobeNewswire →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Dell: Enterprise AI Competition Shifts from GPU Supply to Token Costs — Infrastructure Strategy Changes as Agents Consume Compute Differently</h2>
+            <p>At the Supercomputing Conference SC26 in Chicago, Dell Technologies explained a fundamental shift in enterprise AI infrastructure strategy, as reported by DigitalToday. The competition has moved from GPU supply — where the battle was about acquiring enough chips — to token costs, where the battle is about efficient inference at scale. This shift has major implications for enterprise AI planning. During the training era, organizations competed for GPU capacity to build models. In the agentic era, they're competing on cost-per-inference for systems that make millions of small decisions continuously. Dell's framing reflects what multiple vendors have signaled this month: the infrastructure economics of AI agents differ fundamentally from chatbots or batch processing. Agents make frequent, small requests rather than occasional large ones. They run continuously rather than on-demand. They need low latency rather than high throughput. Organizations that optimized for GPT-era workloads may find their infrastructure poorly suited to agentic workloads — a potential stranded asset problem for early AI infrastructure investments.</p>
+            <a href="https://www.digitaltoday.co.kr/en/view/127609/enterprise-ai-competition-shifts-from-gpu-supply-to-token-costs" class="source-link" target="_blank">Read on DigitalToday →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The SnapLogic 54% abandonment rate is the number that should worry every enterprise AI program manager.</strong> These aren't pilot failures — 93% have governance frameworks, 77% gave agents full data access, 88% have defined budgets. The infrastructure exists. The permissions exist. The funding exists. And still, more than half have walked away. The problem, as the report makes clear, is that organizations deployed AI agents before their data foundations could support them. You can't fix this with more compute or better models. You fix it with data quality work that nobody wants to fund because it's not as exciting as AI.<br><br>The Microsoft-Salesforce Copilotforce announcement is quietly enormous. These two companies have been competing for enterprise workflows for over a decade. When they announce joint AI infrastructure, they're admitting something important: the data fragmentation problem across enterprise systems is so severe that even Microsoft can't solve it alone. The implication for smaller vendors is uncomfortable — if the giants have to cooperate to make AI agents useful, what does that mean for point solutions that only access one system?<br><br>Dell's "GPU supply to token costs" framing captures a shift I've been tracking for weeks. The economics of AI agents are fundamentally different from chatbots. Agents make constant small requests; they run 24/7; they need millisecond latency. Organizations that optimized their infrastructure for the ChatGPT era may discover those investments translate poorly to the agentic era. This is a potential stranded asset problem hiding in plain sight.<br><br>The MoEngage and BigCommerce launches show where marketing AI is actually heading: not more content generation, but continuous monitoring and proactive intervention. The "always-on analyst" that watches for signals you don't have time to track. That's a different value proposition than "AI writes your emails" — and probably a more durable one.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-18.html">← November 18, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>

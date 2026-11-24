@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start at the Bottom | The Full Stack</title>
+    <meta name="description" content="Everyone wants to talk about agents. But the architecture that actually works inverts the conversation.">
+    <meta property="og:title" content="Start at the Bottom">
+    <meta property="og:description" content="Everyone wants to talk about agents. But the architecture that actually works inverts the conversation.">
+    <meta property="og:type" content="article">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/articles/trusted-pmm-foundation.html">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Start at the Bottom",
+      "description": "Everyone wants to talk about agents. But the architecture that actually works inverts the conversation.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Chris O'Hara",
+          "url": "https://chrisohara.com"
+        },
+        {
+          "@type": "Person",
+          "name": "Sean Thomson"
+        }
+      ],
+      "datePublished": "2026-11-18",
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Full Stack",
+        "url": "https://thefullstack.chrisohara.com"
+      }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --accent-hover: #A84920;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 720px;
+            --wide-width: 960px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--sans); background: var(--bg); color: var(--text-primary); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+        
+        nav { position: sticky; top: 0; z-index: 100; background: rgba(253, 251, 247, 0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); }
+        .nav-inner { max-width: var(--wide-width); margin: 0 auto; padding: 0 24px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+        .nav-brand { font-family: var(--mono); font-size: 15px; font-weight: 500; letter-spacing: -0.02em; color: var(--text-primary); text-decoration: none; }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; align-items: center; }
+        .nav-links a { font-size: 14px; font-weight: 400; color: var(--text-secondary); text-decoration: none; transition: color 0.2s; }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header { max-width: var(--max-width); margin: 0 auto; padding: 64px 24px 32px; }
+        .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--text-tertiary); text-decoration: none; margin-bottom: 32px; transition: color 0.2s; }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+        .article-date { font-size: 13px; color: var(--text-tertiary); }
+        .article-tag { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); background: rgba(192, 86, 38, 0.08); padding: 2px 8px; border-radius: 3px; }
+        .article-title { font-family: var(--serif); font-size: 42px; font-weight: 400; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 16px; }
+        .article-subtitle { font-family: var(--serif); font-size: 20px; font-weight: 300; font-style: italic; color: var(--text-secondary); line-height: 1.5; }
+        
+        .article-body { max-width: var(--max-width); margin: 0 auto; padding: 0 24px 80px; font-family: var(--serif); font-size: 18px; line-height: 1.8; }
+        .article-body p { margin-bottom: 24px; color: var(--text-primary); }
+        .article-body strong { font-weight: 600; }
+        .article-body em { font-style: italic; }
+        .article-body a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(192, 86, 38, 0.3); transition: border-color 0.2s; }
+        .article-body a:hover { border-color: var(--accent); }
+        .article-body h2 { font-family: var(--serif); font-size: 28px; font-weight: 500; margin: 56px 0 20px; line-height: 1.3; }
+        .article-body h3 { font-family: var(--serif); font-size: 22px; font-weight: 500; margin: 40px 0 16px; line-height: 1.35; }
+        .article-body ul, .article-body ol { margin: 0 0 24px 24px; }
+        .article-body li { margin-bottom: 8px; }
+        
+        .pull-quote {
+            margin: 48px -20px;
+            padding: 32px 40px;
+            border-left: 3px solid var(--accent);
+            background: linear-gradient(135deg, rgba(192,86,38,0.04), transparent);
+        }
+        .pull-quote p {
+            font-family: var(--serif);
+            font-size: 22px;
+            line-height: 1.45;
+            color: var(--text-primary);
+            margin-bottom: 0;
+            font-style: italic;
+        }
+        
+        .series-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin: 32px 0;
+        }
+        .series-box p {
+            font-family: var(--sans);
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin: 0;
+        }
+        .series-box a { color: var(--accent); }
+        
+        footer { border-top: 1px solid var(--border-light); padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: var(--text-tertiary); }
+        footer a { color: var(--text-secondary); text-decoration: none; margin: 0 12px; }
+        footer a:hover { color: var(--accent); }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .article-header { padding: 48px 20px 24px; }
+            .article-title { font-size: 32px; }
+            .pull-quote { margin: 32px 0; padding: 24px; }
+            .pull-quote p { font-size: 19px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Writing</a>
+                <a href="/about.html">About</a>
+                <a href="https://futureofproductmarketing.com">PMM Academy</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/" class="back-link">← Back to essays</a>
+        <div class="article-meta">
+            <span class="article-date">November 2026</span>
+            <span class="article-tag">Agentic AI</span>
+        </div>
+        <h1 class="article-title">Start at the Bottom</h1>
+        <p class="article-subtitle">Everyone wants to talk about agents. The architecture that actually works inverts the conversation.</p>
+        <p style="font-family: var(--sans); font-size: 14px; color: var(--text-secondary); margin-top: 20px;">By <strong>Chris O'Hara</strong> and <strong>Sean Thomson</strong></p>
+    </header>
+    
+    <article class="article-body">
+    
+        <div class="series-box">
+            <p>This continues a thread from <a href="human-layer-agentic-ai.html">The Human Layer</a>—on what happens when you actually build the function everyone says they need.</p>
+        </div>
+        
+        <p>When Chris wrote about the human layer a few months ago—the missing function in most agentic deployments—he described a problem without fully describing a solution. The argument was that agents were being deployed into information environments that couldn't support them, that the data they retrieved didn't reflect what was actually true about customers and markets, and that someone needed to own the ongoing work of ensuring agents were grounded in reality rather than organizational fiction. That diagnosis has only gotten sharper as more companies have tried to operationalize agentic AI and discovered the same failure patterns. But the question that piece didn't fully answer was: what does it actually look like when you build this? What's the architecture?</p>
+        
+        <p>We've spent the past year working on exactly this problem inside a large enterprise—trying to figure out how product marketing, specifically, should organize itself in an agentic world. Not just which AI tools to adopt or which workflows to automate, but something more fundamental: how do you structure the relationship between human expertise, governed resources, and AI systems so that the whole thing actually works? So that agents inherit real intelligence from the people who understand customers, rather than just pattern-matching on whatever stale documents happen to be in the knowledge base?</p>
+        
+        <p>The answer, it turns out, requires inverting how most people think about agentic architecture.</p>
+        
+        <h2>The Inversion</h2>
+        
+        <p>Every conversation we've had about agentic AI in the enterprise starts at the top. What agents are you deploying? Which orchestration platform? What can the copilot do? The agents are the exciting part—they're what gets demonstrated in the all-hands meeting, what shows up in the press release, what the board asks about. The natural instinct is to start with the capabilities you want to deliver and work backward to figure out what infrastructure you need to support them.</p>
+        
+        <p>This is exactly wrong.</p>
+        
+        <p>The architecture that actually works starts at the bottom—not with agents, but with what we've come to think of as the trusted foundation. The layer of human reasoning, explicit standards, and governed resources that agents inherit their intelligence from. The CMO Skill Library architecture we've built makes this inversion visible: agents sit at the top of the stack, in what we call the consumption layer, but they're not where the intelligence lives. The intelligence lives in the foundation layer underneath, and it only reaches agents through a carefully governed middle layer that controls how it flows.</p>
+        
+        <p>Put differently: agents don't create intelligence. They consume it. And if you haven't built the layers that create and govern intelligence, the agents have nothing worth consuming.</p>
+        
+        <h2>Three Layers</h2>
+        
+        <figure style="margin: 32px 0 40px; padding: 0;">
+            <img src="/images/cmo-skill-library-architecture.jpg?v=2" alt="CMO Skill Library Architecture: Three layers showing Trusted PMM Foundation at the bottom, Governance & Orchestration in the middle, and consumption channels at the top" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+            <figcaption style="font-family: var(--sans); font-size: 14px; color: var(--text-tertiary); margin-top: 12px; text-align: center;">The CMO Skill Library architecture: one trusted foundation, consistent AI experiences across the enterprise.</figcaption>
+        </figure>
+        
+        <p>Let me walk through this concretely, because abstractions only get you so far.</p>
+        
+        <p>The foundation layer is where human expertise gets encoded into structures that AI systems can use. For product marketing, this means three things working together. First, a Book of Work—the methods, frameworks, and standards that define what product marketers actually do. Not job descriptions or org charts, but the actual activities: how competitive intelligence gets gathered and synthesized, how launch messaging gets developed and validated, how analyst briefings get structured, how sales enablement assets get created and maintained. These are the things an experienced PMM knows how to do instinctively but rarely writes down in a way that could be followed by someone—or something—else.</p>
+        
+        <p>Second, what we call the Skill Library: codified best practices that turn accumulated expertise into reusable, AI-powered workflows. When a senior product marketer writes a great launch announcement, the structure of that announcement—the information it draws on, the sequence of decisions that shaped it, the implicit knowledge about audience and context—can be extracted and encoded into a skill that other marketers, and AI systems, can invoke. The skill isn't just a template. It's a compressed version of the judgment that went into creating the original artifact, made available as a building block.</p>
+        
+        <p>Third, trusted business context: the governed repository of approved messaging, product knowledge, competitive intelligence, and market insights that everything else draws from. This is the content layer—but governed, versioned, and connected to the roles and activities that actually use it. Not a document dump, but a knowledge architecture designed to be consumed by both humans and AI systems, with clear ownership and explicit standards for what belongs and what doesn't.</p>
+        
+        <div class="pull-quote">
+            <p>"Agents don't create intelligence. They consume it. And if you haven't built the layers that create and govern intelligence, the agents have nothing worth consuming."</p>
+        </div>
+        
+        <p>The foundation layer is built and maintained by humans—in our case, something we call the PMM AI Council, a group that stewards the standards and content in partnership with the domain experts who actually own the knowledge. This isn't a one-time project. It's an ongoing function. The foundation has to evolve as products change, as markets shift, as the organization learns. Someone has to own that evolution, and that someone has to be human.</p>
+        
+        <h2>The Governance Layer</h2>
+        
+        <p>Sitting above the foundation is what we call the governance and orchestration layer—the machinery that connects human-created intelligence to AI capabilities. This is where skills get activated, where integrations with enterprise systems happen, where workflows coordinate multi-step processes, where the knowledge graph makes it possible to traverse relationships between concepts, products, customers, and market dynamics.</p>
+        
+        <p>The governance layer is where the Model Context Protocol—MCP—becomes essential. For those unfamiliar: MCP is an emerging standard for how AI systems connect to external data sources and tools in a controlled way. It's the plumbing that lets an agent reach into your CRM, your DAM, your competitive intelligence system, your brand guidelines, and pull context that's relevant to the task at hand. Without something like MCP, agents are limited to whatever information was baked into their training data or explicitly pasted into the prompt. With it, they can dynamically access the governed resources that actually reflect your business.</p>
+        
+        <p>But the governance layer isn't just about connectivity. It's about control. Which skills are approved for use, and by whom? Which integrations can agents invoke autonomously, and which require human approval? What are the boundaries between what an agent should do independently and what it should escalate? These are design decisions that require ongoing human judgment, encoded into the architecture itself. The governance layer is where you make visible the rules that determine how intelligence flows from foundation to consumption.</p>
+        
+        <h2>Where the Work Happens</h2>
+        
+        <p>Only now, at the top of the stack, do we reach the consumption layer—the AI experiences where marketers, salespeople, and other workers actually engage. This is where people typically start the conversation: the enterprise knowledge assistant, the account strategy copilot, the AI workspace where agents execute tasks on behalf of users. In our architecture, these include experiences like EKX for knowledge retrieval, Customer Strategy Explorer for account planning, Joule Work for AI-assisted execution—plus the future channels we haven't built yet but know are coming.</p>
+        
+        <p>The critical insight is that these experiences don't each need their own intelligence. They draw from the same foundation, through the same governance layer. The agent helping a marketer write a launch announcement draws on the same skill definitions, the same approved messaging, the same product knowledge as the agent helping a seller prepare for a customer briefing. Consistency isn't achieved by hoping different systems happen to agree. It's achieved by design—by ensuring that every consumption channel is grounded in the same trusted foundation.</p>
+        
+        <p>This is what it means to have one trusted PMM foundation with consistent AI experiences across the enterprise. The experiences can be different—optimized for different users, different tasks, different contexts—but the intelligence they inherit is unified. The marketer and the seller aren't getting different answers because they're using different tools. They're getting answers that reflect the same underlying truth about products, customers, and markets, because all their tools are connected to the same foundation.</p>
+        
+        <h2>What Changes</h2>
+        
+        <p>When you build this way—foundation first, consumption last—a few things become possible that weren't possible before.</p>
+        
+        <p>First, you can actually improve the intelligence over time. Because the foundation is explicit and governed, you can audit it, evolve it, correct it when it's wrong. When an agent produces a misleading output, you can trace the problem back to its source—a skill that needs refinement, a piece of messaging that needs updating, a gap in the competitive intelligence. The improvement compounds, because every fix to the foundation flows through to every consumption channel that depends on it.</p>
+        
+        <p>Second, you can scale expertise without bottlenecking on experts. The senior PMM who knows exactly how to position a product against a tricky competitor doesn't have to personally write every piece of content or answer every question. Their expertise gets encoded into the foundation—into skills, into approved frameworks, into trusted context—and then amplified through AI systems that can apply it at scale. The expert's time shifts from doing the work to governing how the work gets done.</p>
+        
+        <p>Third, you can maintain coherence as AI capabilities evolve. When the next generation of language models arrives—and they will, faster than anyone expects—you don't have to rebuild your entire AI strategy. The foundation remains stable. The governance layer adapts to new orchestration capabilities. The consumption experiences get better, automatically, because they're drawing on intelligence that was designed to be consumed by AI systems, not retrofitted after the fact.</p>
+        
+        <h2>The Role Definition Problem</h2>
+        
+        <p>One thing we didn't fully appreciate when we started this work was how central role definition would become to making the architecture function. The question of what a product marketer actually does—what activities comprise the role, how those activities connect to business outcomes, which decisions require human judgment and which can be delegated—turns out to be foundational in a very literal sense. You can't build a Book of Work without first agreeing on what work product marketing does. You can't build a Skill Library without understanding which skills matter. You can't govern context appropriately without knowing who needs it and for what.</p>
+        
+        <p>Most organizations haven't done this work. The role of product marketer—like most knowledge worker roles—has accumulated responsibilities organically over years without anyone systematically documenting what those responsibilities actually are. Ask five PMMs what their job is and you'll get five different answers, all partially correct, none complete. This ambiguity was tolerable when every PMM was figuring things out for themselves. It's intolerable when you're trying to encode expertise into systems that will operate at scale.</p>
+        
+        <p>The foundation layer forces this clarity. Building it requires the organization to articulate, explicitly, what product marketers do and how they do it. That articulation becomes the scaffolding that everything else hangs on. It's uncomfortable work—it surfaces disagreements, exposes inconsistencies, requires decisions that people have been avoiding. But it's work that needed to happen anyway. The agentic era just made it unavoidable.</p>
+        
+        <h2>What We're Actually Building</h2>
+        
+        <p>I want to be clear about what this is and isn't. This isn't a vision document or a strategy deck. It's a description of an architecture we're actually building, one layer at a time. The foundation is taking shape—the Book of Work, the initial skill definitions, the governed content repositories. The governance layer is being instrumented—the MCPs, the workflow orchestration, the knowledge graph connections. The consumption experiences are starting to come online, drawing intelligence from the layers below.</p>
+        
+        <p>It's messy. The abstractions don't always hold when they hit reality. The governance model that seemed elegant in a diagram turns out to have edge cases that require human judgment calls. Skills that seemed complete turn out to be missing crucial context that only surfaces when someone actually tries to use them. The gap between what's in the foundation and what's actually true about customers requires constant attention—which is exactly the human layer function Chris wrote about before, now embedded in an operational architecture.</p>
+        
+        <p>But it's working. Agents grounded in the foundation produce outputs that reflect genuine organizational knowledge, not just plausible-sounding text. Marketers using the consumption experiences are getting answers that are consistent with each other and consistent with approved positioning. The improvement loop—find a problem, trace it to the foundation, fix it, see the fix propagate—is functioning. The architecture creates the conditions for intelligence to compound rather than fragment.</p>
+        
+        <p>When Chris argued for the human layer, he was describing a function that most organizations hadn't built. What we've come to understand, working on this problem daily, is that the function only makes sense within an architecture designed to support it. You can't just hire someone to "ensure agents are grounded in truth" and expect them to succeed if the layers that create and govern truth don't exist. The human layer needs something to curate, to audit, to evolve. That something is the foundation.</p>
+        
+        <p>Start at the bottom. The agents will follow.</p>
+        
+    </article>
+
+    <footer>
+        <p>The Full Stack</p>
+        <p>
+            <a href="/">Essays</a>
+            <a href="/about.html">About</a>
+            <a href="https://futureofproductmarketing.com">PMM Academy</a>
+        </p>
+    </footer>
+</body>
+</html>

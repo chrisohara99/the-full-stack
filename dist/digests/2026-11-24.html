@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 24, 2026 | The Full Stack</title>
+    <meta name="description" content="Gartner: 40% of enterprise apps will have AI agents by year-end. Anthropic IPO raises $81.3B in biggest share sale ever, then market sells off. IDC finds only 8.7% have adequate business context for AI agents. Forrester predicts 1 in 5 tech dollars will go to AI in 2027.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-24.html">
+    
+    <meta property="og:title" content="Daily Digest — November 24, 2026 | The Full Stack">
+    <meta property="og:description" content="Gartner 40% AI Agent Apps. Anthropic $81.3B IPO. IDC 8.7% Context Gap. Forrester $6T Tech Spend. 72% vs 1% Agent Procurement Gap.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-24.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Tuesday, November 24, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Gartner: 40% of Enterprise Apps Will Have AI Agents by Year-End, Anthropic IPO Raises $81.3B in Biggest Share Sale Ever — Then Market Sells Off</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Gartner: 40% of Enterprise Applications Will Integrate AI Agents by End of 2026 — Up from Less Than 5% in 2025, AI Gateway Becomes Critical Control Point</h2>
+            <p>A Forbes Tech Council analysis highlights that Gartner researchers now predict 40% of enterprise applications will integrate task-specific AI agents by the end of 2026, up from less than 5% in 2025. Almost all of that traffic flows through what the industry is calling the "AI gateway" — an intermediary layer between applications and AI services that's becoming the central point for security, governance, and observability. The piece argues that most early gateway rollouts treat the layer as a routing and cost-control mechanism while assuming security happens elsewhere — inside the application, at the model provider, or in a review nobody actually scheduled. That assumption is exactly where the exposure begins. CrowdStrike's 2026 Global Threat Report found that in 2025, attackers slipped malicious instructions into generative AI tools at more than 90 organizations, turning trusted assistants into engines for credential theft. The incidents had something in common: a missing layer of control between application and model. For enterprises racing to deploy agents, the gateway decision isn't whether to centralize AI traffic (the economics demand it) but whether that central point becomes the strongest control point in the architecture — or its single largest vulnerability.</p>
+            <a href="https://www.forbes.com/councils/forbestechcouncil/2026/11/23/the-ai-gateway-is-becoming-the-enterprise-control-point/" class="source-link" target="_blank">Read on Forbes →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Anthropic IPO Raises $81.3B in Biggest Share Sale in History — Shares Jump 17% Day One, Then Markets Sell Off and Nasdaq Erases All 2026 Gains</h2>
+            <p>Anthropic, the company behind Claude, became a public company last week in the biggest share sale in history, raising $81.3 billion at $83 per share — above the $70 to $78 range set during the roadshow. On the first day of trading under ticker ANT, shares opened at $111.50 (34% above offer) before closing at $97.17, up 17%. Then the wheels came off. By Friday, shares had fallen 9% to $88.30 as a sell-off in technology shares spread worldwide. The Nasdaq erased all its 2026 gains, Nvidia fell 14% in a single day despite reporting $115.8 billion in quarterly revenue, and the FTSE 100 had its worst week since the start of the Iran war. The prospectus offers a rare window into AI economics: Anthropic's revenue grew from $41 million in 2023 to $386 million in 2024 to $4.585 billion in 2025, but the company reported a net loss of $104 billion in the first nine months of 2026. It has committed $110 billion to Amazon and at least $121.3 billion to Google for computing power. Amazon and Alphabet own nearly 11% and 10% of the company respectively. The timing is striking: the biggest AI IPO ever coincides with the moment markets decided to question whether current AI spending levels can be sustained.</p>
+            <a href="https://anicca.co.uk/blog/2026-11-23-ai-in-marketing-management/" class="source-link" target="_blank">Read on Anicca →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>IDC: Only 8.7% of Enterprises Have Adequate Business Context for AI Agents — 69% Found "Confidently Incorrect" Responses in Past 6 Months</h2>
+            <p>A new IDC study commissioned by Quantexa reveals a critical gap in enterprise AI readiness: only 8.7% of enterprises have business context available or embedded within AI and decision-making workflows, despite 73.8% rating their data quality as good or excellent. The research, titled "The Context Gap: What Agentic AI Needs to Scale," surveyed 366 leaders from banks, insurance companies, and government agencies. AI agents currently operate in 21.6% of workflows considered suitable for agentic AI, expected to rise to 32.1% within 12 months. But here's the problem: a separate VentureBeat study found that 69% of enterprises running AI agents on corporate data identified at least one "confidently incorrect" response caused by missing or inconsistent business context in the past six months. In 56% of the most significant incidents, incorrect information reached customers, suppliers, or business partners, entered financial or regulatory reports, or contributed to decisions that subsequently required reversal. The gap between self-reported data quality confidence (74% say it's good) and actual business context availability (8.7%) suggests many organizations are building agents on foundations that look solid but can't support the weight of autonomous decision-making.</p>
+            <a href="https://infotechlead.com/artificial-intelligence/enterprise-ai-agent-explainability-only-8-7-of-businesses-have-adequate-business-context-idc-finds-99830" class="source-link" target="_blank">Read on InfotechLead →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>Forrester: Global Tech Spending Hits $6 Trillion in 2027 — One Dollar in Five Goes to AI, "No Grace Period" for Organizations Still Experimenting</h2>
+            <p>Forrester's 2027 predictions report frames 2027 as "a new era of enterprise disruption" driven by AI. Global tech spending will reach over $6 trillion, with one dollar in five going to AI. The research firm's message to enterprises still running pilots: there's no grace period this time. Running governed, secure AI in production in 2027 will give organizations an advantage over competitors still experimenting and trying to get the right strategy. The prediction aligns with McKinsey's warning to banks that customers are adopting AI faster than any technology before. The implication is that the AI adoption curve isn't following the typical enterprise technology pattern where laggards can wait for best practices to emerge. The gap between AI leaders and laggards may already be widening too fast for late movers to catch up. For enterprise buyers, the $6 trillion figure frames the competitive landscape: even if your organization isn't spending aggressively on AI, your competitors and customers likely are.</p>
+            <a href="https://www.forbes.com/sites/forrester/2026/11/23/ai-enters-a-new-era-of-enterprise-disruption-in-2027/" class="source-link" target="_blank">Read on Forbes/Forrester →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>72% of Procurement Leaders Would Let AI Agents Place Orders — But Fewer Than 1% Actually Do, Visa Completes First B2B Payment by AI Agent</h2>
+            <p>A striking gap has emerged in B2B agentic commerce: 72% of procurement leaders say they would let AI agents place orders on their behalf, but fewer than 1% actually do so today. The data comes alongside news that Visa and Lianlian have completed a B2B payment made by an AI agent with its own card details — a milestone for agent-initiated commercial transactions. Meanwhile, London-based Payhawk raised $280 million to build finance software where AI agents handle company spending. The intent-versus-action gap (72% willing, <1% doing) reflects the same pattern seen across enterprise AI: organizations are enthusiastic about agentic capabilities in theory but face practical barriers around trust, liability, and integration when it comes to letting agents execute transactions autonomously. The Visa milestone matters because it demonstrates the technical feasibility of agent-initiated B2B payments. The question is no longer whether agents can place orders but whether organizations will trust them to do so — and who bears responsibility when something goes wrong.</p>
+            <a href="https://anicca.co.uk/blog/2026-11-23-ai-in-marketing-management/" class="source-link" target="_blank">Read on Anicca →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The Gartner 5%-to-40% prediction for AI agent integration is the enterprise software equivalent of a tidal wave warning.</strong> That's not gradual adoption — it's a fundamental restructuring of how enterprise applications work, happening in a single calendar year. The Forbes analysis makes the right point: most organizations are treating the AI gateway as a cost and routing optimization layer while hoping security happens somewhere else. That's exactly the architecture that lets attackers turn your helpful assistant into their credential harvester. The 90+ organizations compromised in 2025 weren't hit by exotic exploits; they were hit by the absence of a layer that should have been there from the start.<br><br>The Anthropic IPO tells two stories simultaneously, and both are true. Story one: the AI industry reached a milestone when Anthropic raised $81.3 billion in the largest IPO ever, with revenue growing from $41 million to $4.5 billion in two years. Story two: the company lost $104 billion in nine months while committing $231 billion to cloud providers, and the market immediately sold off hard enough to erase the Nasdaq's entire 2026 gains. What you make of that depends on your time horizon. If you believe AI capabilities will continue improving and monetization will follow, Anthropic's trajectory looks like Amazon circa 2000 — massive losses funding infrastructure that eventually dominates. If you're skeptical that current spending levels can be sustained, the market's reaction to the biggest AI IPO ever looks like a warning signal.<br><br>The IDC finding that only 8.7% of enterprises have adequate business context for AI agents is the number that should worry CIOs most. Nearly 74% of organizations think their data quality is good or excellent, but that confidence isn't translating into agent-ready infrastructure. The 69% that found "confidently incorrect" agent responses in the past six months are learning the hard way that data quality and business context aren't the same thing. An agent can have perfect data about a customer's transaction history and still make a bad decision because it doesn't understand the relationship, the exception policy, or the context that a human would bring. The gap between data confidence and context availability is where enterprise AI implementations go wrong.<br><br>The 72% vs. <1% gap in procurement agent adoption might be the most telling number in today's digest. Nearly three-quarters of procurement leaders say they'd let agents place orders; almost none actually do. That's not a technology problem — Visa just proved agents can complete B2B payments. It's a trust and liability problem. Until organizations figure out who's responsible when an agent makes a mistake (and mistakes are inevitable), that gap will persist. The first movers who solve the governance question will have a significant advantage. Everyone else is waiting for someone else to figure it out.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-23.html">← November 23, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
