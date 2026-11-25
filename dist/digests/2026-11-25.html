@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 25, 2026 | The Full Stack</title>
+    <meta name="description" content="Anthropic ships MCP Tasks and Skills to production, cutting context use by 85%. 64% of enterprises report AI agent overspending as token costs jump 14x. Experian builds AI gateway for model routing and cost control. EU plans €50B sovereign tech fund. UK FCA warns agentic AI firms need financial authorization.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-25.html">
+    
+    <meta property="og:title" content="Daily Digest — November 25, 2026 | The Full Stack">
+    <meta property="og:description" content="MCP Tasks GA + 85% Context Cut. 64% AI Agent Overspending. Experian AI Gateway. EU €50B Tech Fund. UK FCA Agentic Warning.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-25.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Wednesday, November 25, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Anthropic Ships MCP Tasks and Skills to Production — Cutting Context Use by 85%, Enterprise AI Agent Costs Jump 14x as 64% Report Overspending</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Anthropic Takes MCP Tasks GA and Puts Skills over MCP into Public Beta — Context Use Drops Over 85% in Multi-Server Setups, 10,000+ Connectors Now Live</h2>
+            <p>Anthropic announced that MCP Tasks and Elicitation are now generally available in Claude, with Skills over MCP entering public beta — the most significant expansion of the Model Context Protocol since it was open-sourced two years ago. Tasks let MCP servers run long operations in the background while Claude continues working on other things; Elicitation pauses workflows to request user approval at critical decision points; Skills let servers publish step-by-step guides that Claude loads on demand rather than keeping in context permanently. The Skills feature is the game-changer for enterprise deployments: Anthropic reports context-use reductions of over 85% in multi-server setups where agents connect to multiple enterprise systems. That's a direct cost and performance improvement — context windows cost money, and shorter contexts mean faster inference. The ecosystem numbers tell a story of rapid enterprise adoption: Claude now has over 10,000 MCP connectors, and MCP sees more than 700 million monthly SDK downloads. Early enterprise adopters include Shopify, HubSpot, Atlassian, Carta, Supabase, Railway, and GitHub. The combination of background tasks, approval workflows, and on-demand skills moves MCP from "interesting protocol" to "enterprise-ready orchestration layer."</p>
+            <a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/mcp-servers-can-now-teach-skills-and-run-tasks" class="source-link" target="_blank">Read on StartupHub →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>64% of Enterprises Report AI Agent Overspending as Token Consumption Jumps 14x — 54% Abandon Agentic AI Projects Due to Unclear Business Value</h2>
+            <p>Three separate research reports paint a consistent picture: enterprises are spending aggressively on AI agents but struggling to control costs, forecast expenses, and demonstrate returns. The SnapLogic 2026 Agentic Enterprise Readiness Index, covering 1,000 IT decision-makers across the US, UK, and Germany, found that 64% of enterprises experienced moderate or significant AI agent overspending, while 89% reported some level of overspending. Only 42% can accurately forecast future AI and token expenditure despite 81% being able to measure individual agent costs — a gap that highlights the limitations of current financial management tools for agentic workloads. Capgemini's research goes further: agentic AI usage multiplied token consumption 14 times within six months. Approximately 59% of organizations experienced AI expenditure significantly above expectations, with an average cost overrun of 24%. One in five enterprises exceeded AI budgets by more than 30%. The most damning finding: 54% of enterprises abandoned AI projects because of unclear business value, and businesses can link only 45% of AI expenditure to verified business value. IDC adds another dimension: 72% exceeded their token budgets in the past year, but among enterprises that exceeded budgets by more than 50%, approximately 70% already had real-time token monitoring dashboards. Monitoring without automated controls isn't preventing overspending.</p>
+            <a href="https://infotechlead.com/artificial-intelligence/enterprise-ai-agent-costs-and-roi-challenges-64-report-overspending-54-abandon-ai-projects-99833" class="source-link" target="_blank">Read on InfotechLead →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Experian's AI Strategy Centers on Control Plane and Gateway for Cost Management — Shifting from Design-Time to Runtime Model Routing</h2>
+            <p>Experian's Chief AI Officer Vijay Mehta outlined the credit reporting agency's enterprise AI architecture in an interview with CIO Dive, revealing a two-layer approach to AI governance that addresses both security and cost control. The control plane operates on three primary pillars: observability, identity and access management, and the ability to understand, monitor, and terminate processes. All models and agents within the organization have been built on top of a common gateway that serves as the primary enabler of cost management. The gateway provides visibility into AI workloads, allowing Experian to designate which workloads should flow to cost-effective open-weight models versus costlier frontier models. What makes Experian's approach notable is the shift from design-time to runtime decisioning. Initially, routing rules and cost criteria were defined ahead of deployment. Now the company is moving toward automatic runtime decisions about which model handles which query. Mehta's framing is instructive: "When I look at the cost of [Claude] Fable, for example, great model, but very expensive. What is that model really needed for?" The implication is that many enterprises are sending routine queries to frontier models when cheaper alternatives would suffice — a problem that becomes acute as agentic workloads multiply token consumption by 14x.</p>
+            <a href="https://www.ciodive.com/news/experians-ai-strategy-stresses-visibility-cost-control/875564/" class="source-link" target="_blank">Read on CIO Dive →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>EU Plans €50 Billion Sovereign Tech Equity Fund for AI and Quantum — Aims to Cut Reliance on US and China with €6 Private for Every €1 Public</h2>
+            <p>The European Commission is drawing up plans to raise up to €50 billion for a new Sovereign Tech Equity Fund that would make long-term, high-risk investments in European AI and quantum computing companies. The fund aims to reduce European reliance on US and Chinese technology — a strategic concern that has intensified as AI becomes central to both economic competitiveness and national security. The proposed structure would use EU funds as seed capital with a leverage target of up to €6 of additional private investment for every €1 contributed by the Commission. That 6:1 ratio is ambitious but reflects the scale of capital flowing into AI globally: the fund would represent a fraction of the $177 billion in enterprise AI spending that Menlo Ventures estimates for 2026, or the $3 trillion that Big Tech has committed to AI infrastructure. Brussels plans to publish full operational details in February 2027. The timing aligns with growing concern that European companies are becoming customers rather than creators of AI infrastructure. While the US has OpenAI, Anthropic, and Google, and China has DeepSeek, Alibaba, and ByteDance, Europe's largest AI companies are primarily research labs or enterprise AI integrators rather than foundation model builders.</p>
+            <a href="https://ca.investing.com/news/stock-market-news/eu-plans-50-bln-tech-fund-to-cut-reliance-on-us-china--report-93CH-4979956" class="source-link" target="_blank">Read on Investing.com →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>UK FCA Warns Agentic AI Firms They Need Financial Authorization — "Technology Provider" Label Won't Exempt Products That Initiate Transactions or Make Investment Decisions</h2>
+            <p>The UK Financial Conduct Authority published guidance titled "Our Approach to Agentic AI" on November 24, warning that agentic AI products which initiate transactions, move money, arrange borrowing, or make investment decisions may need FCA authorization — whether at launch or as capabilities grow. The guidance targets a specific gap in how AI companies have been positioning themselves: describing a business as a "technology provider" does not exempt it from financial regulation if the product actually performs regulated activities. The FCA explicitly named technology providers, regulated firms, and social media platforms as audiences for the guidance. The timing is notable: just last week, the daily digest covered the 72% vs. <1% gap in procurement agent adoption — where nearly three-quarters of procurement leaders say they'd let AI agents place orders but almost none actually do. The FCA's guidance suggests that liability and regulatory uncertainty are legitimate barriers. The regulator stated it has intervention powers and "will not hesitate to use them if necessary." For enterprise buyers evaluating agentic AI tools that touch financial transactions, the guidance raises the question of whether their vendors have considered regulatory requirements — and who bears liability when an agent makes a mistake that crosses into regulated territory.</p>
+            <a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/uk-fca-agentic-ai-guidance" class="source-link" target="_blank">Read on StartupHub →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The Anthropic MCP announcement and the enterprise cost research tell complementary stories about where agentic AI is headed.</strong> Skills over MCP cutting context use by 85% isn't just a technical optimization — it's a direct response to the economic reality that agentic workloads are multiplying token costs by 14x. When more than half of enterprises are abandoning AI projects due to unclear business value, and only 45% of AI spending can be linked to verified outcomes, efficiency improvements that reduce per-query costs become existentially important for the technology's enterprise adoption curve.<br><br>Experian's shift from design-time to runtime model routing is the operational answer to the cost problem. The question "What is Claude Fable really needed for?" should be plastered on the wall of every enterprise AI team. Most organizations are probably sending routine queries to frontier models because it's easier to use one model for everything than to build routing logic. But at 14x token consumption for agentic workloads, that convenience becomes expensive quickly. The enterprises that survive the agentic cost curve will be the ones that treat model selection as a continuous optimization problem rather than a one-time architectural decision.<br><br>The EU's €50 billion sovereign tech fund reflects a strategic reality that's been building for years: Europe has become a customer rather than a creator in the AI infrastructure race. The 6:1 leverage target is ambitious, but even at full funding, €50 billion is a fraction of what US and Chinese firms are spending. The fund's real value may be less about matching US scale and more about ensuring European companies have domestic options for sensitive applications — particularly as regulators like the UK FCA start drawing lines around what AI agents can and cannot do with financial transactions.<br><br>The FCA guidance is the first significant regulatory shot across the bow for agentic AI in finance. The warning that "technology provider" positioning won't shield companies from authorization requirements is exactly the clarification the industry needed but probably didn't want. For the 72% of procurement leaders who say they'd let agents place orders, this guidance provides a framework for evaluating vendor readiness: has your agentic AI vendor considered whether their product performs regulated activities, and who bears liability when something goes wrong? The <1% actually deploying autonomous purchasing agents may be the smart money, waiting for regulatory clarity before exposing themselves to undefined liability.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-24.html">← November 24, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
