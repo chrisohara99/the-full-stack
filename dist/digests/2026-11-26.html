@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 26, 2026 | The Full Stack</title>
+    <meta name="description" content="Google ships Workspace MCP servers and CLI with six enterprise governance controls. AWS launches Bedrock Trusted Access API for Anthropic's safety programs. Anthropic cuts CPU usage 70% by migrating Messages API to Rust with Claude. JPMorgan says AI industry needs $3 trillion in annual spending by 2029 to justify infrastructure buildout.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-26.html">
+    
+    <meta property="og:title" content="Daily Digest — November 26, 2026 | The Full Stack">
+    <meta property="og:description" content="Google Workspace MCP GA + 6 Controls. AWS Bedrock Trusted Access. Anthropic Rust Migration -70% CPU. JPMorgan $3T AI Spending. Live Data Without Rebuilds.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-26.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Thursday, November 26, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Google Ships Workspace MCP Servers with Six Enterprise Controls, Anthropic Cuts CPU Usage 70% by Migrating API to Rust with Claude, JPMorgan Says AI Needs $3 Trillion Annual Spending by 2029</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Google Ships Workspace MCP Servers and CLI with Six Enterprise Governance Controls — Mandatory Agent Routing Begins February 2027, Billing April 2027</h2>
+            <p>Google made its Workspace Model Context Protocol servers and CLI generally available on November 24, alongside six new security controls designed to let IT teams govern AI agent access to Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. The announcement marks the first time a major productivity suite has shipped production-grade MCP infrastructure with enterprise governance built in from day one. The six controls address the specific risks that AI agents introduce: governed MCP and CLI access with policy checks on every request, clear agent identities with dedicated OAuth client IDs and usage quotas, user confirmations for high-impact actions like sending external emails or changing Drive sharing permissions, admin console visibility and revocation, boundaries for sensitive emails and files, and strict rules on data use beyond Workspace. The timeline is aggressive: external AI agents must connect through Workspace MCP servers or CLI instead of traditional REST APIs starting February 1, 2027, with technical enforcement. Billing for usage beyond the Standard Tier's 5,000 free requests per day begins April 1, 2027. The Workspace AI Tools Addendum prohibits permanent raw storage, model training on customer data, and scraping Workspace APIs — addressing the data exfiltration concerns that have made enterprises hesitant to let AI agents access productivity tools.</p>
+            <a href="https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace" class="source-link" target="_blank">Read on Google Workspace Blog →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>AWS Ships Bedrock Trusted Access API for Anthropic's Enterprise Safety Programs — EFS and EDC Enter Public Preview for Regulated Industries</h2>
+            <p>AWS announced the general availability of the Amazon Bedrock Trusted Access Program API on November 24, providing a standardized interface for enterprises to enroll in model provider safety programs. The first two programs available are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), both in public preview. The API allows Bedrock customers with the required permissions to discover available programs, check eligibility and enrollment status, and opt in or out programmatically. EFS provides automated misuse detection that looks for patterns across interactions rather than screening single requests — a capability designed for detecting the kind of coordinated agent behavior that made headlines earlier this year. EDC addresses data residency requirements by allowing customers to retain data in their own environments while still benefiting from Anthropic's safety monitoring. The combination is particularly relevant for regulated industries like financial services, healthcare, and government, where enterprises need both frontier AI capabilities and demonstrable compliance controls. The timing aligns with Anthropic's expansion into enterprise markets following its November IPO, and the growing regulatory pressure exemplified by the UK FCA's guidance on agentic AI authorization requirements published just two days earlier.</p>
+            <a href="https://dataphoenix.info/news/bedrock-trusted-access-api-general-availability" class="source-link" target="_blank">Read on Data Phoenix →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Anthropic Migrates Messages API from Python to Rust — Cuts CPU Usage 70%, Memory 80%, Time to First Token 20%, Using Claude to Write the Code</h2>
+            <p>Anthropic published a detailed technical writeup on November 25 describing how it migrated its Messages API — the primary interface for customers to access Claude — from Python to Rust. The results: approximately 70% less CPU per request, over 80% reduction in memory usage, and about 20% faster median time to first token. The migration was driven by necessity: API traffic grew roughly 1,800 times as Claude adoption accelerated, and the Python implementation was hitting scaling limits. What makes the story notable beyond the performance gains is how Anthropic did it: Claude agents wrote significant portions of the Rust code. The company used its own models to assist with the translation, testing the proposition that AI can help with the kind of complex systems work that would typically require extensive human engineering time. The migration happened without any service downtime and without freezing feature development — a constraint that required careful parallel operation of both systems. For enterprises running agentic workloads where token costs have reportedly jumped 14x, Anthropic's ability to serve requests with 70% less compute translates directly to either cost savings or capacity expansion. The 20% reduction in time to first token also matters for latency-sensitive applications where users are waiting for responses.</p>
+            <a href="https://www.anthropic.com/research/migrating-api-to-rust" class="source-link" target="_blank">Read on Anthropic →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>JPMorgan: AI Industry Needs $3 Trillion in Annual Customer Spending by 2029 to Justify Infrastructure Buildout — Enterprise Accounts for $2.5 Trillion</h2>
+            <p>JPMorgan Wealth Management's 2027 investment outlook estimates that the AI industry will need approximately $3 trillion in annual end-customer spending by 2029 to justify the scale of data center infrastructure expected to be in place. The analysis works backward from infrastructure commitments: data centers running AI workloads will require roughly $1.5 trillion in annual revenue to cover operating costs and generate returns. Factoring in the margins required by companies developing AI models and applications, end-customer spending would need to total roughly twice that amount. The breakdown by customer segment: enterprises account for approximately $2.43 trillion of the projected demand, with companies paying for AI tools in coding, customer support, research, data analysis, and administrative work. Consumers contribute about $750 billion, primarily through subscriptions to AI assistants and AI-enhanced products. Governments add another $400 billion for public services and national AI initiatives. The analysis frames the current AI investment cycle as a bet on demand materializing: Big Tech and hyperscalers have committed over $3 trillion to AI infrastructure, but the revenue to justify those investments doesn't exist yet. The question JPMorgan is implicitly asking is whether enterprise adoption will accelerate fast enough to fill the gap — particularly as yesterday's digest noted that 54% of enterprises are abandoning AI projects due to unclear business value.</p>
+            <a href="https://www.financialexpress.com/business/industry/ai-companies-need-3-trillion-in-annual-customer-spending-jpmorgan-explains-why/4393867/" class="source-link" target="_blank">Read on Financial Express →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Enterprise AI Agents Need Live Data Without Rebuilding Data Stacks — IDC Projects 60% of Data Platforms Will Unify Workloads by 2029, WEKA Says "Most Expensive Token Is One You Compute Twice"</h2>
+            <p>A series of analyses from VentureBeat, IT Brief, and infrastructure vendors this week converge on a problem that's becoming acute as agentic AI scales: enterprises need to give AI agents access to live data, but their existing data architectures were built for human-paced batch processing, not machine-speed real-time queries. IDC projects that 60% of enterprise data platforms will unify analytical, transactional, and AI workloads by 2029 — a dramatic shift from the current model where organizations maintain separate systems for each. WEKA's VP of Product Marketing Jim Sherhart offered a memorable framing: "The most expensive token is the one you have to compute more than once." AI agents carry complex context across interactions, and when that previously computed context is lost because data isn't persisted properly, GPUs must recreate it — consuming processing capacity, energy, and money. The economic pressure is real: data engineering is reportedly the largest single cost driver for AI implementations, adding 15-20% to total project costs as companies discover what it takes to format data properly for AI consumption. Meanwhile, organizations that built separate systems for OLTP and OLAP workloads over the past two decades are now discovering that AI agents need both simultaneously. The implication: the infrastructure investments required to support agentic AI extend well beyond GPU capacity into the data layer itself.</p>
+            <a href="https://www.acceldata.io/blog/enterprise-agentic-ai-implementation-price-cost-analysis" class="source-link" target="_blank">Read on Acceldata →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>Google's Workspace MCP announcement is the most significant enterprise AI governance story this week, and possibly this quarter.</strong> When the company that handles email and documents for 13 million organizations says external AI agents must route through governed MCP servers instead of traditional APIs starting February 2027, that's not a suggestion — it's the new compliance baseline. The six controls Google shipped address exactly the concerns that have kept enterprise IT teams nervous about AI agents: unclear identities, unauthorized actions, data exfiltration, and lack of audit trails. The Standard Tier offering 5,000 free requests per day per product is generous enough to let developers build without immediate cost pressure, but the billing tier starting April 2027 signals that Google sees agent traffic as a revenue opportunity, not just a governance challenge.<br><br>Anthropic's Rust migration story is fascinating at multiple levels. The 70% CPU reduction and 80% memory savings are substantial operational improvements that will help Anthropic maintain margins as competition with OpenAI and Google intensifies on price. But the meta-story — that Claude wrote significant portions of the Rust code for Claude's own API infrastructure — is a demonstration of what AI-assisted software development can accomplish. If Anthropic can migrate a critical production system from Python to Rust without downtime and without freezing features, using its own models, that's a compelling sales pitch for Claude in enterprise engineering contexts. The timing aligns with AWS shipping the Bedrock Trusted Access API for Anthropic's safety programs: Anthropic is positioning itself as the enterprise AI vendor that takes both performance and governance seriously.<br><br>The JPMorgan analysis provides the economic context that ties everything together. The $3 trillion in annual customer spending required by 2029 is a staggering number — roughly 1.7x the current size of the entire global IT services market. Enterprise spending at $2.43 trillion implies that businesses would need to spend about $200 per employee per month on AI tools, every month, to hit the target. That's not impossible, but it requires AI to become as essential to work as email and office productivity suites. The gap between current spending and required spending is why Google is building governance into Workspace MCP, why AWS is shipping enterprise safety APIs, and why Anthropic is optimizing its infrastructure costs: the race is on to capture enterprise AI budgets before the market consolidates around a few winners. The enterprises that survive the infrastructure transition described in the WEKA analysis — unifying their data platforms to serve AI agents real-time data — will be the ones that actually realize the productivity gains that justify the $3 trillion projection. The ones that don't will keep abandoning AI projects at the 54% rate we saw yesterday.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-25.html">← November 25, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
