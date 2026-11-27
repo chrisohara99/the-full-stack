@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 27, 2026 | The Full Stack</title>
+    <meta name="description" content="AI Overviews now appear for 64% of brand searches, up from 19% in August. B2B proposal win rates fell from 45% to 39% despite 79% AI adoption. Service-as-Software emerges as AI agents replace SaaS workflows. Gartner finds 49% say GenAI made content quality worse.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-27.html">
+    
+    <meta property="og:title" content="Daily Digest — November 27, 2026 | The Full Stack">
+    <meta property="og:description" content="AI Overviews 19% → 64%. B2B Win Rates 45% → 39%. Service-as-Software Shift. 49% Say AI Content Worse. B2A: Agents as Buyers.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-27.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Friday, November 27, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">AI Overviews Jump from 19% to 64% for Brand Searches, B2B Proposal Win Rates Fall Despite 79% AI Adoption, Service-as-Software Emerges as $985B Market</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>AI Overviews Now Appear for 64% of Brand Searches — Up from 19% in August, 56% for Brands with 1M+ Monthly Searches</h2>
+            <p>BrightEdge research tracking 282 brand and product names on Google in the U.S. found that between mid-August and late October 2026, the proportion of those terms triggering an AI Overview increased from 19% to 64%. Even the world's most recognizable brands aren't exempt: among tracked brand names with more than one million monthly searches, AI Overview prevalence jumped from 0% to 56%. The implications for brand management are significant. Businesses spend considerable resources developing positioning, refining messaging, and differentiating from competitors — but now prospective customers who search for a business by name may encounter Google's interpretation of that messaging before ever reaching the company's own website. The change happened quietly: searching for a brand by name has historically been the most reliable way to reach its website, but Google is increasingly inserting its own synthesis into the experience. The findings suggest opportunities for content updates and digital PR initiatives, particularly where AI Overviews present inaccurate information or miss key differentiators. For marketers, the action item is straightforward: search your company's name, product names, and variations to see what AI Overview content appears, then compare it to your actual positioning.</p>
+            <a href="https://www.brightedge.com/resources/weekly-ai-search-insights/ai-overviews-brand-searches" class="source-link" target="_blank">Read on BrightEdge →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>B2B Proposal Win Rates Fall from 45% to 39% Despite 79% Using Generative AI — Loopio Research Reveals the AI Participation Paradox</h2>
+            <p>According to Loopio's 2026 trends research, 79% of proposal teams now use generative AI and teams are submitting more responses than ever before — yet average win rates fell from 45% to 39% over the past year. The paradox: when producing a document costs nothing, the document no longer sets suppliers apart. Vainu's analysis of the data points to a shift in how deals are actually decided. If everyone's proposal looks professional and comprehensive because AI handled the grunt work, differentiation has to happen somewhere else. The implication is that deals are increasingly won before the RFP, based on relationships, reputation, and whether claims can be verified. The research suggests that in a world where the buyer's AI writes the RFP, the seller's AI answers it, and the buyer's AI scores the responses, taking part has become easier but winning has become harder. Vainu predicts that 2027 will see the rise of "Know Your Agent" qualification — sellers will need to understand not just BANT (budget, authority, need, timing) but also on whose behalf an agent is acting and whether it has authority to buy. According to Forrester, two-thirds of providers will lose deals because buyers cannot verify their claims.</p>
+            <a href="https://www.vainu.com/blog/b2b-sales-trends-2027" class="source-link" target="_blank">Read on Vainu →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Service-as-Software Emerges as $985B Market by 2030 — Gartner Reports 91% of IT Leaders Expect SaaS Model Disruption</h2>
+            <p>Gartner reports that 91% of IT leaders anticipate disruption to current SaaS models as Service-as-Software (SaS) gains traction. The distinction: traditional SaaS provides applications that employees use to complete tasks; Service-as-Software shifts focus to the work itself, with AI agents carrying out tasks across systems while people oversee outcomes. Spending on agentic AI software is projected to reach $985 billion by 2030. The commercial model is shifting accordingly — the share of organizations expecting to adopt outcome-based pricing is projected to nearly double from 20% to 39% over the next three years. Buyers want software spending to reflect completed work and business results, not seat counts. The practical implications are significant for enterprise buyers. When an AI agent can process hundreds of requests without requiring hundreds of additional users, seat-based pricing becomes a poor measure of work being done. Analytics Insight notes that organizations must now define what counts as a "completed" outcome before contracts are signed, know what today's processes actually cost to establish a baseline, and write accountability into contracts for when agents take wrong actions. The question of "who bears the cost when an agent makes a mistake" becomes critical when payment depends on delivery.</p>
+            <a href="https://www.analyticsinsight.net/technology/service-as-software-next-phase-of-enterprise-technology" class="source-link" target="_blank">Read on Analytics Insight →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>49% of US Consumers Say Generative AI Has Made Content Quality Worse — Gartner Survey Reveals the "AI Slop" Backlash</h2>
+            <p>A 2026 Gartner survey found that 49% of US consumers say generative AI has made content quality worse. The finding comes as companies fill storytelling gaps with AI-generated content — and audiences have noticed. In India alone, the share of job postings requiring content creation skills grew 919% between 2020 and early 2026, according to Indeed data. But a survey of 400 B2B tech marketing leaders by 3Thinkrs found that 61% of CMOs said their company was only "mildly proficient" or worse at keeping one brand story consistent across PR, content, and sales. Marketing strategist Maniti Shah, speaking to Free Press Journal, argues the problem is fundamental: "Companies talk about storytelling, but they're still thinking about selling." The solution, she suggests, isn't more AI-generated content but using AI to systematize creation processes — building Claude skills that understand how you think, setting up agents to format and clean raw footage, having agents pull customer questions into content ideas. The core insight: when generative AI first took off, the early take was that content marketing would disappear. Now everyone has the same models and tools, so human creativity is what stands out. Product videos, in this framing, should be a small part of storytelling strategy. The story comes first; formats come last.</p>
+            <a href="https://www.freepressjournal.in/focused-view/silicon-valley-marketing-expert-discusses-storytelling-strategies-for-startups-in-the-ai-era" class="source-link" target="_blank">Read on Free Press Journal →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>B2A: Your Next Buyer Is an Agent — Forrester Projects Agents Will Play Role in 75% of B2B Purchases in 2027</h2>
+            <p>According to Forrester, AI agents will play a role in 75% of B2B purchases in 2027. Fully autonomous buying remains limited to repeatable, low-risk purchases, but agents handle a growing share of the process and often stop only just before the deal closes. The change is already visible in buyer behavior: in a G2 survey, 51% of software buyers now start their research in an AI chatbot more often than in Google, and 69% ended up with a different vendor than originally planned because of AI's guidance. Vainu calls this the "B2A" shift — business-to-agent. The agent finds suppliers, builds the shortlist, writes the RFP, compares responses, and sometimes even buys. For sellers, this brings new qualification requirements beyond traditional BANT. You need to know on whose behalf the agent is acting and whether it has authority to buy. Charisma and small talk don't convince an agent; precise, structured, and verifiable information does. Vainu notes that headless usage — API, MCP, and CLI interfaces — already far exceeds human usage volume in their own product, and 2026 saw the trend accelerate further. The implication for B2B marketers: publish pricing, integrations, references, and security documentation in forms that agents can find and understand. Sales material now has an audience that isn't only human.</p>
+            <a href="https://www.vainu.com/blog/b2b-sales-trends-2027" class="source-link" target="_blank">Read on Vainu →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The theme connecting today's stories is uncomfortable for marketers: the channels and tactics that worked are breaking down, and the replacements require fundamentally different skills.</strong> When AI Overviews appeared for 0% of million-search brand queries in August and 56% by October, that's not a gradual shift — it's a phase change in how brand discovery works. When 79% of proposal teams use AI but win rates dropped 6 points, that's not an adoption problem — it's proof that the tool changed the game, not the outcome.<br><br>The Service-as-Software story provides the economic context. When Gartner says 91% of IT leaders expect SaaS model disruption, they're describing the same phenomenon from the buyer's side: software that does the work is more valuable than software that helps humans do the work. The $985 billion projection for agentic AI software by 2030 represents a massive reallocation of enterprise budgets from seat-based tools to outcome-based services. Marketing teams paying per-seat for content tools will start asking why they're not paying per-piece-of-content instead.<br><br>The 49% who say GenAI made content worse are the canary in the coal mine. When half of consumers can detect AI slop and are actively turned off by it, the race to produce more content faster hits a wall. The companies filling storytelling gaps with AI-generated output are training their audiences to tune them out. The alternative — using AI to systematize creation processes while keeping human creativity at the center — requires the kind of strategic patience that quarterly pressure makes difficult.<br><br>The B2A story ties it together. When agents handle 75% of B2B purchase decisions and 51% of buyers start in chatbots instead of Google, your SEO-optimized website content matters less than structured, verifiable data that agents can parse. The marketing skill set shifts from "compelling narrative that converts humans" to "accurate, complete, machine-readable information that survives agent verification." That's not a small adjustment. The companies that figure out how to serve both human and agent audiences — with storytelling that resonates emotionally and data that holds up to algorithmic scrutiny — will own the next era of B2B. The ones that keep optimizing for yesterday's channels will wonder why their win rates keep falling.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-26.html">← November 26, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
