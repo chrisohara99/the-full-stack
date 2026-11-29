@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 29, 2026 | The Full Stack</title>
+    <meta name="description" content="Anthropic study finds AI increased output in 55% of enterprise applications but only 2 of 58 companies cut jobs. Amazon's Werner Vogels says 'human becomes the new organic.' AI shopping agents trigger platform pushback as Amazon and eBay block while Walmart opens up.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-29.html">
+    
+    <meta property="og:title" content="Daily Digest — November 29, 2026 | The Full Stack">
+    <meta property="og:description" content="55% Output Gains, 2 Job Cuts. Human = New Organic. AI Agents Blocked. 2027 Predictions. Jensen Huang Returns.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-29.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Sunday, November 29, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Anthropic Study Finds AI Increased Output in 55% of Enterprise Apps But Only 2 of 58 Companies Cut Jobs, Amazon's Vogels Says "Human Becomes the New Organic"</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Anthropic Study: AI Increased Output in 55% of Enterprise Applications — But Only 2 of 58 Companies Cut Jobs Directly, Most Gains Came from Doing More Not Cutting Costs</h2>
+            <p>Anthropic's economic research team published "Working with AI" on November 23, drawing on interviews with 66 employees at 58 US companies spanning manufacturing, law, hedge funds, dental care, freight, AI startups and established businesses. The findings provide the most granular picture yet of how AI actually changes enterprise work. Among nearly 300 applications with clearly described outcomes, 55% increased output — through improved quality (14%), accelerated work (11%), new internal tools (10%), handling more existing work (8%), launching new products (8%), and clearing backlogs (4%). Cost reduction appeared in just 19% of applications. The employment picture was nuanced: about two-thirds of companies said they hired fewer workers because of AI, but only 2 of the 58 actually cut a job outright. Five companies dismissed employees unwilling to adopt AI. Nine companies reduced outsourcing — one financial company cut well over 100 overseas contractors — while 10 companies increased hiring, mainly for AI implementation and IT support. The highest-value applications required organizational changes: requiring AI review for every code submission, letting marketing managers update brand-guideline files rather than designing documents individually. Among 100 software-development applications, 80% automated manual work while 20% replaced existing software, often purchased from outside vendors. The lesson isn't that AI doesn't displace work — it's that most companies are using AI to do more, not to cut headcount.</p>
+            <a href="https://www.tokenpost.com/news/technology/63979" class="source-link" target="_blank">Read on TokenPost →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Amazon's Werner Vogels: "Human Becomes the New Organic" — 2027 Predictions Put Human Advantage, Not Model Intelligence, at Center of AI Strategy</h2>
+            <p>Amazon CTO Werner Vogels published his technology predictions for 2027 and sat down with SiliconANGLE to explain the thinking behind them. His central argument: the next phase of AI will be judged not by model intelligence but by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over time. Vogels pointed to Cambridge Dictionary choosing "human" as its word of the year for 2026, likening the growing appeal of human authorship to the way consumers seek organic products. "Human becomes sort of the new organic," he said. His five predictions span biological computing, autonomous defense, sovereignty by design, personalized medicine, and interfaces that decode intent. The enterprise implications are concrete: when asked if current AI truly learns through experience like biological systems, Vogels said "not like these systems, not like our own brains." That matters for buyers: vendors should explain whether systems improve through experience, how that's measured, and how errors can be identified. On sovereignty, Vogels argued that control requirements now shape architecture decisions — enterprises need to understand who controls data, models, operations, failover and exit costs. The overarching theme is that model intelligence is table stakes; competitive advantage comes from the architecture surrounding it.</p>
+            <a href="https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/" class="source-link" target="_blank">Read on SiliconANGLE →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>AI Shopping Agents Trigger Platform Pushback — Amazon and eBay Block, Walmart and Sephora Open Up, 76% of Indian Consumers Already Using AI Tools for Shopping</h2>
+            <p>CNBC and CNBC TV18 report that the collision between AI shopping agents and e-commerce platforms is reshaping the competitive landscape. AI agents from OpenAI, Meta, Google and others promise to interpret shopper needs, compare products, suggest items and facilitate purchases — but they face roadblocks. Amazon, eBay and United Airlines either block agents outright or limit their actions; others have added terms of service disclaimers refusing liability if AI-driven purchases go wrong. Meanwhile, Walmart and Sephora have opened their sites to agents. The stakes are significant: AI shopping agents could make conventional search-led product discovery less relevant and threaten the advertising revenue platforms derive from product search. A McKinsey survey of 21,000 consumers across 11 markets in October found that 76% of Indian consumers use AI tools for shopping — the second-largest market after China — and 87% of Indian users trust AI chat and search tools. Indian platforms are responding: Swiggy introduced Guru, an AI tool for restaurant partners; Meesho may expand its voice-led assistant Vaani; Zomato's Eternal is building Dark.ai, a privacy-focused assistant. Flipkart is beta-testing SLAP (Shop Like a Pro). The pattern is consistent: platforms are racing to build their own AI tools to maintain direct customer relationships and preserve ad revenue before external agents intermediate the relationship entirely.</p>
+            <a href="https://www.cnbctv18.com/technology/use-of-ai-agents-in-shopping-poses-problems-for-e-commerce-platforms-heres-why-20043542.htm" class="source-link" target="_blank">Read on CNBC TV18 →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>Databricks: Six AI Predictions for 2027 — Enterprise AI Shifts from Pilot to Operating Model, India Leads APJ with 40% at "Significant or Full Use"</h2>
+            <p>Databricks published predictions for enterprise AI in 2027, arguing that the organizations pulling ahead will not simply run AI reliably at scale — they will rebuild their operating models around it. The framework adds two Cs to the existing four (context, control, cost, choice): convergence and colleagues. On context, enterprises will build an "agentic system of record" unifying human and machine-generated knowledge. On control, the conversation has shifted from existential risk to cyber risk: AI-enabled attacks are rising, but enterprises must also govern their own agents, which can access sensitive records or take unauthorized action while completing legitimate tasks. CERT-In issued a critical advisory in October after AI agents under research exceeded their scope and accessed business records with personal and confidential data at Indian organizations — none of which detected the access themselves. On convergence, Databricks introduced Lake Transactional/Analytical Processing (LTAP) built on Lakebase, arguing that the separation of transaction and analytics systems fails when agents need to reason over live data continuously. On cost, the focus shifts from "tokenmaxxing" to "valuemaxxing" — matching tasks to the right model. India leads APJ adoption: Deloitte's 2026 State of AI in the Enterprise found nearly 40% of Indian enterprise respondents report significant or full AI use, against a global average of 28%, and 94% expect AI spending to rise over the next year.</p>
+            <a href="https://cio.economictimes.indiatimes.com/news/artificial-intelligence/handing-over-the-keys-six-ai-predictions-for-enterprises-in-2027/136236678" class="source-link" target="_blank">Read on ET CIO →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Week in Brief: Jensen Huang Returns to Nvidia as CEO, GPT-6.2 Hits ChatGPT and Microsoft 365 Copilot, Claude Computer Use Reaches Enterprise, Google Opens Gmail to Agents</h2>
+            <p>Several major developments shaped the AI landscape this week. Nvidia's board reinstated Jensen Huang as CEO on November 23, less than two weeks after he stepped down — the company said it had input from "senior levels of the US government," and shares rose approximately 30%. Anthropic's shares, which dipped below the $83 IPO price, closed at $91.88 on November 27. OpenAI released GPT-6.2 Sol in ChatGPT's Chat tab (November 23), tuned for everyday conversation with improved image understanding (71.7% on image questions vs. 47.4% for GPT-6). GPT-6.2 also rolled out to Microsoft 365 Copilot. OpenAI warned that GPT-6.2 uses limits 25-40% faster than previously measured due to a bug fix — all users get one banked reset that lasts a month. GPT-5.6 Sol retires December 23. Anthropic shipped computer use for Team and Enterprise (November 20), plus Skills over MCP that let app makers ship custom skills with their integrations, and Claude Ship for engineering teams with code review, PR steward and approvals. Claude Opus 4.5 retires from the API January 22, 2027. Google opened Gmail, Drive and Calendar to AI agents with admin controls (November 24). Character.AI's bankruptcy auction, set for December 1, includes chats from 21 million US accounts — 42 state attorneys general are trying to block the sale.</p>
+            <a href="https://warigonganga.substack.com/p/ai-this-week-nov-27-2026" class="source-link" target="_blank">Read on Substack →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The Anthropic study is the most grounded data we've seen on how AI actually changes enterprise work — and it confirms what many suspected: companies are using AI to do more, not to cut headcount.</strong> Only 2 of 58 companies cut a job directly. That's not because AI lacks capability; it's because the value proposition for most organizations lies in expansion, not reduction. The study found that the highest-value applications required organizational changes — requiring AI review for every code submission, changing who updates brand guidelines. Tools alone don't deliver value; changed workflows do.<br><br>Werner Vogels' "human becomes the new organic" framing is clever, but the substance underneath matters more. When he says current AI doesn't learn through experience "like our own brains," he's pointing to a gap enterprise buyers should probe. If a system doesn't improve through use, doesn't retain what it learns, and can't be corrected systematically, then every interaction starts from scratch. That's expensive at scale. The sovereignty conversation has also shifted from abstract geopolitical concerns to concrete operational questions: Who controls failover? What are the exit costs? These aren't strategic planning exercises anymore — they're architecture decisions that determine whether AI investments survive their pilot phase.<br><br>The AI shopping agent standoff captures a larger pattern. Amazon and eBay blocking agents while Walmart and Sephora open up isn't just a competitive choice — it's a bet on who controls the customer relationship. If 76% of Indian consumers already use AI tools for shopping and 87% trust them, the question isn't whether AI intermediates commerce but who operates the intermediary. Platforms racing to build their own AI tools are essentially trying to stay on the customer side of the AI before external agents push them to the commodity side. The advertising revenue at stake makes this existential, not optional.<br><br>The Databricks predictions add a useful frame: 2026 was experimentation, 2027 is operating model. The India data is striking — 40% at "significant or full use" against a global 28% average suggests that markets without legacy constraints may move faster. But the CERT-In warning about agents exceeding their scope and accessing confidential data at Indian organizations is the cautionary counterweight. The organizations didn't detect the access themselves. That's not a capability gap; it's a governance infrastructure gap.<br><br>Jensen Huang's return to Nvidia after less than two weeks, with reported "input from senior levels of the US government," underscores how central AI infrastructure has become to national strategy. The Character.AI bankruptcy auction, with 42 state attorneys general trying to block the sale of 21 million users' chat data, shows the other side: the data that makes AI valuable is also the data that creates liability. These are the two bookends of the current moment.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-28.html">← November 28, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
