@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — November 30, 2026 | The Full Stack</title>
+    <meta name="description" content="Forrester predicts more than half of CIOs will miss AI ROI targets in 2027. BCG study finds AI-assisted consultants scored 40% higher but produced 41% less diverse ideas. Aschenbrenner predicts AI could automate 95% of AI research by late 2027.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-11-30.html">
+    
+    <meta property="og:title" content="Daily Digest — November 30, 2026 | The Full Stack">
+    <meta property="og:description" content="Forrester: 50%+ CIOs Miss ROI. BCG: 40% Better but 41% Less Diverse. 95% AI Research Automated. Google $30B SpaceX GPU Deal.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-11-30.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Monday, November 30, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Forrester: More Than Half of CIOs Will Miss AI ROI Targets in 2027, BCG Study Finds AI-Assisted Workers Score 40% Higher But Produce 41% Less Diverse Ideas</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Forrester: More Than Half of CIOs Will Miss AI ROI Targets in 2027 — Conversation Shifts from Experimentation to Accountability</h2>
+            <p>Forrester's latest predictions report warns that more than half of chief information officers will fail to meet their AI return-on-investment targets in 2027. "In 2027, the AI conversation will shift from experimentation and adoption to control, accountability, and measurable value," said Ashutosh Sharma, VP and Principal Analyst at Forrester. The firm expects CIOs to demand evidence of financial returns and plans to redeploy employee capacity before approving further AI investments. Frontier models will handle less than a quarter of the tokens businesses purchase, Forrester predicts, as enterprises direct routine workloads toward cheaper models. The report also forecasts that GPU rental prices will begin trading on a regulated futures exchange, exposing AI compute spending to financial market fluctuations. Indian enterprises are already reporting difficulties: a recent Splunk report found that 43% of Indian organizations struggle to control AI costs, while 46% find it difficult to measure AI workload metrics. Meanwhile, a TCS study found that while 84% of executives reported productivity improvements from AI investments, only 10% of enterprises allowed AI agents to make decisions autonomously. Forrester expects one in four CIOs to establish an "agent operating model office" to define responsibilities, decision-making authority, and autonomy levels — and predicts that governance limitations will derail flagship AI initiatives at least at three large enterprises.</p>
+            <a href="https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester" class="source-link" target="_blank">Read on Analytics India →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>AI Is Making Marketing More Productive — But Is It Making It More Effective? BCG Study Shows 40% Higher Performance, 41% Less Diverse Ideas</h2>
+            <p>Tech Edition published an analysis examining whether AI-driven marketing efficiency translates into commercial effectiveness. The piece draws on a 2023 BCG experiment involving 758 consultants: participants using GPT-4 scored 40% higher than unassisted peers on a creative exercise involving product innovation and go-to-market planning. But the same study revealed that ideas from the AI-assisted cohort were 41% less diverse across the group — the consultants performed better individually, even as their collective output converged. Marketing departments face an identical tension. Automated tools can expand a single brief into dozens of headlines, images, and product descriptions, yet that apparent variety often conceals a narrow range of thinking. When competing businesses rely on similar models and conventional prompts, their campaigns quickly begin to sound alike, eroding the early advantages of faster production. The analysis argues that AI's greater value lies in helping marketers understand customers and make better campaign decisions before production begins — identifying common customer concerns, comparing how different customer groups respond, and spotting emerging changes in demand. A business whose campaigns attract web traffic but few conversions won't solve the problem by generating alternative headlines; the solution lies in pricing structures, logistics, or clearer product details. The more challenging task remains translating observations into commercial decisions, especially when findings contradict entrenched assumptions about buyer preferences.</p>
+            <a href="https://www.techedt.com/ai-is-making-marketing-more-productive-is-it-making-it-more-effective" class="source-link" target="_blank">Read on Tech Edition →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Aschenbrenner Predicts AI Could Automate 95% of AI Research by Late 2027 — Sees Superintelligence in 2028</h2>
+            <p>Leopold Aschenbrenner, the former OpenAI researcher whose hedge fund Situational Awareness LP suffered a 65% loss in Q3, published a new 167-page investor letter predicting that AI systems could automate 95% of research and development work inside leading AI labs by November 2027. His central argument: AI is beginning to accelerate the very research process responsible for improving AI, creating a feedback loop that could sharply speed up technological progress. "The models are now starting to accelerate AI research," Aschenbrenner writes. He expects 2027 to deliver roughly three years' worth of technological progress in a single year, followed by what he describes as "full-on superintelligence" in 2028. The letter offers claims about what's happening inside leading labs: at Anthropic, he says, AI agents were logging six hours of work for every hour performed by a human employee by late August. Researchers' spending on AI tokens at leading labs is roughly doubling every month, with the most intensive users consuming millions of dollars' worth of tokens each month. The investment implications, he argues, are enormous: more than $500 trillion in wealth could be created while approximately the same amount could be destroyed. Among companies he sees as particularly exposed is Nvidia, whose dominance could erode as AI models design better chips faster and more cheaply than human engineers. His forecast extends to government bonds, gold, and real estate — all potentially losing value as AI-driven changes reshape the economy.</p>
+            <a href="https://www.calcalistech.com/ctechnews/article/zcym6qyg7" class="source-link" target="_blank">Read on Calcalist →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>Philippine Companies Face Challenge of Scaling AI Projects That Deliver Results — Globe Reports P1.2 Billion in AI Benefits</h2>
+            <p>At the BusinessWorld Forecast 2027 forum, Philippine business leaders addressed the challenge of identifying which AI projects are worth expanding. "As we look towards 2027, the challenge is to identify where the technology can make the greatest difference, scale what works, and ensure the investments deliver lasting value," said Globe Telecom CEO Carl Raymond Cruz. Boston Consulting Group Partner Lance Katigbak noted that Filipino consumers are already using AI regularly while businesses have yet to catch up — companies that adopt the technology without clear business goals risk missing its biggest benefits. "AI agents don't take breaks; they don't need to be replaced. When they are trained, they learn very quickly," Katigbak said. Cruz emphasized that businesses need to decide where to retain human oversight as AI agents take on more work: "Not all problems require AI solutions. One of the biggest things an organization can get wrong with using AI is automating a wrong process." Globe reported P1.2 billion in measurable business benefits from generative AI initiatives as of August — more than P825 million in additional revenue, P368 million in avoided costs, and P28 million in productivity gains. 90% of Globe employees now have access to AI tools. PLDT's Patricio Pineda III raised a provocative scenario: if shoppers let an AI assistant choose which brand of soap to buy, the apps companies have invested in could become less useful. Access Partnership estimated that Philippine businesses could see P2.8 trillion in economic benefits by 2030 if they adopt AI-powered products and services.</p>
+            <a href="https://bworldonline.com/corporate/2026/11/29/797438/scaling-ai-projects-that-deliver-results-is-2027-challenge-for-firms-experts/" class="source-link" target="_blank">Read on BusinessWorld →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Google Signs $30 Billion Deal to Lease 110,000 Nvidia GPUs from SpaceX Through June 2029</h2>
+            <p>AI Weekly reports that Google has signed a 32-month agreement running October 2026 through June 2029 to lease roughly 110,000 Nvidia GPUs from SpaceX at $920 million per month, worth approximately $30 billion total. The deal underscores the continuing infrastructure constraints facing AI development despite massive capital investments. SpaceX has emerged as an unexpected player in the AI compute market, apparently leveraging excess capacity from its satellite and launch infrastructure to become a GPU lessor at scale. The arrangement also highlights the unusual market dynamics created by GPU scarcity: technology companies are willing to pay substantial premiums and enter multi-year commitments to secure compute capacity. Google's move comes as multiple forecasts predict GPU rental prices will face financial market volatility — Forrester expects GPU rental prices to begin trading on a regulated futures exchange in 2027. The $920 million monthly rate implies roughly $8,400 per GPU per month, a premium over typical cloud pricing that reflects both scarcity and the scale of the commitment. For SpaceX, the arrangement represents significant revenue diversification beyond its core launch and Starlink businesses. For Google, it represents an acknowledgment that internal infrastructure alone cannot meet AI training and inference demands.</p>
+            <a href="https://aiweekly.co/ai-news-today" class="source-link" target="_blank">Read on AI Weekly →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The Forrester prediction that more than half of CIOs will miss AI ROI targets in 2027 is the clearest signal yet that the industry is entering an accountability phase.</strong> The shift from "experimentation" to "control, accountability, and measurable value" means boards and CFOs will start asking harder questions about what all that AI spending actually produced. The prediction that frontier models will handle less than a quarter of tokens purchased is particularly interesting — it suggests enterprises are learning that not every task needs the most expensive model, which is exactly the kind of cost discipline that follows an over-investment phase.<br><br>The BCG study on marketing productivity versus effectiveness captures a tension that extends far beyond marketing. AI-assisted workers scored 40% higher individually but produced 41% less diverse ideas collectively. That's not a failure of AI; it's a warning about how organizations use it. When everyone runs the same brief through the same model, collective output converges even as individual performance improves. The implication for enterprises is clear: AI tools are becoming table stakes, so competitive advantage shifts to what happens before you use them — better customer understanding, clearer strategy, more distinctive positioning.<br><br>Aschenbrenner's prediction that AI could automate 95% of AI research by late 2027 is the most provocative claim in today's digest. His track record — a 65% loss in Q3 — should temper how much weight anyone gives his forecasts. But the underlying observation is worth noting: if AI agents at Anthropic are logging six hours of work for every hour performed by human researchers, and if researcher spending on tokens is doubling monthly, the trajectory is real even if the timeline is debatable. The investment implications he draws — that even AI winners like Nvidia could see their advantages erode — are worth considering, though they depend on assumptions about technological progress that remain unproven.<br><br>The Philippine business discussion offers a useful reality check. Globe Telecom's P1.2 billion in AI benefits is impressive, but the breakdown matters: P825 million came from additional revenue, only P28 million from productivity gains. That's consistent with what we've seen elsewhere — most AI value comes from doing more, not from cutting costs. PLDT's Pineda raised the most provocative question: what happens when AI assistants choose which brand of soap to buy? If the customer relationship shifts from human-to-brand to agent-to-data, the apps companies invested in become less useful. That's the same dynamic we've seen with AI shopping agents in the US — the question isn't whether AI intermediates commerce but who operates the intermediary.<br><br>The Google-SpaceX GPU deal is striking for its sheer scale: $30 billion over 32 months, 110,000 GPUs, $920 million per month. SpaceX emerging as a GPU lessor is a reminder that compute scarcity creates strange bedfellows. The implied rate of $8,400 per GPU per month is a premium that reflects both scarcity and commitment, and it suggests that internal infrastructure alone — even at Google's scale — cannot meet AI training demands. When Forrester predicts GPU prices will trade on futures exchanges, deals like this are the reason.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-11-29.html">← November 29, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
