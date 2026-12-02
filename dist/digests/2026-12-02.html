@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — December 2, 2026 | The Full Stack</title>
+    <meta name="description" content="AWS shifts enterprise AI from token counts to business metrics. Netomi launches ADX Studio for real-time web personalization. RAG market projected to hit $28.38B by 2036. Gartner: AI agents will handle 90% of B2B purchasing by 2028.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-12-02.html">
+    
+    <meta property="og:title" content="Daily Digest — December 2, 2026 | The Full Stack">
+    <meta property="og:description" content="AWS: Tokens → Business Metrics. Netomi ADX Studio. RAG Market $28.38B. Gartner 90% B2B by AI Agents. Email AI Reckoning.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-12-02.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Wednesday, December 2, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">AWS Shifts Enterprise AI from Token Counts to Business Metrics, Gartner Projects AI Agents Will Handle 90% of B2B Purchasing by 2028 Worth $15 Trillion</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>AWS re:Invent: Forget Tokens — Enterprise AI Conversation Shifts to Business Metrics</h2>
+            <p>SiliconANGLE reports from AWS re:Invent that the enterprise AI conversation is fundamentally shifting from token counts to business outcomes. Organizations that spent two years experimenting with AI now want agents that move customer satisfaction, conversion rates, and operational efficiency — not just token efficiency metrics. The shift reflects a maturation in how enterprises evaluate AI investments: the early phase of "how many tokens can we process" is giving way to "what business results can we demonstrate." AWS's announcements this week emphasized this transition, with new features focused on team governance, shared agent workspaces, and policy controls that enable organizations to track AI impact against business KPIs rather than infrastructure metrics. The report notes that enterprises are increasingly demanding AI platforms that can connect agent activity to measurable outcomes — leads generated, tickets resolved, deals closed. This represents a significant evolution from the experimentation phase, where success was often measured by adoption rates or technical capabilities rather than commercial returns. The implication for vendors: AI tools that can't demonstrate business impact will struggle as procurement decisions shift from IT experimentation budgets to line-of-business accountability.</p>
+            <a href="https://siliconangle.com/2026/12/01/forget-tokens-aws-shifts-enterprise-ai-business-metrics-awsreinvent/" class="source-link" target="_blank">Read on SiliconANGLE →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Gartner: AI Shopping Agents Will Handle 90% of B2B Purchasing by 2028, Worth More Than $15 Trillion</h2>
+            <p>Search Engine Journal reports on Gartner's projection that AI agents will handle 90% of B2B purchasing by 2028, representing more than $15 trillion in transaction value. The forecast signals a fundamental shift in how enterprise procurement operates — from human-driven evaluation and negotiation to agent-mediated discovery and execution. The article outlines seven website fixes organizations need to implement to prepare for agent-led buying: structured data for machine readability, clear pricing and availability signals, API endpoints for programmatic access, authentication frameworks for agent credentials, real-time inventory visibility, standardized product specifications, and transparent return and warranty policies. The implications extend beyond e-commerce into professional services, software procurement, and enterprise vendor selection. When agents conduct initial research, compare options, and filter vendors before human decision-makers engage, the traditional sales funnel inverts — brands must optimize for machine discovery and agent preference before optimizing for human persuasion. For B2B marketers, this means rethinking content strategy: the question isn't just "will humans find us compelling" but "will agents include us in the consideration set they present to humans."</p>
+            <a href="https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/" class="source-link" target="_blank">Read on Search Engine Journal →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Netomi Launches ADX Studio: Real-Time Website Personalization Using OpenAI and Anthropic Models for Fortune 500 Brands</h2>
+            <p>Netomi has unveiled ADX Studio, an AI platform that uses OpenAI and Anthropic models to personalize enterprise websites in real time. The platform targets Fortune 500 brands including Delta Air Lines and MetLife, offering what Netomi describes as dynamic content adaptation based on visitor context, behavior, and intent signals. Unlike traditional A/B testing or rule-based personalization, ADX Studio applies large language models to generate and modify page content, headlines, calls-to-action, and product recommendations in real time as visitors navigate. The platform integrates with existing CMS and commerce systems, using visitor data and session context to inform personalization decisions. For enterprise marketers, the launch represents a new frontier in website optimization: rather than creating multiple static variants and testing them against each other, AI-powered personalization can generate contextually appropriate content on the fly. The tradeoff is control — dynamic generation introduces variability that may conflict with brand guidelines or compliance requirements. Netomi positions the platform as "supervised autonomy," where marketers define boundaries and the AI operates within them, but the tension between personalization capability and brand consistency remains a central challenge for enterprise adoption.</p>
+            <a href="https://us.headtopics.com/news/netomi-launches-adx-studio-to-personalize-enterprise-sites-90370060" class="source-link" target="_blank">Read on HeadTopics →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>Forbes: AI Is Changing Who Controls the Customer Relationship — Brands Lose First-Impression Advantage</h2>
+            <p>Forbes Agency Council published an analysis examining how AI is fundamentally changing where B2B buyers form their initial impressions of vendors. The piece argues that while AI isn't replacing every stage of complex B2B purchasing, it is shifting the critical "first impression" window away from brand-controlled touchpoints. When someone visits your website, you explain your positioning in your own words. When they ask an AI assistant, they receive an interpretation based on information the system can access — which may be incomplete, outdated, or influenced by competitive content. The analysis highlights a strategic asymmetry: brands have spent decades optimizing owned channels (websites, sales materials, trade show presence) but now face a world where prospects may form opinions before ever encountering those channels. The AI assistant answering "which marketing automation platform should I consider" isn't quoting your positioning statement — it's synthesizing whatever information it can find, including competitor comparisons, analyst reports, forum discussions, and review sites. For B2B marketers, the implication is a need to influence the information ecosystem that AI systems draw from, not just the channels they directly control. That means rethinking analyst relations, review site strategy, and the structured data that shapes how AI systems understand and represent your offering.</p>
+            <a href="https://www.forbes.com/councils/forbesagencycouncil/2026/12/01/ai-is-changing-who-controls-the-customer-relationship-are-you-ready/" class="source-link" target="_blank">Read on Forbes →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>RAG Market Projected to Reach $28.38 Billion by 2036 as Enterprise AI Retrieval Demand Accelerates at 27% CAGR</h2>
+            <p>The global Retrieval-Augmented Generation (RAG) market is projected to reach $28.38 billion by 2036, rising from $2.6 billion in 2026 at a compound annual growth rate of 27.0%, according to new market research. The growth reflects enterprise demand for AI systems that can access and reason over proprietary data rather than relying solely on pre-trained model knowledge. RAG architectures — which combine large language models with real-time retrieval from enterprise knowledge bases, documents, and databases — have emerged as the dominant pattern for enterprise AI deployments that require accuracy, currency, and auditability. The market expansion signals continued investment in the data infrastructure layer that makes enterprise AI useful: vector databases, embedding models, knowledge graphs, and retrieval orchestration platforms. For enterprises, RAG has become the bridge between general-purpose AI capabilities and organization-specific knowledge — enabling customer service agents to reference product documentation, sales assistants to access CRM data, and operations teams to query internal policies. The 27% CAGR, while slightly lower than the 34% projected for the broader generative AI market, reflects the enterprise focus of RAG: slower adoption cycles, higher implementation requirements, but deeper integration with business-critical systems.</p>
+            <a href="https://www.openpr.com/news/4705332/retrieval-augmented-generation-rag-market-to-reach-usd-28-38" class="source-link" target="_blank">Read on OpenPR →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>The theme connecting today's stories is the acceleration of machine-mediated business relationships — and the scramble to maintain human relevance within them.</strong> When Gartner projects that AI agents will handle 90% of B2B purchasing by 2028, worth $15 trillion, they're not describing a distant future. They're describing a transition already underway, one that fundamentally challenges assumptions about how businesses find, evaluate, and choose each other.<br><br>The Forbes analysis cuts to the heart of it: AI isn't just automating tasks, it's shifting where impressions form. For decades, marketing strategy centered on controlling the narrative at key touchpoints — the website, the demo, the sales call. But when a prospect asks Claude or ChatGPT "which CDP vendor should I consider," your carefully crafted positioning doesn't reach them. What reaches them is whatever the model synthesized from analyst reports, review sites, forum discussions, and competitor content. You've lost the first-impression advantage you spent years building.<br><br>AWS's shift from token metrics to business metrics reflects the maturation curve we've been tracking all year. The experimentation phase — measured in adoption rates and technical capabilities — is giving way to accountability. Enterprises want to know: did this AI investment move customer satisfaction? Did it close deals? Did it reduce costs that show up in the P&L? The organizations that can answer those questions will keep investing; those that can't will face budget scrutiny as AI moves from innovation budget to operational expense.<br><br>Netomi's ADX Studio launch is interesting because it represents the logical extension of AI-powered personalization — but also its tensions. Dynamic content generation in real time, using LLMs to modify headlines, CTAs, and product recommendations based on visitor context, sounds powerful. But it also introduces variability that may conflict with brand guidelines, compliance requirements, or simply human expectations of consistency. The "supervised autonomy" framing — marketers define boundaries, AI operates within them — is the same pattern we see across enterprise AI: capability constrained by governance.<br><br>The RAG market projection ($28.38B by 2036 at 27% CAGR) confirms what we've been seeing: the data infrastructure layer is where enterprise AI gets useful. General-purpose models are impressive, but they don't know your products, your customers, your policies. RAG bridges that gap, and enterprises are investing accordingly. The 27% growth rate, slightly below the 34% for broader generative AI, reflects enterprise adoption reality: slower cycles, higher implementation requirements, but deeper integration with systems that matter.<br><br>What connects all of this is a single question: in a world where machines increasingly mediate business relationships — discovery, evaluation, purchasing, support — what becomes of the human layer? The answer, I think, is that humans shift from execution to judgment. We stop producing content and start making decisions about what content should exist. We stop managing individual customer interactions and start designing the systems that handle them. The organizations that figure out that transition will thrive. Those that try to compete with machines on machine tasks will find themselves optimizing for metrics that no longer matter.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-12-01.html">← December 1, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
