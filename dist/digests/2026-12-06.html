@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — December 6, 2026 | The Full Stack</title>
+    <meta name="description" content="AWS unveils Greenlight guardrails and Ergo open model to build enterprise trust in AI agents. Salesforce stock falls 21% despite record revenue as Wall Street questions AI economics. Adobe finds AI referrals up 91% with 72% higher conversion.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-12-06.html">
+    
+    <meta property="og:title" content="Daily Digest — December 6, 2026 | The Full Stack">
+    <meta property="og:description" content="AWS Greenlight + Ergo Trust Play. Salesforce -21% AI Economics. Adobe 91% AI Referrals. Dash Social 6 Agents. Google AI Click Metrics.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-12-06.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Sunday, December 6, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">AWS Unveils Greenlight Guardrails and Ergo Open Model to Build Enterprise Trust in AI Agents, Salesforce Falls 21% Despite Record Revenue as Wall Street Questions AI Economics</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>AWS Bets on Trust with Greenlight Guardrails and Ergo Open Model as Enterprise AI Agent Hesitation Persists</h2>
+            <p>Amazon Web Services unveiled two major announcements at re:Invent 2026 this week aimed at addressing the trust gap holding back enterprise AI agent adoption. Greenlight is new guardrail software that checks every action an AI agent takes with the rigor of a mathematical proof, ensuring agents follow company rules to the letter. AWS CEO Matt Garman used the example of an airline agent needing to change a family's booking while keeping parents and children on the same flight — a constraint that requires verifiable guarantees, not probabilistic compliance. Separately, AWS released Ergo, its first open model that anyone can download and modify, claiming it can perform some tasks at one-tenth the cost of Claude Opus 5.5. "If we can't trust your agents to behave in the way you expect, you're only going to ever use them for small, constrained tasks," Garman told attendees. The dual announcement addresses both security concerns and cost barriers — the two factors AWS customers cite most frequently when holding back on large-scale agent deployments. Amazon is expected to spend at least $300 billion in 2027 on AI infrastructure, tens of billions more than its cloud business currently generates, making the enterprise trust bet existential. Microsoft Azure grew 48% and Google Cloud more than doubled last quarter, compared to 39% for AWS — the gap closing as competitors develop similar capabilities.</p>
+            <a href="https://enterpriseai.economictimes.indiatimes.com/news/industry/amazon-bets-on-trust-to-get-businesses-using-ai-agents/136476014" class="source-link" target="_blank">Read on ET Enterprise AI →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Salesforce Stock Falls 21% in a Month Despite Record $11.6B Revenue as Wall Street Questions AI Economics</h2>
+            <p>Salesforce reported record third-quarter fiscal 2027 revenue of $11.63 billion with 13% annual growth and AI product bookings growth of 180%, yet shares closed at $180.23 on December 4 — approximately 21% below their level a month earlier. The disconnect between strong operational results and stock performance reflects investor skepticism about the fundamental economics of AI transformation at enterprise software companies. Informatica contributed $470 million of quarterly revenue, equivalent to about 34% of the total year-on-year increase, raising questions about how much growth comes from AI adoption versus acquisition. The fourth-quarter outlook implies revenue growth of 8-10%, down from 13% in Q3. The deeper concern for investors: AI agents introduce the possibility that enterprises could automate activities previously requiring multiple individual software users, potentially altering the relationship between customer productivity and software license expenditure. Salesforce is developing a pricing structure distinguishing personal AI agents operating on behalf of individual users from agents performing broader organizational work — but whether customers will consistently purchase additional AI capacity after initial experimentation remains unproven. The company has also completed its $25 billion accelerated share repurchase program, materially reducing outstanding share count while increasing debt servicing importance. Attention turns to Salesforce's December 7 monetization webinar for evidence on AI adoption and commercial conversion.</p>
+            <a href="https://business-news-today.com/salesforce-stock-falls-21-in-a-month-despite-record-11-6bn-revenue-is-wall-street-questioning-its-ai-economics/" class="source-link" target="_blank">Read on Business News Today →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Adobe Reports AI Referrals to US Retail Sites Up 91% on Cyber Monday with 72% Higher Conversion Rate</h2>
+            <p>Adobe released its Cyber Monday 2026 analysis showing visits from AI links to US retail sites rose 91% compared with Cyber Monday 2025, with AI-referred visits converting to purchases at a rate 72% higher than visits from other sources that day. The data provides the clearest evidence yet that AI search and shopping assistants are driving measurably different behavior than traditional search traffic. Someone arriving from a chat interface may already have decided on a product — the AI handled the research and comparison phase, delivering a visitor who needs only to confirm and purchase. For marketers, this creates both opportunity and challenge: AI referrals convert better, but the discovery and consideration phases happened somewhere your brand analytics couldn't see. The 72% conversion premium also suggests product pages optimized for AI consumption — structured data, verifiable specifications, clear pricing — may matter more than emotional creative when the visitor has already been "pre-sold" by their AI assistant. Meanwhile, two-thirds of US small businesses now use AI according to a US Chamber of Commerce October 2026 report, with marketing cited as the most common use case at 41%. The question for 2027: if AI handles discovery and comparison while humans handle final purchase, where should marketing investment shift?</p>
+            <a href="https://www.lilachbullock.com/ai-news-this-week-for-small-business-6-december-2026/" class="source-link" target="_blank">Read on Lilach Bullock →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>Dash Social Launches Vision Home with Six AI Agents After Platform Completed 16.7 Million Automated Actions in 2026</h2>
+            <p>Dash Social, the social media management platform, launched Vision Home on December 3, 2026 as a workspace where enterprise marketing teams assign tasks in natural language to six specialized AI agents covering performance analysis, content creation, community management, social listening, publishing, and creator partnerships. The agents are built on more than 700,000 brand models from Dash's Vision AI system. Dash reported that its existing AI and automation features completed 16.7 million actions from January through November 2026, returning more than 45,000 hours to marketing teams — which Dash valued at approximately $1.7 million. The math reveals the unit economics: roughly 10 seconds saved per action and about $38 per hour of labor value. The business case rests entirely on task volume, not dramatic per-task savings. For social media teams drowning in content schedules, community responses, and performance reporting across dozens of accounts, the cumulative time savings become material even at modest per-action efficiency gains. Vision Home joins ZoomInfo's GTM Context Graph announcement the same week, both pitching managed context layers that agents can read and update. The emerging pattern: vendors are racing to become the system of record for brand models, account graphs, and approval histories that AI agents need to work effectively.</p>
+            <a href="https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-5-2026/" class="source-link" target="_blank">Read on Agile Brand Guide →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Google Search Console Now Shows Which Pages Earn Clicks from AI Answers, Enabling GEO Measurement</h2>
+            <p>On December 1, Google added clicks and average click-through rate to its Search Console reports for generative AI features in Search and Discover. Previously, the reports showed only impressions — telling you your content appeared in an AI answer. The new metrics tell you whether anyone followed the link. The distinction matters enormously for teams trying to optimize for AI search visibility (what the industry calls GEO or generative engine optimization). A bakery's icing guide might appear in AI answers far more often than its office catering page, but the catering page could still bring in more actual visitors. Without click data, teams optimizing for AI visibility were flying blind — measuring exposure without knowing whether that exposure converted to traffic. The update arrives as TapClicks launched an AEO/GEO product on December 3 to track how often ChatGPT, Google AI Overviews, Claude, and Perplexity mention a brand, with an AI Share of Voice score against competitors. Combined, these tools begin to answer the measurement question that has plagued AI search optimization: not just "did my content appear?" but "did it drive business?" For marketers with limited time before the holiday season, the new data provides a clearer signal about which pages deserve attention — the ones that appear often but rarely earn clicks represent the highest-potential optimization targets.</p>
+            <a href="https://www.lilachbullock.com/ai-news-this-week-for-small-business-6-december-2026/" class="source-link" target="_blank">Read on Lilach Bullock →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>This week's news crystallizes the central tension of enterprise AI: adoption is accelerating while the economics remain deeply uncertain.</strong><br><br>AWS's dual bet on Greenlight and Ergo represents the most sophisticated response yet to the trust crisis holding back agent deployment. Mathematical proof of compliance isn't just marketing language — it's an acknowledgment that probabilistic AI behavior is fundamentally incompatible with enterprise governance requirements. When an airline agent needs to keep a family together on a rebooking, "usually works" isn't good enough. The question is whether Greenlight's guarantees can apply broadly enough to unlock the constrained use cases that most enterprises are stuck in.<br><br>The Salesforce earnings reaction is a warning shot for every enterprise software company betting on AI transformation. Investors aren't skeptical of AI — they're skeptical of the transition economics. If AI agents can automate work that previously required multiple software licenses, the relationship between customer productivity and software revenue breaks down. Salesforce's emerging answer — separating personal agent capabilities (included in subscriptions) from enterprise agent work (consumption-priced) — is clever, but unproven. The 21% stock decline despite record revenue and 180% AI bookings growth suggests Wall Street wants to see durable unit economics, not just adoption metrics.<br><br>Adobe's finding that AI referrals convert 72% better than other traffic sources confirms what we suspected: AI shopping assistants are compressing the discovery and consideration phases, delivering visitors who've already decided to buy. This is good news for conversion optimization but troubling news for top-of-funnel marketing. If the AI did the research and comparison, your brand awareness campaigns and educational content may have influenced the AI's recommendation without you ever knowing. The measurement gap between "AI saw my content" and "AI recommended my product" is where marketing attribution goes to die.<br><br>Dash Social's 16.7 million automated actions revealing $38/hour labor value and 10-second-per-task savings illustrates the unsexy reality of AI ROI. This isn't replacing jobs — it's shaving seconds off thousands of repetitive tasks. The cumulative value is real but requires massive scale to matter. For social media teams managing dozens of accounts and hundreds of daily decisions, the math works. For smaller operations, the platform subscription may cost more than the time savings are worth.<br><br>Google's addition of click data to AI answer reports finally enables real GEO measurement. Impressions without clicks told you nothing about whether AI visibility converted to traffic. Now teams can identify pages that appear frequently but rarely earn clicks — the highest-potential optimization targets. Combined with TapClicks' AI Share of Voice tracking, we're beginning to build the measurement infrastructure that AI search optimization has been missing.<br><br>The strategic throughline across all five stories: AI adoption has outpaced AI measurement, economics, and governance. The 2027 winners will be organizations that solve the trust problem (AWS), figure out sustainable pricing models (Salesforce), measure AI-influenced journeys (Adobe, Google), and achieve enough task volume to make automation economics work (Dash Social). The rest will be stuck in pilots, wondering why their AI initiatives haven't delivered.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-12-05.html">← December 5, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
