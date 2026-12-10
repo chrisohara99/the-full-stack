@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — December 10, 2026 | The Full Stack</title>
+    <meta name="description" content="Optimizely fine-tunes Microsoft AI for marketing at 15x lower cost. Brooklyn's Zo raises $20M for multi-agent cloud workspaces. Gartner: AI marketing automation to double to 36% by 2028. MediaValet ships MCP server for digital assets.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-12-10.html">
+    
+    <meta property="og:title" content="Daily Digest — December 10, 2026 | The Full Stack">
+    <meta property="og:description" content="Optimizely 15x Cost Cut. Zo $20M Multi-Agent Cloud. Gartner 16% → 36% Automation. MediaValet MCP for DAM. Pragmatic Framework 2027.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-12-10.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Thursday, December 10, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Optimizely Fine-Tunes Microsoft AI Model for Marketing at 15x Lower Cost as Brooklyn's Zo Raises $20M for Multi-Agent Cloud Workspaces — Gartner Expects AI Marketing Automation to Double to 36% by 2028</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Optimizely Fine-Tunes Microsoft AI Model to Deliver Frontier Quality at 15x Lower Cost — Domain-Specific Models for Marketing at Scale</h2>
+            <p>Optimizely announced it has optimized a Microsoft AI model specifically for its marketing platform workflows, achieving a 68.4% pass rate on Mark-Bench (Optimizely's proprietary marketing AI benchmark) compared with 61.2% for GPT-6.1 Sol — an 11.8% relative improvement — while delivering approximately 15x lower estimated cost per task, from $0.65 to under $0.05. The fine-tuned model powers Optimizely's Variation Development Agent, which turns plain-language requests into A/B test variations and personalization campaigns. Optimizely built Mark-Bench because, unlike coding or medicine, marketing had no standard way to measure AI performance — the benchmark spans nearly 300 tasks across 17 marketing functions with 3,564 scoring criteria. At Optimizely's current 6-trillion-token run rate and growing, cost per task determines which agentic workflows are economically viable. Shafqat Islam, President of Optimizely, framed the approach: "Every domain deserves its own model, and marketing is no exception." The company plans to repeat the process across additional marketing use cases as newer models become available, with the long-term goal of "hundreds of domain-specific models, each built for its own task and run at maximum efficiency." The announcement signals an emerging enterprise AI strategy: rather than relying on frontier general-purpose models, fine-tune purpose-built models for specific workflows where you can define what "good" looks like.</p>
+            <a href="https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html" class="source-link" target="_blank">Read on PRNewswire →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Brooklyn's Zo Raises $20 Million Series A From Decibel and Lightspeed, Launches Zo Cloud for Multi-Agent Workspaces</h2>
+            <p>Zo, the Brooklyn-based AI infrastructure startup, raised $20 million in a Series A led by Decibel (with participation from Lightspeed), bringing total funding to $28.5 million. Individual backers include Patrick and John Collison (Stripe founders), Guillermo Rauch (Vercel), Clem Delangue (Hugging Face), and Dave Morin. Simultaneously, the company launched Zo Cloud — a platform where people, collaborators, and AI agents can share computing resources, state, workflows, and external services under a unified API and permission system. The platform includes elastic machines, shared Knowledge files, databases, Functions, Workflows, and sealed Connections. CEO Rob Cheung wrote that operating the original Zo Computer (a persistent cloud computer for single agents, launched 18 months ago) exposed the limits of single-agent setups: enterprises need autonomy across separate systems, collaboration among multiple agents and people, and a permission layer that shows who has access to what. The New York Post reported that an early Zo Cloud tester, a private equity firm that acquires healthcare businesses, built a workspace automating analyst tasks — running projections, checking forecasts against historical results — with work divided among agents and monitored by humans. The funding represents New York's growing challenge to Silicon Valley in AI infrastructure, with Zo's Bushwick headquarters explicitly positioned against what Cheung called San Francisco "groupthink."</p>
+            <a href="https://ai.info/news/zo-20-million-series-a-cloud-ai-agents" class="source-link" target="_blank">Read on AI.info →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Gartner: Marketing Leaders Expect AI-Driven Automation to Double from 16% to 36% by 2028 — But Efficiency Focus Risks Brand "Sameness"</h2>
+            <p>A Gartner study found marketing leaders expect AI-driven automation of marketing work to more than double, from 16% by end of 2026 to 36% by 2028. The research also carries a warning: focusing only on efficiency can create brand "sameness" and erode competitive advantage. When everyone has access to the same AI tools, competitive advantage shifts to the quality of critical thinking behind them. The findings emerged during Vega School's annual Brand Challenge, where partners across healthcare, technology, retail, and creative sectors independently reached a similar conclusion: AI will handle repetitive production tasks, while deciding what a brand stands for, reading audience intent, recognizing cultural nuance, and connecting empathetically with customers remain core human responsibilities. As one marketing head put it: "Nothing will ever truly be taken over by AI — you always need the prompter/interpreter, and authentic originality cannot be faked." The research points to a new generation of marketing leaders who must combine creativity and business strategy with technology and data literacy. AI literacy is essential, but so is the ability to question outputs, interpret context, and make sound decisions in ambiguous situations. The role of the marketer is evolving, not disappearing — as AI takes on routine production tasks, marketers can focus more on interpreting insights, developing evidence-based strategies, and shaping long-term brand direction.</p>
+            <a href="https://lifestyleandtech.co.za/ai-cloud/article/2026-12-09/will-ai-replace-marketers-or-redefine-them-in-the-next-five-years" class="source-link" target="_blank">Read on Lifestyle & Tech →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>MediaValet Ships MCP Server for Digital Asset Management — Claude, ChatGPT, and Copilot Can Now Search and Update Enterprise DAM Systems</h2>
+            <p>MediaValet released AI Suite 2.0 with a native MCP (Model Context Protocol) server that lets Claude, ChatGPT, and Microsoft Copilot search, preview, download, and share assets from customer digital asset libraries; read and update metadata; organize collections; and upload content — all following existing user permissions. The release moves the AI governance question directly into enterprise content systems. Most DAM permission models were originally designed to keep agencies away from unreleased creative assets; they now also determine what AI assistants can publish to partner portals. The timing aligns with Darktrace's December 8 retail survey of 875 IT and security decision-makers (fielded November 17-25, 2026), which found 44% of retail organizations already use AI agents that act without human approval in live operations, while only 41% fully enforce their AI governance policies, and 67% said employees used unapproved AI tools with company or customer data in the past year. For marketing teams connecting AI assistants to brand assets, the MediaValet release creates a pathway to governed agent access — but also surfaces the uncomfortable reality that many organizations' permission structures weren't designed for a world where agents, not just humans, request access to creative assets.</p>
+            <a href="https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-9-2026/" class="source-link" target="_blank">Read on Agile Brand Guide →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Pragmatic Institute Releases 2027 Framework for Market-Driven Product Management in the AI Era — 37 Focus Areas Across Seven Categories</h2>
+            <p>Pragmatic Institute, which has trained more than 250,000 product professionals across 10,000+ companies in 75 countries over 30 years, announced its 2027 Pragmatic Framework alongside a fully modernized product curriculum. The updated framework addresses how AI is fundamentally changing product work: research, analysis, prototyping, and execution now happen at unprecedented speed, but the principles that underpin successful products remain unchanged — understanding market problems, making informed strategic decisions, and delivering meaningful customer and commercial value. CEO Danielle Chircop framed the challenge: "As AI makes it easier and faster to build products, knowing what is actually worth building becomes even more important. Speed alone is not a competitive advantage." The 2027 Framework includes 37 focus areas organized across seven categories, emphasizing that market success — not simply product delivery — is the ultimate objective. The framework reflects expanding responsibilities of modern product organizations: from identifying market opportunities and shaping strategy to driving adoption, scaling products, and realizing customer value. The release signals that professional development institutions are catching up to the AI-augmented workplace, recognizing that AI literacy must combine with strategic judgment rather than replace it.</p>
+            <a href="https://www.prnewswire.com/news-releases/pragmatic-institute-modernizes-the-standard-for-market-driven-product-management-in-the-ai-era-302962286.html" class="source-link" target="_blank">Read on PRNewswire →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>Today's stories reveal a maturing enterprise AI market where the question is no longer "can AI do this work?" but "can we afford to run it, and what happens to competitive advantage when everyone can?"</strong><br><br>Optimizely's announcement is the most strategically significant: they've demonstrated that a fine-tuned model can outperform GPT-6.1 Sol on marketing tasks at 15x lower cost. At a 6-trillion-token run rate, that's not optimization — it's the difference between economically viable agentic workflows and theoretical demos. The approach — build a benchmark that defines what "good" looks like, then fine-tune purpose-built models — offers a blueprint for any enterprise with domain expertise worth encoding. Marketing, unlike coding, lacked standardized evaluation; Optimizely's Mark-Bench (300 tasks, 17 functions, 3,564 criteria) may become the industry standard by default. The question for CMOs: do you want to be training your own models, or renting someone else's understanding of your domain?<br><br>Zo's $20 million for multi-agent cloud infrastructure addresses the coordination problem head-on. Single-agent systems hit limits quickly — the PE firm example (agents dividing projection work, humans monitoring) illustrates what production looks like: not autonomous AI employees, but orchestrated collaboration where agents handle grunt work and humans make judgment calls. The Collison brothers and Vercel/Hugging Face founders backing Brooklyn over San Francisco infrastructure isn't just geography; it's a bet that the agentic stack will commoditize, and the winners will be platforms that solve multi-agent coordination rather than model providers.<br><br>Gartner's finding that marketing automation will double from 16% to 36% by 2028 carries the buried lede: when everyone runs the same AI efficiency playbook, brands converge into sameness. The South African researchers independently reached the same conclusion — authenticity, cultural nuance, and empathetic connection become differentiators precisely because AI can't fake them. For CMOs, the strategic implication is uncomfortable: the more you automate production, the more valuable human judgment becomes, but most organizations are optimizing for the opposite.<br><br>MediaValet's MCP server for digital asset management is infrastructure news that matters more than it sounds. When Claude can search, update, and publish from your DAM system using existing permissions, your permission model becomes your AI governance policy by default. Most DAM permissions were designed to keep the wrong humans out; they now need to keep the wrong agents out while enabling the right ones. Darktrace's finding that 44% of retail organizations run agents without human approval, while only 41% enforce AI governance policies, suggests most enterprises are playing catch-up.<br><br>Pragmatic Institute's 2027 Framework update represents professional development institutions finally engaging with AI-augmented work. Their framing — "speed alone is not a competitive advantage" — deserves to be a CMO mantra. When AI makes building faster, knowing what's worth building becomes the scarce skill. The 37 focus areas across seven categories suggest the product management discipline is about to get a lot more rigorous about market understanding, strategic judgment, and commercial accountability. For product marketers watching AI reshape their function, Pragmatic's bet is clear: the craft survives, but the practitioners need new capabilities.<br><br>The through-line across today's stories: the initial AI gold rush favored general-purpose models and experimental pilots. The mature market favors domain-specific models (Optimizely), multi-agent coordination infrastructure (Zo), governance systems that actually work (MediaValet/MCP), and human capabilities that complement rather than compete with AI (Gartner, Pragmatic). The winners in 2027 won't be the organizations that deploy the most AI — they'll be the ones that deploy it in ways that make their human judgment more valuable rather than redundant.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-12-09.html">← December 9, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
