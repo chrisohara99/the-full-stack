@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — December 12, 2026 | The Full Stack</title>
+    <meta name="description" content="SAS predicts an AI agent will damage a major brand in 2027 as CDPs become agent infrastructure. Databricks releases search model that beats GPT-6 at half the latency. Texas A&M proposes CARMA framework for marketing to AI agents. WSJ reports enterprises cutting token costs 95% with specialized models.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-12-12.html">
+    
+    <meta property="og:title" content="Daily Digest — December 12, 2026 | The Full Stack">
+    <meta property="og:description" content="SAS: AI Agent Brand Crisis Coming. Databricks IR-2 Beats GPT-6. CARMA Framework for Agent Marketing. WSJ: 95% Token Cost Cuts. Blockboard First Agentic Ad Deal.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-12-12.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Saturday, December 12, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">SAS Predicts AI Agent Will Damage a Major Brand in 2027 as CDPs Become Agent Infrastructure — Databricks Releases Search Model That Beats GPT-6 at Half the Latency While Enterprises Cut Token Costs 95% with Specialized Models</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>SAS 2027 Predictions: AI Agent Will Damage a Major Brand, CDPs Become Agent Infrastructure, Marketers Become Behavioral Scientists</h2>
+            <p>SAS published its 2027 predictions for AI and martech, and the warnings are stark. Principal product marketing manager Matt Schrag predicts that "one of the world's most recognisable brands will face a public crisis after autonomous marketing agents make thousands of 'correct' decisions that collectively produce an outcome no executive intended." The prediction captures a fundamental shift: as AI agents gain authority to negotiate offers, allocate budgets, and engage customers without human intervention, marketers need a new discipline focused on agent governance, policy design, and decision accountability. CMO Jenn Chase argues marketers will need to think more like behavioral scientists as AI rewrites how people discover and choose brands — understanding how opinions form, how trust is earned, and how groups reach decisions will matter more than capturing demand at the end of the funnel. Perhaps most significant for PMMs: Lisa Loftis predicts that "the primary user of the CDP won't be a marketer. It will be an AI agent." As CDPs evolve from standalone data management applications into customer experience platforms, agents will become the primary users of customer data to orchestrate campaigns and personalize experiences. CDP providers that can't provide agentic capabilities that turn audience data into intelligent, coordinated customer experiences will lose ground. SAS also expects Gartner's prediction that over 40% of agentic AI projects will be cancelled by end of 2027 due to escalating costs, unclear business value, or inadequate risk controls.</p>
+            <a href="https://www.bizcommunity.com/article/ai-and-martech-shift-how-brands-work-here-are-10-changes-marketers-need-to-prepare-for-in-2027-748792a" class="source-link" target="_blank">Read on Bizcommunity →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Databricks Releases Instructed-Retriever-2 — Search Model for Enterprise Agents That Beats GPT-6 Luna and Claude at Half the Latency</h2>
+            <p>Databricks announced Instructed-Retriever-2, a specialized search model designed for its Genie agents to find evidence in tables, documents, and apps like Slack and Jira. The model already powers search in Genie Agents and Genie One, Databricks' tools for asking questions of business data in plain English. The core insight: rather than relying on general-purpose frontier models for every search step, Databricks trained a dedicated agentic search model that can query workspace data, search stored documents, and find messages across connected apps. In Databricks' internal benchmarks, the model beats GPT-6 Luna, Claude Sonnet 5, and Claude Haiku 5.5 on search quality at roughly half their latency. A new "Wide & Deep" mode runs several searches simultaneously and can follow up on early results — in its deepest setting, it scored highest of any model tested while running faster than Claude Opus 5.5 and GPT-6.2 Sol. The only gap: on document search specifically, it trailed Google's Gemini 4 Neon by 1.1 points, though it ran about four times faster. Databricks claims search that is "30x cheaper" but published no actual prices. The release reflects a broader enterprise trend: cost is becoming a primary concern for firms deploying AI at scale. Glean's CEO recently told TNW that Claude is "very expensive" for most enterprise tasks. Databricks is in talks to raise at a $225B valuation according to the Wall Street Journal.</p>
+            <a href="https://thenextweb.com/news/databricks-instructed-retriever-2-search-model-genie-agents" class="source-link" target="_blank">Read on The Next Web →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Texas A&M Research Proposes CARMA Framework for Marketing to AI Agents — "We Will Be Marketing to Machines Soon"</h2>
+            <p>New research from Texas A&M's Mays Business School, published in the Journal of Marketing, examines how AI shopping agents could fundamentally change how businesses and consumers interact. The paper proposes a framework called Customer-Agent Relationship Marketing (CARMA) for managing customer relationships when AI agents serve as intermediaries. "Believe it or not, we will be marketing to machines soon," said Dr. Shrihari Sridhar, professor of marketing. He anticipates a future where companies spend more of their marketing budgets trying to influence AI agents than human consumers. The researchers outline the challenge: an emotional television commercial or eye-catching advertisement may have little influence on an agent comparing products based on price, quality, and customer preferences. Getting a product in front of customers could instead depend on how easily an AI agent can find and evaluate it. The framework outlines five principles: accurately representing consumers' preferences, ensuring transparent and accountable decisions, providing fair value for customer data, enabling secure transactions, and adapting as needs change. The authors expect AI agents to have greatest initial impact on products with easily comparable attributes — groceries, household supplies, subscription services — while purchases relying on personal taste may change slower. Perhaps most striking: "An agent does not complain. It ranks the company lower the next time, and the company never learns why." The researchers developed a free online assessment tool for businesses to evaluate their readiness for AI-mediated commerce.</p>
+            <a href="https://phys.org/news/2026-12-ai-powered-businesses-customers.html" class="source-link" target="_blank">Read on Phys.org →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>WSJ: Enterprises Race to Build Smaller Custom AI as Dun & Bradstreet Cuts Token Costs 95%, Airbnb Runs Moderation at 1% of Frontier Cost</h2>
+            <p>The Wall Street Journal reports that some of the world's largest businesses are finding value in the opposite direction from bigger models — developing smaller, customized AI better suited to specific business use cases. The results are striking: Dun & Bradstreet reduced token costs by 95% while improving accuracy by approximately 20% when classifying business records. Airbnb performs certain content moderation tasks at approximately 1% of the cost of using frontier AI models. Intuit achieved transaction categorization accuracy that's 20 to 25 points higher than general-purpose alternatives. Salesforce achieved a tenfold cost reduction for certain high-volume AI applications. The common principle: matching AI capabilities to requirements of a particular task can be more valuable than defaulting to the most powerful model available. Gartner research forecasts worldwide spending on domain-specific and specialized generative AI models will grow by 210% in 2026, from $1.6 billion to $4.9 billion — considerably faster than projected growth in foundation models (104.2%) or the AI platforms market overall (63.4%). Gartner also predicts more than half of enterprise generative AI models will be specific to an industry or business function by 2027. The article reflects a maturing market where the question shifts from "can AI do this?" to "can AI do this efficiently enough to justify the cost at scale?"</p>
+            <a href="https://www.contentmarketing.ai/blog/industry/why-businesses-are-looking-beyond-general-purpose-ai/" class="source-link" target="_blank">Read on ContentMarketing.ai →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Blockboard Closes First Advertising Deal Enabled by Agentic AI — Blockchain Guardrails Ensure $9,500 Spent Properly as Agents Outperform Human Team by 72%</h2>
+            <p>Blockboard, a DSP powered by AI and built on blockchain, closed what it describes as its first advertising deal enabled by agentic AI. Courtesy Automotive Group, representing five dealers in Arizona and San Diego, found Blockboard on Grok, the AI model developed by xAI. While the deal originated through AI, human involvement was required to close: roughly two and a half hours of a Blockboard seller's and auto-dealer employee's time. The budget is relatively small ($9,500), but the structure is notable: an Ethereum blockchain smart contract ensures 100% of ads run in the target regions and are shown to humans rather than bots. The deal illustrates both the promise and current limitations of agentic advertising. Dr. Augustine Fou, an independent ad fraud researcher, estimates that $1 trillion is spent showing ads to non-people — and AI without guardrails could accelerate that waste exponentially. Blockboard has been using AI for efficiency gains: for Proactiv skincare, they drove cost per order from $130 to around $60 over four years. More recently, Blockboard deployed AI agents to identify customers and drive sales — those agents outperformed their human engineering team by 72%. Partner Singulariti.ai demonstrates the emerging agency model: 12 people working like 112 with agentic tools, using AI for dynamic creative across CTV, linear, display, and audio while providing AI-automated attribution. As CEO Matt Wasserlauf notes: "AI will dramatically drive efficiency through the inefficient advertising marketplace and do it rapidly."</p>
+            <a href="https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/" class="source-link" target="_blank">Read on Digiday →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>Today's stories converge on a single theme: the agent layer is becoming the primary interface between businesses and customers, and organizations that don't adapt their infrastructure, messaging, and measurement will find themselves invisible to the systems making purchasing decisions.</strong><br><br>The SAS predictions are the most significant strategic signal of the day. When a major analytics vendor's CMO says marketers need to think like behavioral scientists because "brand perceptions will increasingly take shape before a buyer ever visits a website, speaks with a salesperson or engages directly with a company," that's not speculation — that's a warning that the entire demand generation playbook is inverting. The prediction that "the primary user of the CDP won't be a marketer — it will be an AI agent" is the natural endpoint of the agent-mediated buying trends we've been tracking for months. CDPs that were designed for human analysts to query and segment will need to become real-time infrastructure that agents can access programmatically. The vendors who understand this shift will capture the next decade; those still selling dashboards and audience builders will wonder where their customers went.<br><br>The Texas A&M CARMA research provides the academic framework for what practitioners are discovering empirically. The insight that "an agent does not complain — it ranks the company lower the next time, and the company never learns why" captures the fundamental challenge: traditional customer feedback loops break down when agents intermediate the relationship. If your product gets dropped from an agent's shortlist, you won't get an angry email explaining why. You'll just see declining traffic from AI-mediated channels with no diagnostic signal. The CARMA framework's emphasis on machine-readable product information, verifiable claims, and secure transaction protocols isn't optional hygiene — it's survival criteria for an agent-mediated market.<br><br>Databricks' Instructed-Retriever-2 release illustrates how infrastructure providers are responding to the cost constraints that make frontier models impractical for high-volume enterprise use cases. The model beating GPT-6 Luna at half the latency isn't just a benchmark win — it's proof that purpose-built models can outperform generalists on specific tasks while being economically viable at scale. The WSJ story on specialized models reinforces this: Dun & Bradstreet's 95% token cost reduction with 20% accuracy improvement shows that the "just use GPT-6 for everything" approach is giving way to portfolio strategies where different models handle different workloads. Gartner's forecast that domain-specific AI spending will grow 210% while foundation model spending grows 104% confirms the market is voting with budgets.<br><br>The Blockboard story is small in absolute dollars ($9,500) but significant in pattern. An auto dealership found an ad platform through Grok, negotiated terms with minimal human involvement, and deployed campaigns with blockchain-verified delivery. That workflow — AI discovery, AI-assisted negotiation, automated verification — is what the CARMA framework describes at scale. The 72% outperformance of AI agents over Blockboard's human engineering team on customer identification and sales suggests where human roles will concentrate: not on execution that agents can handle, but on strategy, governance, and exception handling that requires judgment.<br><br>The through-line across all five stories: the agent layer is cementing. CDPs become agent infrastructure. Marketing becomes machine-readable. Measurement shifts from human dashboards to programmatic verification. The organizations that win in 2027 won't be the ones with the best human-facing campaigns — they'll be the ones whose products, pricing, and claims can be found, verified, and recommended by the agents increasingly making purchasing decisions on behalf of human buyers. The brand that gets damaged by its own agents, as SAS predicts, will serve as the cautionary tale that finally makes governance a C-suite priority. The question isn't whether this shift is happening — it's whether your organization is building the infrastructure, measurement, and governance to navigate it.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-12-11.html">← December 11, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
