@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — December 17, 2026 | The Full Stack</title>
+    <meta name="description" content="Salesforce expands Marketing Cloud with Palmata for AI brand discovery as Forrester predicts AI agents will influence 75% of B2B purchases in 2027. OpenAI agent products hit 76% of enterprise output tokens. Launchpoint raises $45M for programmatic AI creator marketing.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-12-17.html">
+    
+    <meta property="og:title" content="Daily Digest — December 17, 2026 | The Full Stack">
+    <meta property="og:description" content="Salesforce Palmata for AI Discovery. Forrester 75% B2B Agent Purchases. OpenAI Agents 76% Enterprise Tokens. Launchpoint $45M.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-12-17.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Thursday, December 17, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">Salesforce Ships Palmata for AI Brand Discovery as Forrester Predicts AI Agents Will Influence 75% of B2B Purchases in 2027 — OpenAI Agent Products Hit 76% of Enterprise Output Tokens</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>Salesforce Expands Marketing Cloud with Palmata for AI Brand Discovery — 1 in 5 Cyber Week Shoppers Started with AI as AI-Referred Traffic Converts at 2.2x Organic Search</h2>
+            <p>Salesforce on December 16 unveiled a major expansion of its Marketing Cloud portfolio, bringing together tools from recent acquisitions to address the fundamental shift in how customers discover brands. The centerpiece is Palmata, an AI-visibility and Answer Engine Optimization (AEO) platform acquired through Salesforce's purchase of Contentful in September, designed to help marketing teams understand how AI tools like ChatGPT and Gemini describe, compare, and rank their company — then recommends content changes to improve those recommendations. "The world has changed in lots of foundational ways," said Nate Skinner, CMO of Marketing Cloud. "Today, customers' agents search, they shop, and how your company shows up in AI matters more than ever." Salesforce cited internal data showing one in five shoppers started their shopping journey with AI during Cyber Week 2026, with AI-referred traffic converting at 2.2x the rate of organic search. The company said its own marketing teams used Palmata to analyze more than 23,000 buyer prompts and saw a 17% improvement in positive AI brand perception in 30 days. The expanded portfolio also includes Listen Labs ($2B acquisition in November) for AI-powered customer interviews at scale — Sweetgreen reports 5x research capacity at one-third the cost; Qualified's Piper for Marketing to convert inbound traffic into pipeline — NextGen Healthcare reports $18.9M in pipeline growth; and Campaign Agent for building campaigns from goals and budgets. Commerce Cloud additions include Carter shopper agent and Agentic Commerce Search from March's Cimulate acquisition — Hibbett handles 90% of core shopper journeys through Carter, while SharkNinja reports 100% relevant search results (up 33%). Additional features include Contentful headless CMS integration, 15 Marketing Cloud skills in the Salesforce in ChatGPT plugin, OpenAI ads platform integration, and Data 360 goal-based segmentation (beta February 2027).</p>
+            <a href="https://www.cio.com/article/4261365/salesforce-unveils-new-marketing-cloud-portfolio-for-ai-era.html" class="source-link" target="_blank">Read on CIO →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Forrester: AI Agents Will Influence 75% of B2B Purchase Decisions in 2027 — Fintech Marketing Faces Structural Shift as Answers Replace Search Results</h2>
+            <p>Forrester predicts AI agents will influence 75% of B2B purchase decisions in 2027, fundamentally reshaping how businesses evaluate and select vendors. The forecast appears in an FX News Group analysis of fintech marketing, which argues that the shift from search results to AI answers represents the largest platform change since mobile. The article cites Pew Research Center data showing that when Google displays an AI summary, users click a traditional result in only 8% of visits (vs. 15% without), with just 1% clicking links inside the summary itself. Gartner had forecast traditional search volume dropping 25% by 2026. For B2B marketers, the implications are structural: when buyers ask AI assistants to shortlist vendors, the first reader of marketing content is increasingly a machine — and machines aren't moved by clever creative or striking visuals. They're moved by clear, structured, trustworthy information about what a product is, who it's for, and what need it genuinely meets. The behavior pattern emerging: AI narrows options, then humans verify on vendor websites. A Kinsta consumer survey found 44.7% always or mostly visit a company's website after an AI recommendation. The practical response: put regulatory status, licenses, fees, and product specifications on plain, crawlable pages rather than PDFs or behind logins; check how AI describes you monthly by asking ChatGPT, Gemini, Claude, and Perplexity the questions your clients ask; and optimize for verification since Forrester found 48% of buyers who check AI answers on vendor websites look first at pricing for accuracy. The article also notes Gartner's prediction that by 2028, 60% of brands will use agentic AI for one-to-one customer interactions, marking "the end of channel-based marketing as we know it."</p>
+            <a href="https://fxnewsgroup.com/forex-news/retail-forex/fintech-marketing-in-2027-ai-rewrites-the-playbook/" class="source-link" target="_blank">Read on FX News Group →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>OpenAI Agent Products Surge to 76% of Enterprise Output Tokens — Up from 38% Six Months Ago as Frontier Firms Generate 8.1x More Tokens Per User</h2>
+            <p>OpenAI's December 16 Enterprise Signals report reveals that agent products — ChatGPT Work, Codex, and Dots — now account for 76% of enterprise output tokens, up from 38% just six months ago. The data shows a dramatic shift in how enterprises use AI: from conversational chat toward agentic workflows that execute multi-step tasks autonomously. Frontier firms (the top adopters) now generate 8.1 times the output tokens per active user compared to typical enterprise customers, suggesting that the value distribution follows a power law — the most sophisticated users extract dramatically more value from the same tools. The token shift has practical implications for enterprise AI strategy. Chat completion costs have fallen as competition drove down prices, but agentic workloads consume more tokens per task (longer context windows, multiple reasoning steps, tool calls). Organizations optimizing for chat costs may find agent costs behaving differently. The 76% figure also signals that OpenAI's enterprise business is increasingly dependent on agentic products rather than basic chat — which helps explain the company's aggressive push into enterprise agents with features like Codex for coding automation and Dots for internal knowledge work. For product marketers, the implication is that AI tool evaluation is shifting from "which chat model answers best" to "which platform enables autonomous workflows" — a fundamentally different buying criterion that favors vendors with strong agent orchestration, tool integration, and enterprise governance capabilities.</p>
+            <a href="https://aiweekly.co/ai-news-today" class="source-link" target="_blank">Read on AI Weekly →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>India Leads AI-Driven Purchase Research at Nearly Two-Thirds Adoption — Brands Must Now "Sell to the Machine" Before Reaching Human Buyers</h2>
+            <p>Recent research shows nearly two-thirds of Indian consumers already use generative AI to research purchases — among the highest rates anywhere in the world — according to an Adgully analysis of brand building in the AI age. The piece argues that marketers face a fundamental strategic question: if AI increasingly mediates the purchase decision, the first "customer" a brand must win isn't the person but the machine in the middle. The article opens with a vivid scenario: a customer walks into a car showroom having already chosen the car — variant, color, everything — after describing their life to an AI shopping assistant. The showroom visit becomes a formality. "The job the salesperson used to do, understand the need and steer, has quietly moved upstream." The scale is no longer hypothetical. Adobe's latest data shows traffic to retail sites from AI assistants rising almost 700% in a year, and Gartner forecast traditional search shrinking by about 25% as people ask machines rather than type queries. But AI isn't moved by clever films or striking billboards — it's moved by clear, structured, trustworthy information about what a product is, who it's for, and what need it genuinely meets. The strategic implications are category-specific: the shift matters most for considered purchases (cars, electronics, travel, financial products) where people research before committing, and least for habitual, impulsive, or sensory purchases. The article warns that AI "can only recommend your product well if it can first understand your product clearly" — if your portfolio is muddled with variants that even your sales team can't distinguish, AI will simply pick the one it can describe most clearly. The fundamentals required: distinct variants standing for real needs, clean and accurate product data, and a clear promise that can be stated in a line.</p>
+            <a href="https://www.adgully.com/post/25159/hither-ai-whither-marketing-rethinking-brand-building-in-the-age-of-ai" class="source-link" target="_blank">Read on Adgully →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Launchpoint Raises $45M Series A for Programmatic AI Creator Marketing — Platform Automates Discovery, Outreach, Contracts, and Content Evaluation</h2>
+            <p>Launchpoint announced a $45M Series A on December 16, co-led by Goodwater Capital and GV with participation from Lerer Hippeau, as the startup pitches programmatic infrastructure for creator marketing. Founded by Tristan Rhee and Adam Barr-Neuwirth, Launchpoint uses AI to automate the full creator marketing workflow: discovery (finding relevant creators), outreach (initial contact and pitch), contracting (terms and legal), payments (compensation management), and content evaluation (measuring performance). Current customers include Uber, Higgsfield, Whop, and C4 Energy. The raise signals a bet that creator marketing is maturing from artisanal relationship-building into programmatic ad infrastructure — the same evolution that turned display advertising from direct sales into real-time bidding. The parallel isn't perfect (creator relationships still matter more than impression inventory), but the direction is clear: as the creator economy scales, manual management becomes a bottleneck. AI-powered automation addresses the discovery problem (finding the right creators among millions), the efficiency problem (managing hundreds of relationships), and the measurement problem (attributing results across creator content). For enterprise marketers, the implication is that creator marketing may follow the martech automation pattern: early adopters get efficiency gains, then capabilities become table stakes, then differentiation shifts to creative strategy and audience insight rather than operational execution. The $45M raise suggests investors see significant runway before that maturity curve flattens.</p>
+            <a href="https://www.finsmes.com/2026/12/launchpoint-raises-45m-in-series-a-funding.html" class="source-link" target="_blank">Read on FinSMEs →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>Today's stories converge on a single theme: the shift from humans discovering brands to machines discovering brands on humans' behalf — and the profound implications for how marketers must work.</strong><br><br>The Salesforce announcement is the most concrete manifestation of this shift. Palmata isn't a minor feature; it's an admission that "how your company shows up in AI" has become a core marketing discipline alongside SEO, paid media, and brand creative. The 2.2x conversion rate from AI-referred traffic versus organic search is the number that should focus attention: AI referrals aren't just a new channel, they're a higher-quality channel because the AI has already done the matching work. The challenge is that optimizing for AI discovery requires different skills than traditional marketing — structured data, clear product information, honest specifications — the kind of work that's often been delegated to product teams or operations rather than owned by marketing.<br><br>The Forrester prediction that AI agents will influence 75% of B2B purchases in 2027 is striking not because it's surprising but because of the timeframe. That's one year away. If your content, pricing, and product data aren't AI-readable today, you're not on a three-year transformation timeline — you're behind schedule. The 8% click-through rate when Google shows an AI summary (versus 15% without) quantifies how dramatically AI is reshaping the discovery funnel. The traffic isn't gone; it's arriving later and more qualified. But if AI never recommended you in the first place, that qualified traffic goes to competitors.<br><br>The OpenAI enterprise data — agent products at 76% of output tokens, up from 38% six months ago — reveals the velocity of the shift inside organizations that have adopted AI. The 8.1x token generation difference between frontier firms and typical enterprises is a leading indicator of a capability gap that will show up in productivity metrics within quarters. The pattern matches what we saw with earlier enterprise software categories: early adopters pull ahead, capabilities compound, and laggards find the gap widening rather than narrowing.<br><br>The India research data — nearly two-thirds using AI for purchase research — matters because it shows this isn't a Silicon Valley phenomenon. When a majority of consumers in the world's largest democracy use AI to research purchases, we're past the early-adopter phase. The article's framing is exactly right: brands now have to "sell to the machine" before they ever reach the human. And machines aren't impressed by emotional storytelling or clever creative. They're impressed by clear, structured, accurate information. For marketing organizations built around creative production, this represents a fundamental skill-set shift.<br><br>The Launchpoint raise signals that the automation wave is reaching creator marketing — one of the last bastions of relationship-driven marketing. If even influencer partnerships are being programmatized, the broader message is clear: any marketing activity that can be systematized will be systematized, and the competitive differentiation will shift to strategy, insight, and genuinely human relationship-building that automation can't replicate. The organizations that thrive will be those that automate what can be automated while doubling down on what only humans can do.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-12-16.html">← December 16, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
