@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — December 22, 2026 | The Full Stack</title>
+    <meta name="description" content="EY finds 95% use AI at work but 58% say checking agent output takes more effort than doing the work. Claude adds voice tasks and live translation. Google ships Gemini Helium at 251 tokens/sec. OpenAI Skydive lands on Windows. Dataiku: 62% of AI leaders say revealing true ROI would damage credibility.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-12-22.html">
+    
+    <meta property="og:title" content="Daily Digest — December 22, 2026 | The Full Stack">
+    <meta property="og:description" content="EY: 95% AI Adoption, 58% Say Checking Agents Harder Than Doing Work. Claude Voice Tasks. Gemini Helium 251 tok/s. Skydive Windows. 62% Hide AI ROI.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-12-22.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Tuesday, December 22, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">EY Finds 95% Use AI at Work But 58% Say Checking Agent Output Takes More Effort Than Doing the Work — Voice Control Race Heats Up as Claude Adds Tasks, Google Ships Helium, and Skydive Lands on Windows</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>EY Survey of 21,500 Workers Finds 95% Use AI at Work — But 58% Say Checking AI Agent Output Takes More Effort Than Doing the Work Themselves, as Only 35% Have Seen Workflows Redesigned Around AI</h2>
+            <p>EY's 2026 Work Reimagined study, surveying 21,500 employees across 70+ countries and 19 sectors, reveals a troubling gap between AI adoption and value creation. AI use at work is now near-universal at 95%, up from 75% in 2024, with daily use nearly tripling from 23% to 68%. Yet only 35% of employees have seen their workflows redesigned to accommodate AI, and 63% say their organization still needs to rethink how work gets done to realize AI's full value. The most striking finding: 58% of employees believe that checking the work of AI agents will take more effort than simply doing the work themselves — directly challenging the assumption that greater AI use automatically translates into greater productivity. The study also finds that 69% of employees face AI token or cost limitations, creating access friction. AI-confident employees — those with organizational support, clear guardrails, and training — are 8x more likely to report high organizational performance. But even among the AI-confident, 85% engaged in at least one risky AI behavior in the past year, such as using personal AI accounts for work. For enterprise leaders, the message is clear: tool deployment without workflow redesign is squandering the investment. The gap between AI adoption and AI value is widening, not closing.</p>
+            <a href="https://www.ey.com/en_it/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned" class="source-link" target="_blank">Read on EY →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Claude Adds Voice Tasks, Dictation in 60 Languages, and Live Translation — Users Can Now Trigger Presentations, Documents, and Spreadsheet Updates by Speaking, Then Keep Talking While Claude Works</h2>
+            <p>Anthropic has upgraded Claude's voice mode from pure conversation to task execution, joining the pre-holiday AI voice race alongside OpenAI's Skydive and Meta's Muse Realtime. Users can now give Claude tasks by voice — building presentations, writing documents, updating spreadsheets — and continue the conversation while it works in the background. The company also added system-wide dictation similar to Wispr Flow or Granola, plus a "Quick Write" feature for drafting messages through voice commands and refining the output. Say "Tell him Thursday's fine, but could we do 2?" in reply to an email, and Claude drafts an appropriately-toned response you can edit. Crucially, Anthropic says Claude doesn't take screenshots for the dictation feature and asks permission before viewing screen text, with no audio stored and no data used for training. The update includes dictation in 60 languages, voice mode in 50 languages, and a beta Live Translate feature for real-time back-and-forth translation between people on Android and iOS. Voice tasks work on Pro, Max, Ultra, and Team plans. For enterprise marketers, the shift from "AI I talk to" to "AI that works while I talk" represents a meaningful evolution — though the EY data above suggests the checking and verification step may eat into productivity gains.</p>
+            <a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" class="source-link" target="_blank">Read on TechCrunch →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Google Ships Gemini Helium at $1.50/$7.50 and 251 Tokens Per Second — A Faster, Cheaper Model for High-Volume Workloads That CNBC Says Cuts Coding Costs 20-30%, Replacing Month-Old Hydrogen</h2>
+            <p>Google DeepMind launched Gemini Helium on Friday, a small, speedy multimodal model built for high-volume workloads, parallel subagents, and everyday tasks. At 251 tokens per second and $1.50 input / $7.50 output per million tokens, Helium is positioned as the workhorse tier for cost-sensitive agentic applications. CNBC reports it can cut the cost of some coding tasks by 20% to 30%. The launch comes just over a month after Google released Hydrogen, making Helium a rapid replacement that signals how quickly the efficiency frontier is moving in foundation models. VentureBeat describes Helium as targeting "the mundane but essential tasks that consume most of an AI system's compute budget" — the routing decisions, data transformations, and simple classifications that make up the bulk of agent operations. For enterprise buyers, the Helium launch underscores the accelerating price war in AI infrastructure: each month brings faster models at lower prices, making long-term cost projections increasingly difficult. The strategic question is whether to lock in current pricing or wait for the next round of cuts — knowing that your competitors face the same calculation.</p>
+            <a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html" class="source-link" target="_blank">Read on CNBC →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>OpenAI's Skydive Voice Control Launches on Windows After Mac Debut — Users Can Now Control Their Computer by Speaking to ChatGPT, Opening Emails, Browsing Files, and Executing Tasks Hands-Free</h2>
+            <p>OpenAI's Skydive, the voice-controlled computer use feature announced December 14, is now available on Windows after initially launching on macOS. The feature lets users control their computer by speaking to ChatGPT within the desktop app — opening applications, navigating files, drafting emails, and executing multi-step workflows through natural language. Al Jazeera's coverage showed demonstrations of Skydive opening emails, filling forms, and browsing the web, all triggered by voice commands. The Verge reports the Windows launch came December 18, just four days after the Mac debut, suggesting OpenAI is moving quickly to establish voice-controlled computing as a category before competitors catch up. For enterprise users, Skydive represents a different approach than Claude's voice tasks: where Claude works in the background while you continue talking, Skydive takes active control of your computer to execute requests. Both approaches have tradeoffs — Skydive offers more direct control but requires attention, while Claude's background execution may require more verification. The race to define voice-controlled productivity is now fully underway across the major AI labs.</p>
+            <a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" class="source-link" target="_blank">Read on The Verge →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Dataiku Survey: 76% of CIOs Lack Mature AI ROI Measurement — And 62% Say Revealing the True Return on 2026 AI Spending Would Damage Their Credibility with Investors and Boards</h2>
+            <p>A Harris Poll survey commissioned by Dataiku and released earlier this year found that 76% of CIOs say their organization "lacks mature, highly capable ROI measurement across all or most AI initiatives." But the more striking finding, highlighted in Anicca's weekly roundup, is that 62% of AI leaders said disclosing the true return on their 2026 AI spending would damage their credibility with investors and stakeholders. The implication is uncomfortable: a majority of enterprise AI leaders believe their investments aren't performing well enough to survive honest scrutiny. This creates a problematic dynamic where AI spending continues to grow — driven by competitive pressure and fear of falling behind — while the actual returns remain obscured. For boards and investors, the question isn't whether companies are using AI, but whether they're measuring it honestly. The 62% figure suggests that many AI initiatives are protected by optimistic reporting rather than demonstrated value, creating a potential reckoning when budgets tighten or new leadership demands accountability. The EY finding that only 35% have redesigned workflows around AI helps explain the gap: without process redesign, AI tools add capability but not necessarily value.</p>
+            <a href="https://anicca.co.uk/blog/2026-12-21-ai-in-marketing-management/" class="source-link" target="_blank">Read on Anicca →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>Today's stories reveal an uncomfortable truth about enterprise AI: we've solved adoption, but we haven't solved value — and an alarming number of leaders know it but won't say it out loud.</strong><br><br>The EY survey is the most important enterprise AI research I've seen this month. At 95% adoption, the "are you using AI?" question is now meaningless. The real question is whether AI is making people more productive or just creating new categories of work. When 58% of employees say checking AI agent output takes more effort than doing the task themselves, we have a problem that no amount of model improvement will solve. The issue isn't AI capability — it's workflow design. Organizations bolted AI tools onto existing processes without rethinking those processes, and now they're surprised that the tools add friction instead of removing it. The 8x performance gap between AI-confident and AI-cautious employees isn't about individual skill; it's about organizational support, guardrails, and redesign. Companies that treat AI as a tool deployment problem instead of a workflow transformation problem are leaving most of the value on the table.<br><br>The Dataiku finding that 62% of AI leaders would be embarrassed to reveal their true ROI is damning — but also clarifying. It explains why AI budgets keep growing despite persistent reports of failed pilots and missed targets: no one wants to be the executive who admits the emperor has no clothes. This creates a collective action problem where everyone keeps investing because everyone else is investing, regardless of returns. The eventual reckoning will be painful, but it may also be healthy: forcing organizations to distinguish between AI initiatives that actually work and AI initiatives that just look good in board presentations. The fact that 76% lack mature ROI measurement means most companies couldn't tell the difference even if they wanted to.<br><br>The voice control race — Claude's tasks, Google's Helium, OpenAI's Skydive — is fascinating precisely because it's happening against this backdrop of uncertain value. These aren't incremental improvements; they're bets on entirely new interaction paradigms. Skydive says "AI should control your computer." Claude says "AI should work in the background while you stay in control." Google says "AI should be cheap enough to run everywhere." Each approach makes different assumptions about trust, attention, and verification. Given the EY finding that checking AI output is often harder than doing the work, the winning paradigm may be whichever one minimizes verification burden — and that's not yet clear. What is clear is that the AI labs are racing to define the future of human-AI interaction before the value question catches up with them.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-12-21.html">← December 21, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
