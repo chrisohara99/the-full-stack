@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YMNWEHT562"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YMNWEHT562');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Digest — December 27, 2026 | The Full Stack</title>
+    <meta name="description" content="IBM and Salesforce predict AI reckoning in 2027 as enterprises demand ROI proof. Microsoft reveals AI agents now build OneDrive, SharePoint, and Photos — with 20-30% of code AI-written. Anthropic's revenue jumps from $4B to $30B in nine months.">
+    <link rel="canonical" href="https://thefullstack.chrisohara.com/digests/2026-12-27.html">
+    
+    <meta property="og:title" content="Daily Digest — December 27, 2026 | The Full Stack">
+    <meta property="og:description" content="IBM/Salesforce: 2027 AI Reckoning. Microsoft: AI Builds OneDrive. Anthropic $4B → $30B. Enterprise Gap Widens 8x. Solid $6M Seed.">
+    <meta property="og:url" content="https://thefullstack.chrisohara.com/digests/2026-12-27.html">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9A9A9A;
+            --accent: #C05626;
+            --border: #E8E4DE;
+            --border-light: #F0ECE6;
+            --tag-bg: #F5F1EB;
+            --serif: 'Newsreader', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', monospace;
+            --max-width: 700px;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: var(--sans);
+            color: var(--text-primary);
+            background: var(--bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+        .nav-brand .slash { color: var(--accent); }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        
+        .article-header {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 64px 24px 32px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: var(--text-primary); }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .article-date {
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .article-tag {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(192, 86, 38, 0.08);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+        .article-title {
+            font-family: var(--serif);
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .article-subtitle {
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        
+        .article-body {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        
+        .story-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        .story-number {
+            display: inline-block;
+            background: var(--text-primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .story-card h2 {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .story-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .story-card a.source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 86, 38, 0.3);
+            transition: border-color 0.2s;
+        }
+        .story-card a.source-link:hover { border-color: var(--accent); }
+        
+        .take-box {
+            background: var(--tag-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .take-box h3 {
+            font-family: var(--sans);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        .take-box p {
+            font-family: var(--serif);
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .nav-footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-footer a:hover { text-decoration: underline; }
+        
+        .subscribe-box {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 32px;
+        }
+        .subscribe-box h3 {
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .subscribe-box p {
+            opacity: 0.9;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .subscribe-box a {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .subscribe-box a:hover { background: #2563eb; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .footer-brand {
+            font-family: var(--mono);
+            font-size: 13px;
+            color: var(--text-tertiary);
+        }
+        .footer-brand .slash { color: var(--accent); }
+        
+        @media (max-width: 640px) {
+            .article-title { font-size: 28px; }
+            .article-header { padding: 40px 20px 24px; }
+            .article-body { padding: 0 20px 60px; }
+            .story-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</a>
+            <div class="nav-links">
+                <a href="/">Essays</a>
+                <a href="/digests/">Daily Digest</a>
+                <a href="/about.html">About</a>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="article-header">
+        <a href="/digests/" class="back-link">← All Digests</a>
+        <div class="article-meta">
+            <span class="article-date">Sunday, December 27, 2026</span>
+            <span class="article-tag">Daily Digest</span>
+        </div>
+        <h1 class="article-title">IBM and Salesforce Predict 2027 AI Reckoning as Executives Demand ROI — Microsoft Reveals AI Agents Now Build OneDrive, SharePoint, and Photos with 20-30% of Code AI-Written</h1>
+        <p class="article-subtitle">Today's top stories in AI + enterprise tech</p>
+    </header>
+    
+    <article class="article-body">
+        
+        <div class="story-card">
+            <span class="story-number">1</span>
+            <h2>IBM and Salesforce Predict 2027 Will Be the Year AI Investments Face Real Scrutiny — 49% Token Cost Increase Expected as Only 37% of AI Initiatives Deliver Expected Outcomes</h2>
+            <p>The Manila Times compiled predictions from IBM and Salesforce for 2027, and both companies converge on a sobering message: the era of AI experimentation is ending, and the era of accountability is beginning. IBM's Institute for Business Value research found that executives anticipate a 49% increase in AI token expenditure in 2027, but only 37% of current AI initiatives deliver expected business outcomes. The gap between spending and returns is forcing a reckoning. Salesforce's Philippines leadership cited Gartner's expectation that more than 40% of agentic AI projects will be cancelled by the end of 2027 due to costs, unclear business value, or inadequate risk controls. Paul Carvouni, Salesforce's senior VP for ASEAN, captured the shift: "You cannot prove an improvement you did not measure." Both companies expect AI agents to demand stronger governance as autonomy expands faster than oversight capabilities. IBM found that 51% of organizations already allow AI to make decisions involving customers, pricing, and revenue — and nearly two-thirds plan to expand those boundaries in 2027. Meanwhile, 72% of organizations have introduced or plan to introduce AI agent designers. For enterprise marketing, the message is clear: 2027 will reward teams that can demonstrate specific ROI metrics, not capability descriptions.</p>
+            <a href="https://www.manilatimes.net/2026/12/27/business/sunday-business-it/ibm-salesforce-see-ai-reckoning-in-2027/2497691" class="source-link" target="_blank">Read on Manila Times →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">2</span>
+            <h2>Microsoft Confirms AI Agents Are Building OneDrive, SharePoint, and Windows Photos — Engineers Now "Oversee Agentic Systems" Rather Than Write Code</h2>
+            <p>Windows Latest reports that Microsoft has confirmed AI agents are actively building core products including OneDrive, SharePoint, and even the inbox Photos app in Windows 11. Jeff Teper, Microsoft's EVP of Apps and Agents, wrote on X that the OneDrive/SharePoint team "decided to go all-in and rewrote Windows Photos from scratch — 1,021 commits in 5 weeks, with better performance and more features — and ship it as the default on hundreds of millions of Windows 11 PCs." Microsoft started rebuilding Photos using Claude Code before transitioning to GitHub Copilot in May, using models from both Anthropic and OpenAI. The revelation validates Satya Nadella's controversial claim from April 2025 that "20% to 30% of the code inside our repos today in some of our projects are probably all written by software." Senior software engineer Kevin Turcios describes building a system that takes tasks "from definition to a published pull request" — agents pick up tasks, write code, submit for review, and even review other agents' code. Copilot EVP Charles Lamanna told Bloomberg that "software engineers are spending most of their time overseeing these agentic systems which will generate the code." For enterprise technology strategy, Microsoft's disclosure shows agentic coding has moved from experiment to production at the largest software company in the world.</p>
+            <a href="https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/" class="source-link" target="_blank">Read on Windows Latest →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">3</span>
+            <h2>Year-End Analysis: 2026 Was "The Year of the Agent" as Anthropic's Revenue Jumped from $4B to $30B in Nine Months — Tech Journalists Agree It's "One of the Most Impactful Years in Tech History"</h2>
+            <p>ChainCatcher published an extensive year-end analysis based on the "Big Technology Podcast" Christmas special, where tech journalists Alex Kantrowitz and Ranjan Roy reviewed 2026's transformation of the AI industry. Both agreed that Anthropic's rise was the most important tech event of the year. The numbers are staggering: Anthropic's annual revenue was approximately $4 billion in 2025, but in just the first three quarters of 2026, it achieved over $30 billion in revenue. The company's successful IPO pushed its valuation to $1.5 trillion, briefly surpassing the combined market value of India's ten largest listed companies. Kantrowitz declared: "This statement may provoke controversy, and it might be because these events have just happened, but I would not hesitate to say that 2026 is one of the most impactful years in tech history, possibly even the most impactful." Roy, who correctly predicted 2026 would be "the year of AI agents" last February, noted that the transition from chatbots to agents capable of handling complete workflows happened faster than even he expected. "The thing I'm happiest about is that we finally don't have to use travel booking as an example every time we explain what an agent is," Roy said. For enterprise marketing, the shift from "AI that assists" to "AI that executes" changes everything about how capability and value are communicated.</p>
+            <a href="https://www.chaincatcher.com/en/article/2315652" class="source-link" target="_blank">Read on ChainCatcher →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">4</span>
+            <h2>OpenAI Enterprise Report Finds AI Usage Gap Widened Dramatically in 2026 — Top 10% of Customers Now Generate 8.1x More Tokens Than Median Firms, Up from 4.9x in May</h2>
+            <p>Techgenyz summarized OpenAI's December 2026 enterprise AI report, which reveals a growing divide between AI leaders and laggards. The gap in AI usage between OpenAI's most active enterprise customers and typical firms widened significantly between May and November 2026. By November, firms in the top 10% generated 8.1 times as many output tokens per active user as firms near the median — compared with just 4.9 times in May. The gap is even more pronounced for agentic capabilities: regular use of agents to navigate websites and operate software was seven times as common at the most active firms. Meanwhile, Zapier's 2026 AI Agents Survey found that the share of enterprise leaders reporting agents in production rose from 40% in 2025 to 71% in 2026. However, human oversight remains a significant cost: G2 found that 45% of B2B decision-makers said oversight and rework consumed more than a quarter of their expected productivity gains. Gartner separately predicts that one-third of agentic AI implementations will combine agents with different skills to handle complex tasks by 2027 — for example, one agent extracting contract terms, another comparing them with policy, and a third preparing a legal review. For enterprise technology marketing, the widening adoption gap suggests that early movers are compounding their advantages while laggards face an increasingly steep catch-up curve.</p>
+            <a href="https://techgenyz.com/artificial-intelligence/ai-agents-in-2027/" class="source-link" target="_blank">Read on Techgenyz →</a>
+        </div>
+        
+        <div class="story-card">
+            <span class="story-number">5</span>
+            <h2>Solid Raises $6M to Give AI Agents Their Own Machines, Accounts, and Budgets — Manufacturing Customer Reports Throughput Tripled at 100-Person Facility</h2>
+            <p>Outsource Accelerator reports that Solid, a startup building AI agents that run business operations end-to-end, has raised $6 million in a seed round co-led by Glasswing Ventures and Runa Capital, with angel investors from OpenAI and Nvidia participating. The company's approach differs from typical agent deployments: each Solid agent gets its own dedicated machine, accounts, and an approved budget. The agents use those resources to provision services and operate software, sharing complex work across a network of agents that run in parallel. CEO Trevor Keith explained the problem Solid is solving: "Customers want their AI to work toward their business goals, within high-level guardrails, without constant oversight. They're frustrated when agents keep stopping to ask questions." The governance model is flexible: a marketing team might let agents log into accounts and post content autonomously, while a finance team can require human approval for payments. Early results are striking — one manufacturing customer with 90,000 employees uses Solid to automate equipment programming and part design at a 100-person facility, where throughput has reportedly tripled. Glasswing's Kleida Martiro captured the thesis: "The constraint on enterprise AI is no longer model intelligence. It is whether agents have the environment and the permissions to finish the work." For enterprise technology strategy, Solid's model suggests the future competitive advantage lies in permission architectures and execution environments, not just model capabilities.</p>
+            <a href="https://news.outsourceaccelerator.com/solid-seed-funding-ai-agents/" class="source-link" target="_blank">Read on Outsource Accelerator →</a>
+        </div>
+        
+        <div class="take-box">
+            <h3>📊 My Take</h3>
+            <p><strong>Sunday's stories paint a vivid picture of where enterprise AI stands at the end of 2026: the technology works, the adoption is real, but the gap between leaders and laggards is widening faster than anyone expected.</strong><br><br>The Microsoft disclosure is the story that should stop everyone in their tracks. This isn't a startup demo or a research paper — it's the world's largest software company confirming that AI agents wrote over 1,000 commits in five weeks to rebuild the Photos app that ships on hundreds of millions of Windows 11 PCs. When Satya Nadella said last year that 20-30% of code in some projects was AI-written, it sounded aspirational. Now Microsoft's Copilot EVP says engineers "spend most of their time overseeing agentic systems which will generate the code." The profession is transforming in real time.<br><br>OpenAI's enterprise report quantifies the divide this creates. The gap between top 10% and median firms widened from 4.9x to 8.1x in just six months. Regular agent use is seven times more common at leading firms. This isn't a smooth adoption curve — it's a bifurcation where early movers are compounding their advantages while others fall further behind. The 45% of decision-makers who say oversight and rework consume a quarter of productivity gains aren't failing — they're stuck in the middle ground where AI is advanced enough to require supervision but not autonomous enough to work unsupervised.<br><br>Solid's $6M seed round shows where the frontier is heading: agents with their own machines, accounts, and budgets. The constraint on enterprise AI, as Glasswing's investor put it, "is no longer model intelligence. It is whether agents have the environment and the permissions to finish the work." The manufacturing customer who tripled throughput at a facility isn't using smarter models — they're using agents with the operational freedom to actually execute. That's the transition from "AI that suggests" to "AI that does."<br><br>The year-end analyses from IBM, Salesforce, and the tech journalists all converge on the same prediction: 2027 will be the year of reckoning. With 49% token cost increases expected but only 37% of AI initiatives delivering expected outcomes, the gap between spending and returns will force hard choices. Gartner's forecast that 40%+ of agentic projects will be cancelled by end of 2027 isn't pessimism — it's the natural consequence of the measurement era arriving. When CFOs start demanding ROI proof, capability demos stop being enough.<br><br>The Anthropic trajectory — $4 billion in 2025 to $30 billion in nine months of 2026 — shows what's possible when AI moves from impressive to indispensable. But the enterprise adoption gap suggests most organizations are still in the "impressive demo" phase while leaders are already in the "indispensable infrastructure" phase. For marketing teams, the strategic question for 2027 isn't whether to adopt AI — it's whether you're building the measurement frameworks and governance structures that separate the 37% who demonstrate outcomes from the 63% who can't.</p>
+        </div>
+        
+        <div class="nav-footer">
+            <a href="/digests/2026-12-26.html">← December 26, 2026</a>
+            <a href="/digests/">View All Digests →</a>
+        </div>
+        
+        <div class="subscribe-box">
+            <h3>Subscribe to The Full Stack</h3>
+            <p>Get notified when new essays are published.</p>
+            <a href="/#subscribe">Subscribe →</a>
+        </div>
+        
+    </article>
+    
+    <footer>
+        <span class="footer-brand">the<span class="slash">/</span>full<span class="slash">/</span>stack</span>
+    </footer>
+</body>
+</html>
